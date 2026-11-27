@@ -1,0 +1,1014 @@
+{
+  "denominator": {
+    "n_listings": 200,
+    "active_cells": 1113
+  },
+  "summary_counts": {
+    "lexical_right_e5c_wrong": 18,
+    "e5c_right_lexical_wrong": 26,
+    "both_wrong": 8,
+    "both_right": 1061,
+    "negex_guard_fixes_fp": 4,
+    "negex_guard_hurts_tp": 2,
+    "context_512_recovers_256_truncated_fn": 25
+  },
+  "categories": {
+    "1_lexical_right_e5c_wrong": [
+      {
+        "listing_hash": "a0982b5192b2",
+        "neighborhood": "Imbiribeira",
+        "fold": 0,
+        "attribute": "mobiliado",
+        "y_true": 0,
+        "prob_e5c": 0.93,
+        "pred_e5c": 1,
+        "pred_lex": 0,
+        "snippet": "APARTAMENTO REFORMADO PRÓXIMO AO SHOPPING RECIFE COM 65 metros quadrados com 2 quartos e Suíte. O imóvel no bairro Imbiribeira tem 65 metros quadrados com 2 quartos sendo 1 suite e 1 banheiro Possui espaço jardinado. NÃO MOBILIADO - APENAS "
+      },
+      {
+        "listing_hash": "d26e083f0fc6",
+        "neighborhood": "Espinheiro",
+        "fold": 3,
+        "attribute": "mobiliado",
+        "y_true": 0,
+        "prob_e5c": 0.9022,
+        "pred_e5c": 1,
+        "pred_lex": 0,
+        "snippet": "Apartamento aluguel 2 quartos na melhor localização Espinheiro!!. Apt não está mobiliado, apenas armários fixos em todos os cômodos e ar cond split. Valor com taxas R$3.900 (cond. inclui gás e não inclui água). O apartamento está localizado"
+      },
+      {
+        "listing_hash": "7175b025c02c",
+        "neighborhood": "Espinheiro",
+        "fold": 2,
+        "attribute": "vaga_garagem",
+        "y_true": 0,
+        "prob_e5c": 0.8581,
+        "pred_e5c": 1,
+        "pred_lex": 0,
+        "snippet": "OFERTA IMPERDÍVEL-APARTAMENTO À VENDA – ESPINHEIRO | RUA DA HORA EDIFÍCIO FRANCISCO MELO. APARTAMENTO À VENDA – ESPINHEIRO | RUA DA HORA EDIFÍCIO FRANCISCO MELO – RUA DA HORA, 307 -SEGUNDO ANDAR 💰 VENDA: R$ 225.000,00 📐 70 m² 🛏️ 2 quartos s"
+      },
+      {
+        "listing_hash": "7175b025c02c",
+        "neighborhood": "Espinheiro",
+        "fold": 2,
+        "attribute": "portaria_acesso",
+        "y_true": 0,
+        "prob_e5c": 0.9448,
+        "pred_e5c": 1,
+        "pred_lex": 0,
+        "snippet": "OFERTA IMPERDÍVEL-APARTAMENTO À VENDA – ESPINHEIRO | RUA DA HORA EDIFÍCIO FRANCISCO MELO. APARTAMENTO À VENDA – ESPINHEIRO | RUA DA HORA EDIFÍCIO FRANCISCO MELO – RUA DA HORA, 307 -SEGUNDO ANDAR 💰 VENDA: R$ 225.000,00 📐 70 m² 🛏️ 2 quartos s"
+      },
+      {
+        "listing_hash": "b0836dc4bbdc",
+        "neighborhood": "Várzea",
+        "fold": 1,
+        "attribute": "mobiliado",
+        "y_true": 1,
+        "prob_e5c": 0.0297,
+        "pred_e5c": 0,
+        "pred_lex": 1,
+        "snippet": "Excelente apartamento próximo à Praça dana Várzea. Pronto para morar.. Apartamento pronto para morar com sala para dois ambientes, 2 quartos , banheiro, cozinha integrada e área de serviço. Posição nascente e conta com uma vaga de garagem ."
+      },
+      {
+        "listing_hash": "2b9a8ff19967",
+        "neighborhood": "Várzea",
+        "fold": 4,
+        "attribute": "vaga_garagem",
+        "y_true": 1,
+        "prob_e5c": 0.1641,
+        "pred_e5c": 0,
+        "pred_lex": 1,
+        "snippet": "Vende Novo apartamento na Varzea. APARTAMENTO NOVO À VENDA | VÁRZEA – RECIFE/PE Excelente oportunidade para quem busca um imóvel novo, bem localizado e pronto para morar! Características do apartamento: ✔️ 2 quartos ✔️ Sala ampla e aconcheg"
+      },
+      {
+        "listing_hash": "23d65ee00851",
+        "neighborhood": "Imbiribeira",
+        "fold": 1,
+        "attribute": "vaga_garagem",
+        "y_true": 0,
+        "prob_e5c": 0.8288,
+        "pred_e5c": 1,
+        "pred_lex": 0,
+        "snippet": "🏡 Seu próximo endereço pode ser pertinho da Lagoa do Araçá por R$ 1600. 2 quartos com suíte | 55 m² | Imbiribeira No Edifício Copacabana, este apartamento combina sala para dois ambientes, cozinha americana e dois quartos para você organiza"
+      },
+      {
+        "listing_hash": "06dec561904e",
+        "neighborhood": "Imbiribeira",
+        "fold": 2,
+        "attribute": "vaga_garagem",
+        "y_true": 0,
+        "prob_e5c": 0.5607,
+        "pred_e5c": 1,
+        "pred_lex": 0,
+        "snippet": "**\"Oportunidade Única: Apartamento Nascente com Vista para o Riomar!\"**. 🏢 **Edifício Luar do Parque – Seu novo lar te espera!** 🌅 Apartamento à venda no **último andar (8º, apto 805)**, com **64 m², 3 quartos e 2 banheiros**. ✨ **Destaques"
+      },
+      {
+        "listing_hash": "3fd807b2bf19",
+        "neighborhood": "Graças",
+        "fold": 3,
+        "attribute": "portaria_acesso",
+        "y_true": 1,
+        "prob_e5c": 0.0489,
+        "pred_e5c": 0,
+        "pred_lex": 1,
+        "snippet": "Edf. Rossana - RUA DO FUTURO - PRÓXIMO RUA DO FUTURO EDF. ROSSANA - SEMI-MOBILIADO 90M² 2 SALAS 02 Q. EDF. ROSSANA Rua do Futuro, nº 611 – Graças SEMI MOBILIADO | 90 m² Se você busca conforto, espaço e praticidade em uma das melhores locali"
+      },
+      {
+        "listing_hash": "3861c2ebb067",
+        "neighborhood": "Boa Vista",
+        "fold": 2,
+        "attribute": "portaria_acesso",
+        "y_true": 0,
+        "prob_e5c": 0.5707,
+        "pred_e5c": 1,
+        "pred_lex": 0,
+        "snippet": "Imóvel para aluguel com 37 metros quadrados com 1 quarto em Boa Vista - Recife - PE. O imóvel está localizado no bairro Boa Vista, com 37 metros quadrados, composto de sala, quarto, cozinha, banheiro, mobiliado, todo com armários. Possui ár"
+      },
+      {
+        "listing_hash": "d0ddc917ca0f",
+        "neighborhood": "Várzea",
+        "fold": 0,
+        "attribute": "lavanderia",
+        "y_true": 0,
+        "prob_e5c": 0.9362,
+        "pred_e5c": 1,
+        "pred_lex": 0,
+        "snippet": "Apartamento à venda em Recife, Várzea, com 3 quartos, 50m². Edificação Residencial Multifamiliar composta de 25 (vinte e cinco) apartamentos dispostos em 07 (sete) pavimentos, todos servidos por elevador para 8 passageiros,sendo o primeiro "
+      },
+      {
+        "listing_hash": "2ef4bb1e9a1e",
+        "neighborhood": "Torreão",
+        "fold": 0,
+        "attribute": "portaria_acesso",
+        "y_true": 0,
+        "prob_e5c": 0.8405,
+        "pred_e5c": 1,
+        "pred_lex": 0,
+        "snippet": "Edificio Duetto - Empreendimento: 02 Torres Modernas: Projetadas com arquitetura contemporânea e acabamentos de alta qualidade. 21 Pavimentos Tipo: Cada andar oferece uma vista incrível e amplos espaços internos. 04 Apartamentos por Andar: "
+      },
+      {
+        "listing_hash": "dec24cbfebb1",
+        "neighborhood": "Jaqueira",
+        "fold": 1,
+        "attribute": "portaria_acesso",
+        "y_true": 0,
+        "prob_e5c": 0.6529,
+        "pred_e5c": 1,
+        "pred_lex": 0,
+        "snippet": "Flat para alugar no bairro Jaqueira - Recife/PE. FLAT MOBILIADO PARA ALUGAR EM FRENTE AO PARQUE DA JAQUEIRA – EDF. GILDO VILAÇA More em frente ao Parque da Jaqueira, com conforto, praticidade e uma localização privilegiada em uma das regiõe"
+      },
+      {
+        "listing_hash": "fdaafd1007e2",
+        "neighborhood": "Bongi",
+        "fold": 1,
+        "attribute": "portaria_acesso",
+        "y_true": 1,
+        "prob_e5c": 0.0934,
+        "pred_e5c": 0,
+        "pred_lex": 1,
+        "snippet": "Apartamento para alugar 2 Quartos com varanda com 65m² no Bonji. EDIFÍCIO LAGIOA RASA fica próximo da Faculdade Estácio, FOR (Faculdade de Odontologia Recife), Chesf, Bares, Restaurantes, Mix Mateus, Colégios, Farmácias, Bancos. APARTAMENTO"
+      },
+      {
+        "listing_hash": "783e5dc71f39",
+        "neighborhood": "Torreão",
+        "fold": 1,
+        "attribute": "portaria_acesso",
+        "y_true": 0,
+        "prob_e5c": 0.7516,
+        "pred_e5c": 1,
+        "pred_lex": 0,
+        "snippet": "APARTAMENTOS NO TORREÃO EDIFICIO DUETTO. Edifício Duetto Localizado na Rua Cândido Lacerda, 221 - Torreão, Recife - PE Condomínio conta com imóveis de até 2 dormitórios com 1 suíte , 2 elevadores, academia, churrasqueira, bicicletário, quad"
+      },
+      {
+        "listing_hash": "8fcaffa2c412",
+        "neighborhood": "Rosarinho",
+        "fold": 3,
+        "attribute": "portaria_acesso",
+        "y_true": 0,
+        "prob_e5c": 0.9844,
+        "pred_e5c": 1,
+        "pred_lex": 0,
+        "snippet": "FLAT para aluguel com 33 metros quadrados com 1 quarto em Rosarinho - Recife - PE. O FLAT no bairro Rosarinho possui 33 metros quadrados com 1 quarto e 1 banheiro. Excelente bairro para se morar, com padaria, supermercado, farmácia, restaur"
+      },
+      {
+        "listing_hash": "dba2b4590c66",
+        "neighborhood": "Ponto de Parada",
+        "fold": 2,
+        "attribute": "vaga_garagem",
+        "y_true": 0,
+        "prob_e5c": 0.7907,
+        "pred_e5c": 1,
+        "pred_lex": 0,
+        "snippet": "Sítio Rosarinho - GRANDE OPORTUNIDADE NO ROSARINHO PORTEIRA FECHADA !!! APARTAMENTO ESPETÁCULAR COM TUDO DE AREA DE LAZER , SAO 2 QUARTOS 1 SUITE , COM PLANEJADOS FINGER COZINHA E SALA COM PLANEJADOS DE FINO ACABAMENTO , VARANDA ACONCHEGANT"
+      },
+      {
+        "listing_hash": "dba2b4590c66",
+        "neighborhood": "Ponto de Parada",
+        "fold": 2,
+        "attribute": "mobiliado",
+        "y_true": 1,
+        "prob_e5c": 0.0037,
+        "pred_e5c": 0,
+        "pred_lex": 1,
+        "snippet": "Sítio Rosarinho - GRANDE OPORTUNIDADE NO ROSARINHO PORTEIRA FECHADA !!! APARTAMENTO ESPETÁCULAR COM TUDO DE AREA DE LAZER , SAO 2 QUARTOS 1 SUITE , COM PLANEJADOS FINGER COZINHA E SALA COM PLANEJADOS DE FINO ACABAMENTO , VARANDA ACONCHEGANT"
+      }
+    ],
+    "2_e5c_right_lexical_wrong": [
+      {
+        "listing_hash": "c2f9d86063de",
+        "neighborhood": "Boa Viagem",
+        "fold": 1,
+        "attribute": "vaga_garagem",
+        "y_true": 1,
+        "prob_e5c": 1.0,
+        "pred_e5c": 1,
+        "pred_lex": 0,
+        "snippet": "Flat 35m², vista para o mar, Boa Viagem Beach Flat, Boa Viagem. FLAT EM BOA VIAGEM Uma opção para quem busca praticidade em Boa Viagem, seja para morar ou investir em um imóvel com serviços incluídos. O Boa Viagem Beach Flat fica na Rua Set"
+      },
+      {
+        "listing_hash": "2b5e75ac45a8",
+        "neighborhood": "Imbiribeira",
+        "fold": 3,
+        "attribute": "elevador",
+        "y_true": 1,
+        "prob_e5c": 0.9932,
+        "pred_e5c": 1,
+        "pred_lex": 0,
+        "snippet": "Apartamento de 65 metros quadrados no bairro Boa Viagem com 2 quartos. Apartamento amplo em excelente localização, próximo ao Shopping Center Recife (500mt), 2km da praia, fácil e rápido acesso a Via Mangue, 500mt dos colégios GGE e Motivo,"
+      },
+      {
+        "listing_hash": "d26e083f0fc6",
+        "neighborhood": "Espinheiro",
+        "fold": 3,
+        "attribute": "portaria_acesso",
+        "y_true": 1,
+        "prob_e5c": 0.6706,
+        "pred_e5c": 1,
+        "pred_lex": 0,
+        "snippet": "Apartamento aluguel 2 quartos na melhor localização Espinheiro!!. Apt não está mobiliado, apenas armários fixos em todos os cômodos e ar cond split. Valor com taxas R$3.900 (cond. inclui gás e não inclui água). O apartamento está localizado"
+      },
+      {
+        "listing_hash": "1c544d4b148c",
+        "neighborhood": "Aflitos",
+        "fold": 3,
+        "attribute": "vaga_garagem",
+        "y_true": 1,
+        "prob_e5c": 0.9979,
+        "pred_e5c": 1,
+        "pred_lex": 0,
+        "snippet": "EDF PRIMAVERA COLONIAL - Apto andar alto, com 113,51m2 - 3 quartos, 2 suítes (planta original 4 quartos, porem foi retirado um para aumentar a sala, podendo reverter) , WC social , sala para 3 ambientes com varanda incorporada, cozinha, áre"
+      },
+      {
+        "listing_hash": "e7ecaf95b19a",
+        "neighborhood": "Boa Vista",
+        "fold": 0,
+        "attribute": "mobiliado",
+        "y_true": 1,
+        "prob_e5c": 0.8858,
+        "pred_e5c": 1,
+        "pred_lex": 0,
+        "snippet": "Apartamento com 2 quartos, à venda, 57 m² por R$ 540.000 - Soledade - Recife/PE. Apartamento no Edifício Rio Verde Excelente localização! Apartamento com 57 m², muito bem distribuído, ideal para morar ou investir. 2 quartos 2 banheiros 1 va"
+      },
+      {
+        "listing_hash": "6a33861b7179",
+        "neighborhood": "Várzea",
+        "fold": 3,
+        "attribute": "mobiliado",
+        "y_true": 1,
+        "prob_e5c": 0.9912,
+        "pred_e5c": 1,
+        "pred_lex": 0,
+        "snippet": "Apartamento de alto luxo! Em Alphaville Brennand com 5 quartos - Terreno possui drenagem hídrica em todo o solo (mesma drenagem de campo de futebol). Paisagismo : Luciano Lacerda (villa Garden). Projeto da casa : Luciana Pires e ouzi arquit"
+      },
+      {
+        "listing_hash": "b0836dc4bbdc",
+        "neighborhood": "Várzea",
+        "fold": 1,
+        "attribute": "portaria_acesso",
+        "y_true": 1,
+        "prob_e5c": 0.8115,
+        "pred_e5c": 1,
+        "pred_lex": 0,
+        "snippet": "Excelente apartamento próximo à Praça dana Várzea. Pronto para morar.. Apartamento pronto para morar com sala para dois ambientes, 2 quartos , banheiro, cozinha integrada e área de serviço. Posição nascente e conta com uma vaga de garagem ."
+      },
+      {
+        "listing_hash": "dda2579d57a0",
+        "neighborhood": "Torre",
+        "fold": 3,
+        "attribute": "vaga_garagem",
+        "y_true": 1,
+        "prob_e5c": 0.995,
+        "pred_e5c": 1,
+        "pred_lex": 0,
+        "snippet": "Apartamento para locação no CANOPUS, TORRE, Recife, PE. Edf. Canopus - Torre Apartamento: - 51 m2 - 2 quartos - Sala para 2 ambientes - BWc social - Cozinha americana | Area de serviço - Wc de serviço - Não possui armários e nem guarda-"
+      },
+      {
+        "listing_hash": "7feaa784e99c",
+        "neighborhood": "Tamarineira",
+        "fold": 0,
+        "attribute": "mobiliado",
+        "y_true": 1,
+        "prob_e5c": 0.9791,
+        "pred_e5c": 1,
+        "pred_lex": 0,
+        "snippet": "Apartamento para locação no GOLDEN JAQUEIRA HOME SERVICE, JAQUEIRA, Recife, PE. Flat todo MOBILIADO no bairro da Jaqueira, localização privilegiada. Apartamento novo, nunca habitado, todo reformado é mobiliado, 1 quarto, nascente, centra"
+      },
+      {
+        "listing_hash": "e3a3d83798cc",
+        "neighborhood": "Boa Viagem",
+        "fold": 2,
+        "attribute": "vaga_garagem",
+        "y_true": 1,
+        "prob_e5c": 0.7785,
+        "pred_e5c": 1,
+        "pred_lex": 0,
+        "snippet": "Apartamento Mobiliado 40m² Vista Mar Ótima Localização. Av. Conselheiro Aguiar.. Edf. Golden Sun Home Service Av. Conselheiro Aguiar, nº 2419, Boa Viagem, Recife/PE, CEP.:51.020-020. Contrato mínimo de 12 meses O Apartamento: MOBILIADO | 40"
+      },
+      {
+        "listing_hash": "0c99be2b544e",
+        "neighborhood": "Boa Viagem",
+        "fold": 2,
+        "attribute": "mobiliado",
+        "y_true": 1,
+        "prob_e5c": 0.9937,
+        "pred_e5c": 1,
+        "pred_lex": 0,
+        "snippet": "Ed. Parador de Aragon - Excelente localização em Boa Viagem. Disponível mobiliado ou sem mobília, ideal para quem busca conforto, espaço e praticidade. Excelente apartamento mobiliado no 3º andar, vista privilegiada, aproximadamente 85 m², "
+      },
+      {
+        "listing_hash": "1caddc36615d",
+        "neighborhood": "Ilha do Retiro",
+        "fold": 1,
+        "attribute": "mobiliado",
+        "y_true": 1,
+        "prob_e5c": 0.9982,
+        "pred_e5c": 1,
+        "pred_lex": 0,
+        "snippet": "Apartamento 2 quartos mobiliado em Ilha do Retiro - Recife. Excelente oportunidade na Ilha do Retiro para quem busca conforto, praticidade e segurança! Apartamento com dois quartos totalmente mobiliado, com ambientes bem distribuídos e móve"
+      }
+    ],
+    "3_both_wrong": [
+      {
+        "listing_hash": "1486892111da",
+        "neighborhood": "Madalena",
+        "fold": 3,
+        "attribute": "vaga_garagem",
+        "y_true": 1,
+        "prob_e5c": 0.123,
+        "pred_e5c": 0,
+        "pred_lex": 0,
+        "snippet": "Apt. Exclusivo na Av. Beira Rio, Madalena - Recife. Descubra seu novo lar na vibrante cidade de Recife, Pernambuco! Este apartamento espetacular na procurada Avenida Beira Rio, no bairro Madalena, oferece uma oportunidade única de desfrutar"
+      },
+      {
+        "listing_hash": "1486892111da",
+        "neighborhood": "Madalena",
+        "fold": 3,
+        "attribute": "portaria_acesso",
+        "y_true": 1,
+        "prob_e5c": 0.0151,
+        "pred_e5c": 0,
+        "pred_lex": 0,
+        "snippet": "Apt. Exclusivo na Av. Beira Rio, Madalena - Recife. Descubra seu novo lar na vibrante cidade de Recife, Pernambuco! Este apartamento espetacular na procurada Avenida Beira Rio, no bairro Madalena, oferece uma oportunidade única de desfrutar"
+      },
+      {
+        "listing_hash": "6d6c00c7fcd8",
+        "neighborhood": "Boa Vista",
+        "fold": 2,
+        "attribute": "portaria_acesso",
+        "y_true": 1,
+        "prob_e5c": 0.1877,
+        "pred_e5c": 0,
+        "pred_lex": 0,
+        "snippet": "Ótimo 03 Quartos, 01 Vaga, 1ºAndar Não Tem Elevador na Boa Vista Excelente Localização. *Ouvi Dizer Que Existe Paraíso na Terra, Eu Chamo Esse Pedacinho de Paraíso do Lar. *Acredito Que Você Encontrou o Apartamento dos Seus Sonhos na Rua Mo"
+      },
+      {
+        "listing_hash": "62422052e151",
+        "neighborhood": "Pina",
+        "fold": 4,
+        "attribute": "portaria_acesso",
+        "y_true": 1,
+        "prob_e5c": 0.1652,
+        "pred_e5c": 0,
+        "pred_lex": 0,
+        "snippet": "Parque Shopping – 36 m² | 1 Quarto | Mobiliado | Andar Alto para alugar. Unidade com 36 m², 1 quarto, totalmente mobiliada, com layout funcional e pronta para uso imediato. Apartamento em andar alto, com boa ventilação e vista aberta. O Par"
+      },
+      {
+        "listing_hash": "aecee96c5a36",
+        "neighborhood": "Paissandu",
+        "fold": 3,
+        "attribute": "mobiliado",
+        "y_true": 1,
+        "prob_e5c": 0.001,
+        "pred_e5c": 0,
+        "pred_lex": 0,
+        "snippet": "Apartamento para locação no VERSATTI RESIDENCE &amp; SERVICE, PAISSANDU, Recife, PE. Aluguel de apartamento com 1 quarto e com mobília no bairro do paysssandu valor 3.000. As taxas inclusas Código :3217( Regina) Edifício versátil"
+      },
+      {
+        "listing_hash": "8fcaffa2c412",
+        "neighborhood": "Rosarinho",
+        "fold": 3,
+        "attribute": "mobiliado",
+        "y_true": 1,
+        "prob_e5c": 0.0076,
+        "pred_e5c": 0,
+        "pred_lex": 0,
+        "snippet": "FLAT para aluguel com 33 metros quadrados com 1 quarto em Rosarinho - Recife - PE. O FLAT no bairro Rosarinho possui 33 metros quadrados com 1 quarto e 1 banheiro. Excelente bairro para se morar, com padaria, supermercado, farmácia, restaur"
+      },
+      {
+        "listing_hash": "7e7922d2560a",
+        "neighborhood": "Casa Amarela",
+        "fold": 2,
+        "attribute": "mobiliado",
+        "y_true": 0,
+        "prob_e5c": 0.9466,
+        "pred_e5c": 1,
+        "pred_lex": 1,
+        "snippet": "Oportunidade em Casa Amarela - Edf Nereu Guerra | 3 Quartos | agende sua visita. ENTRE EM CONTATO PARA MAIS INFORMAÇÕES EM: (81) 9 81 88 20 19 Alfredo Azevedo IMOBILIÁRIA: Valerão Mendes [CRECI_REMOVIDO] -33 --------------------------------"
+      },
+      {
+        "listing_hash": "fbec7ebd5d3b",
+        "neighborhood": "Poço",
+        "fold": 4,
+        "attribute": "vaga_garagem",
+        "y_true": 1,
+        "prob_e5c": 0.0389,
+        "pred_e5c": 0,
+        "pred_lex": 0,
+        "snippet": "Apartamento à Venda em Poço da panela. Excelente localização no Poço da Panela próximo do novo Parque, andar alto nascente 196m² área útil varanda integrada a sala cortina de vidro todo ambientado excelente estado de conservação pronto p/ m"
+      }
+    ],
+    "4_negex_guard_fixes_fp": [
+      {
+        "listing_hash": "a0982b5192b2",
+        "neighborhood": "Imbiribeira",
+        "fold": 0,
+        "attribute": "mobiliado",
+        "y_true": 0,
+        "m_true": 1,
+        "prob_e5c": 0.93,
+        "prob_hybrid": 0.15,
+        "matched_span": null,
+        "snippet": "APARTAMENTO REFORMADO PRÓXIMO AO SHOPPING RECIFE COM 65 metros quadrados com 2 quartos e Suíte. O imóvel no bairro Imbiribeira tem 65 metros quadrados com 2 quartos sendo 1 suite e 1 banheiro Possui espaço jardinado. NÃO MOBILIADO - APENAS COM OS MÓVEIS FIXOS."
+      },
+      {
+        "listing_hash": "d26e083f0fc6",
+        "neighborhood": "Espinheiro",
+        "fold": 3,
+        "attribute": "mobiliado",
+        "y_true": 0,
+        "m_true": 1,
+        "prob_e5c": 0.9022,
+        "prob_hybrid": 0.15,
+        "matched_span": null,
+        "snippet": "Apartamento aluguel 2 quartos na melhor localização Espinheiro!!. Apt não está mobiliado, apenas armários fixos em todos os cômodos e ar cond split. Valor com taxas R$3.900 (cond. inclui gás e não inclui água). O apartamento está localizado no bairro Espinheir"
+      },
+      {
+        "listing_hash": "7175b025c02c",
+        "neighborhood": "Espinheiro",
+        "fold": 2,
+        "attribute": "vaga_garagem",
+        "y_true": 0,
+        "m_true": 1,
+        "prob_e5c": 0.8581,
+        "prob_hybrid": 0.15,
+        "matched_span": null,
+        "snippet": "OFERTA IMPERDÍVEL-APARTAMENTO À VENDA – ESPINHEIRO | RUA DA HORA EDIFÍCIO FRANCISCO MELO. APARTAMENTO À VENDA – ESPINHEIRO | RUA DA HORA EDIFÍCIO FRANCISCO MELO – RUA DA HORA, 307 -SEGUNDO ANDAR 💰 VENDA: R$ 225.000,00 📐 70 m² 🛏️ 2 quartos sociais + quarto de s"
+      },
+      {
+        "listing_hash": "7175b025c02c",
+        "neighborhood": "Espinheiro",
+        "fold": 2,
+        "attribute": "portaria_acesso",
+        "y_true": 0,
+        "m_true": 1,
+        "prob_e5c": 0.9448,
+        "prob_hybrid": 0.15,
+        "matched_span": null,
+        "snippet": "OFERTA IMPERDÍVEL-APARTAMENTO À VENDA – ESPINHEIRO | RUA DA HORA EDIFÍCIO FRANCISCO MELO. APARTAMENTO À VENDA – ESPINHEIRO | RUA DA HORA EDIFÍCIO FRANCISCO MELO – RUA DA HORA, 307 -SEGUNDO ANDAR 💰 VENDA: R$ 225.000,00 📐 70 m² 🛏️ 2 quartos sociais + quarto de s"
+      }
+    ],
+    "5_negex_guard_hurts_tp": [
+      {
+        "listing_hash": "2b5e75ac45a8",
+        "neighborhood": "Imbiribeira",
+        "fold": 3,
+        "attribute": "elevador",
+        "y_true": 1,
+        "m_true": 1,
+        "prob_e5c": 0.9932,
+        "prob_hybrid": 0.15,
+        "matched_span": null,
+        "snippet": "Apartamento de 65 metros quadrados no bairro Boa Viagem com 2 quartos. Apartamento amplo em excelente localização, próximo ao Shopping Center Recife (500mt), 2km da praia, fácil e rápido acesso a Via Mangue, 500mt dos colégios GGE e Motivo, Faculdades e FGV, H"
+      },
+      {
+        "listing_hash": "dda2579d57a0",
+        "neighborhood": "Torre",
+        "fold": 3,
+        "attribute": "vaga_garagem",
+        "y_true": 1,
+        "m_true": 1,
+        "prob_e5c": 0.995,
+        "prob_hybrid": 0.15,
+        "matched_span": null,
+        "snippet": "Apartamento para locação no CANOPUS, TORRE, Recife, PE. Edf. Canopus - Torre Apartamento: - 51 m2 - 2 quartos - Sala para 2 ambientes - BWc social - Cozinha americana | Area de serviço - Wc de serviço - Não possui armários e nem guarda-roupa - 1 vaga de ga"
+      }
+    ],
+    "6_context_512_recovers_256_truncated_fn": [
+      {
+        "listing_hash": "af1d2be8e2d5",
+        "neighborhood": "Boa Viagem",
+        "subtoken_len_xlmr": 536,
+        "attribute": "lavanderia",
+        "prob_256": 0.0253,
+        "prob_512": 0.9841,
+        "snippet_tail": "sagem e relaxamento [1] Praticidade e Business • Espaço Coworking (estações de trabalho com internet) • Salas de reuniões executivas • Brinquedoteca / Espaço kids • Lavanderia coletiva equipada (sistema pay-per-use) [1, 2, 3] Chave do anúncio: rzdBjSihDV1TY9NV"
+      },
+      {
+        "listing_hash": "6a33861b7179",
+        "neighborhood": "Várzea",
+        "subtoken_len_xlmr": 572,
+        "attribute": "vaga_garagem",
+        "prob_256": 0.4336,
+        "prob_512": 0.7302,
+        "snippet_tail": "oral moderna ,porém com muita planta ,madeira e rústica .feita com todos os ambientes de living integrados (desdenho living até a piscina). Venderemos com tudo ,exceto com decoração solta). Incluso os 4 tapetes. Todos os quartos possuem ar-condicionado e cama."
+      },
+      {
+        "listing_hash": "a1ca856241db",
+        "neighborhood": "Boa Viagem",
+        "subtoken_len_xlmr": 380,
+        "attribute": "elevador",
+        "prob_256": 0.0771,
+        "prob_512": 0.9944,
+        "snippet_tail": "• Jardim • Bicicletário • Portaria 24h • Portão eletrônico • Condomínio fechado • Elevador • Acesso para deficientes • Aceita animais de estimação 💰 Aluguel: R$ 5.000/mês — condomínio e IPTU já inclusos! Garantia: Caução 📲 Entre em contato e agende sua visita!"
+      },
+      {
+        "listing_hash": "a1ca856241db",
+        "neighborhood": "Boa Viagem",
+        "subtoken_len_xlmr": 380,
+        "attribute": "aceita_animais",
+        "prob_256": 0.0547,
+        "prob_512": 0.9972,
+        "snippet_tail": "• Jardim • Bicicletário • Portaria 24h • Portão eletrônico • Condomínio fechado • Elevador • Acesso para deficientes • Aceita animais de estimação 💰 Aluguel: R$ 5.000/mês — condomínio e IPTU já inclusos! Garantia: Caução 📲 Entre em contato e agende sua visita!"
+      },
+      {
+        "listing_hash": "b1e7a2589541",
+        "neighborhood": "Boa Viagem",
+        "subtoken_len_xlmr": 345,
+        "attribute": "aceita_animais",
+        "prob_256": 0.3067,
+        "prob_512": 0.9999,
+        "snippet_tail": "al para quem busca qualidade de vida em uma área residencial, cheia de conveniência e acessibilidade. Não perca a oportunidade de morar em um dos bairros mais desejados do Recife. Este imóvel é ocupado pelo proprietário e está pronto para uma visita agende já!"
+      },
+      {
+        "listing_hash": "b1e7a2589541",
+        "neighborhood": "Boa Viagem",
+        "subtoken_len_xlmr": 345,
+        "attribute": "vaga_garagem",
+        "prob_256": 0.2059,
+        "prob_512": 0.9664,
+        "snippet_tail": "al para quem busca qualidade de vida em uma área residencial, cheia de conveniência e acessibilidade. Não perca a oportunidade de morar em um dos bairros mais desejados do Recife. Este imóvel é ocupado pelo proprietário e está pronto para uma visita agende já!"
+      },
+      {
+        "listing_hash": "da540458710e",
+        "neighborhood": "Pina",
+        "subtoken_len_xlmr": 495,
+        "attribute": "aceita_animais",
+        "prob_256": 0.1131,
+        "prob_512": 0.9963,
+        "snippet_tail": "rápido aos principais eixos da cidade. Este imóvel representa uma oportunidade racional para quem prioriza o custo-benefício aliado a uma localização que reduz o tempo de deslocamento diário, sem abrir mão do conforto de um apartamento amplo e bem estruturado."
+      },
+      {
+        "listing_hash": "da540458710e",
+        "neighborhood": "Pina",
+        "subtoken_len_xlmr": 495,
+        "attribute": "vaga_garagem",
+        "prob_256": 0.4337,
+        "prob_512": 0.9907,
+        "snippet_tail": "rápido aos principais eixos da cidade. Este imóvel representa uma oportunidade racional para quem prioriza o custo-benefício aliado a uma localização que reduz o tempo de deslocamento diário, sem abrir mão do conforto de um apartamento amplo e bem estruturado."
+      },
+      {
+        "listing_hash": "4a69a135030e",
+        "neighborhood": "Graças",
+        "subtoken_len_xlmr": 610,
+        "attribute": "aceita_animais",
+        "prob_256": 0.0443,
+        "prob_512": 0.9945,
+        "snippet_tail": "praxe, inclusive cópia completa do IRPF-2026. Preencher ficha-cadastro por e-mail. *Contrato padrão, feito por um Escritório de Advocacia. *Fotos meramente ilustrativas, consultar previamente disponibilidade. **Valores podem ser alterados sem aviso prévio."
+      },
+      {
+        "listing_hash": "341674920331",
+        "neighborhood": "Espinheiro",
+        "subtoken_len_xlmr": 332,
+        "attribute": "vaga_garagem",
+        "prob_256": 0.0797,
+        "prob_512": 0.966,
+        "snippet_tail": "oferece uma vista aberta impressionante em direção sul. Desfrute de um condomínio inteligente e segurança ininterrupta, tudo isso com uma vaga coberta disponível. Viva com estilo e segurança no coração do Nordeste brasileiro. Faça deste espaço seu próximo lar!"
+      },
+      {
+        "listing_hash": "cb163154c0f4",
+        "neighborhood": "Espinheiro",
+        "subtoken_len_xlmr": 419,
+        "attribute": "elevador",
+        "prob_256": 0.0985,
+        "prob_512": 0.9939,
+        "snippet_tail": "ver. Compacto, funcional e em um dos bairros mais desejados do Recife. Perfeito para quem busca praticidade sem abrir mão de conforto e localização. As informações estão sujeitas a alterações. Consulte o corretor responsável. Chave do anúncio: zyjrTBCqQ3hXIq5k"
+      },
+      {
+        "listing_hash": "cb163154c0f4",
+        "neighborhood": "Espinheiro",
+        "subtoken_len_xlmr": 419,
+        "attribute": "portaria_acesso",
+        "prob_256": 0.0587,
+        "prob_512": 0.9971,
+        "snippet_tail": "ver. Compacto, funcional e em um dos bairros mais desejados do Recife. Perfeito para quem busca praticidade sem abrir mão de conforto e localização. As informações estão sujeitas a alterações. Consulte o corretor responsável. Chave do anúncio: zyjrTBCqQ3hXIq5k"
+      },
+      {
+        "listing_hash": "cb163154c0f4",
+        "neighborhood": "Espinheiro",
+        "subtoken_len_xlmr": 419,
+        "attribute": "lavanderia",
+        "prob_256": 0.0078,
+        "prob_512": 0.9998,
+        "snippet_tail": "ver. Compacto, funcional e em um dos bairros mais desejados do Recife. Perfeito para quem busca praticidade sem abrir mão de conforto e localização. As informações estão sujeitas a alterações. Consulte o corretor responsável. Chave do anúncio: zyjrTBCqQ3hXIq5k"
+      },
+      {
+        "listing_hash": "a1444d6f06cc",
+        "neighborhood": "Espinheiro",
+        "subtoken_len_xlmr": 420,
+        "attribute": "aceita_animais",
+        "prob_256": 0.1932,
+        "prob_512": 0.9986,
+        "snippet_tail": "para todos os membros da família. Conecte-se ao estilo de vida que você sempre sonhou e transforme este apartamento em seu novo endereço. Agende sua visita e surpreenda-se com cada detalhe! ESTUDAMOS PROPOSTAS! ACEITA FINANCIAMENTO OU CONSÓRCIO IMOBILIÁRIO. FP"
+      },
+      {
+        "listing_hash": "c339b75c9f82",
+        "neighborhood": "Aflitos",
+        "subtoken_len_xlmr": 338,
+        "attribute": "elevador",
+        "prob_256": 0.065,
+        "prob_512": 0.9898,
+        "snippet_tail": "a. Além disso, é pet friendly, possui acessibilidade universal e excelente estrutura para quem procura apartamento para alugar em Recife com conforto, mobilidade e alto padrão. Uma ótima oportunidade para viver bem em Aflitos, perto de tudo o que você precisa."
+      },
+      {
+        "listing_hash": "c339b75c9f82",
+        "neighborhood": "Aflitos",
+        "subtoken_len_xlmr": 338,
+        "attribute": "aceita_animais",
+        "prob_256": 0.0566,
+        "prob_512": 0.9975,
+        "snippet_tail": "a. Além disso, é pet friendly, possui acessibilidade universal e excelente estrutura para quem procura apartamento para alugar em Recife com conforto, mobilidade e alto padrão. Uma ótima oportunidade para viver bem em Aflitos, perto de tudo o que você precisa."
+      },
+      {
+        "listing_hash": "cc146e329545",
+        "neighborhood": "Pina",
+        "subtoken_len_xlmr": 479,
+        "attribute": "elevador",
+        "prob_256": 0.0127,
+        "prob_512": 0.9977,
+        "snippet_tail": "s: Alto Padrão, Bicicletário, Circuito de TV, Frente para o Mar, Litoral, Portão Eletrônico, Quadra Mar, Sistema de Incêndio Estrutura: Cozinha, Cozinha Americana, Elevador de Serviço, Entrada de Serviço, Lavanderia, Portaria 24h, Zelador Acabamento: Piso Frio"
+      },
+      {
+        "listing_hash": "cc146e329545",
+        "neighborhood": "Pina",
+        "subtoken_len_xlmr": 479,
+        "attribute": "lavanderia",
+        "prob_256": 0.0134,
+        "prob_512": 1.0,
+        "snippet_tail": "s: Alto Padrão, Bicicletário, Circuito de TV, Frente para o Mar, Litoral, Portão Eletrônico, Quadra Mar, Sistema de Incêndio Estrutura: Cozinha, Cozinha Americana, Elevador de Serviço, Entrada de Serviço, Lavanderia, Portaria 24h, Zelador Acabamento: Piso Frio"
+      },
+      {
+        "listing_hash": "a786b4c3f742",
+        "neighborhood": "Boa Vista",
+        "subtoken_len_xlmr": 610,
+        "attribute": "elevador",
+        "prob_256": 0.0676,
+        "prob_512": 1.0,
+        "snippet_tail": "comuns: Arqmulti. Projeto Paisagista: Luciano Lacerda. -- Garantia Locatícia: Aceita Pets: Se aceita contrato de temporada, 12 meses ou apenas 30/36 meses: Seguro Contra Incêndio Obrigatório: Consumo de água e gás individualizado: Vaga Coberta/descoberta:"
+      },
+      {
+        "listing_hash": "a786b4c3f742",
+        "neighborhood": "Boa Vista",
+        "subtoken_len_xlmr": 610,
+        "attribute": "portaria_acesso",
+        "prob_256": 0.0594,
+        "prob_512": 0.9988,
+        "snippet_tail": "comuns: Arqmulti. Projeto Paisagista: Luciano Lacerda. -- Garantia Locatícia: Aceita Pets: Se aceita contrato de temporada, 12 meses ou apenas 30/36 meses: Seguro Contra Incêndio Obrigatório: Consumo de água e gás individualizado: Vaga Coberta/descoberta:"
+      },
+      {
+        "listing_hash": "bd5c2e05d89a",
+        "neighborhood": "Imbiribeira",
+        "subtoken_len_xlmr": 601,
+        "attribute": "lavanderia",
+        "prob_256": 0.0021,
+        "prob_512": 0.9999,
+        "snippet_tail": "em. Praticidade absoluta com proximidade imediata aos melhores shoppings, colégios de referência, supermercados, hospitals de ponta e a poucos minutos da praia. --- Para mais informações, valores e agendamento de visitas com total discrição, entre em contato.."
+      },
+      {
+        "listing_hash": "0a78c18be864",
+        "neighborhood": "Graças",
+        "subtoken_len_xlmr": 422,
+        "attribute": "elevador",
+        "prob_256": 0.313,
+        "prob_512": 0.9844,
+        "snippet_tail": "radicionais, restaurantes conceituados e mercados. Investimento e Encargos: Valor de Venda: R$ 1.800.000,00 Condomínio: R$ 1.115/mês IPTU: R$ 200 Agende sua visita e encante-se pessoalmente com cada detalhe: Alexandre Menezes Corretor de Imóveis | CRECI 23.464"
+      },
+      {
+        "listing_hash": "dec24cbfebb1",
+        "neighborhood": "Jaqueira",
+        "subtoken_len_xlmr": 503,
+        "attribute": "vaga_garagem",
+        "prob_256": 0.2497,
+        "prob_512": 0.9937,
+        "snippet_tail": " Parque da Jaqueira , reunindo localização, conforto e praticidade em um único imóvel. [CONTATO_CORRETOR_REMOVIDO] .) e venha conhecer. Imóveis mobiliados com essa localização e configuração têm excelente procura na Jaqueira. Chave do anúncio: 6QS7KSgOwJ3tbfUo"
+      },
+      {
+        "listing_hash": "2f0d3fce08e3",
+        "neighborhood": "Encruzilhada",
+        "subtoken_len_xlmr": 323,
+        "attribute": "portaria_acesso",
+        "prob_256": 0.2669,
+        "prob_512": 0.9982,
+        "snippet_tail": " rápida - Gerador de emergência, poço complementar à Compesa e central de gás - Fachada em cerâmica com esquadrias em bronze e vidros verdes Tudo isso em uma localização estratégica, com fácil acesso a escolas, comércio, transporte público e serviços diversos."
+      },
+      {
+        "listing_hash": "7e7922d2560a",
+        "neighborhood": "Casa Amarela",
+        "subtoken_len_xlmr": 385,
+        "attribute": "portaria_acesso",
+        "prob_256": 0.4534,
+        "prob_512": 0.9991,
+        "snippet_tail": " Responsável Consulte valores e disponibilidade. ----------------------------------- Gostou? Entre em contato comigo e agende uma visita. Será um prazer apresentar o melhor desse e de outros empreendimentos para você e sua família morarem onde sempre sonharam."
+      }
+    ]
+  },
+  "nonlexical_positives_23": {
+    "n_cells": 23,
+    "scope_warning": "Estes 23 pares medem EXCLUSIVAMENTE revocação (recall) em positivos não capturados pelas regras lexicais. Eles NÃO medem falsos positivos nem F1 global — por exemplo, E1 (XLM-R direto) atinge 82,6% neste subconjunto por superpredição/baixa precisão, embora tenha F1 Macro global de apenas 0,5765 OOF (0,5686 médio por fold).",
+    "models": {
+      "E0a_lexical_negex_aware@1.00": {
+        "n_nonlexical_positives": 23,
+        "recalled_count": 0,
+        "paraphrase_recall": 0.0,
+        "full_gold_oof_macro_f1": 0.965
+      },
+      "E0b_tfidf_logreg@1.00": {
+        "n_nonlexical_positives": 23,
+        "recalled_count": 16,
+        "paraphrase_recall": 0.6957,
+        "full_gold_oof_macro_f1": 0.7215
+      },
+      "E1_xlmr_direct@1.00": {
+        "n_nonlexical_positives": 23,
+        "recalled_count": 19,
+        "paraphrase_recall": 0.8261,
+        "full_gold_oof_macro_f1": 0.5765
+      },
+      "E2_xlmr_kaggle_masked@0.00": {
+        "n_nonlexical_positives": 23,
+        "recalled_count": 1,
+        "paraphrase_recall": 0.0435,
+        "full_gold_oof_macro_f1": 0.5307
+      },
+      "E2_xlmr_kaggle_masked@1.00": {
+        "n_nonlexical_positives": 23,
+        "recalled_count": 11,
+        "paraphrase_recall": 0.4783,
+        "full_gold_oof_macro_f1": 0.8576
+      },
+      "E4_bertimbau_direct@1.00": {
+        "n_nonlexical_positives": 23,
+        "recalled_count": 17,
+        "paraphrase_recall": 0.7391,
+        "full_gold_oof_macro_f1": 0.6033
+      },
+      "E5a_bertimbau_zap_silver@0.00": {
+        "n_nonlexical_positives": 23,
+        "recalled_count": 15,
+        "paraphrase_recall": 0.6522,
+        "full_gold_oof_macro_f1": 0.8636
+      },
+      "E5a_bertimbau_zap_silver@1.00": {
+        "n_nonlexical_positives": 23,
+        "recalled_count": 17,
+        "paraphrase_recall": 0.7391,
+        "full_gold_oof_macro_f1": 0.9239
+      },
+      "E5b_xlmr_zap_silver@0.00": {
+        "n_nonlexical_positives": 23,
+        "recalled_count": 16,
+        "paraphrase_recall": 0.6957,
+        "full_gold_oof_macro_f1": 0.7986
+      },
+      "E5b_xlmr_zap_silver@1.00": {
+        "n_nonlexical_positives": 23,
+        "recalled_count": 18,
+        "paraphrase_recall": 0.7826,
+        "full_gold_oof_macro_f1": 0.8402
+      },
+      "E5c_xlmr_kaggle_silver@0.00": {
+        "n_nonlexical_positives": 23,
+        "recalled_count": 12,
+        "paraphrase_recall": 0.5217,
+        "full_gold_oof_macro_f1": 0.9537
+      },
+      "E5c_xlmr_kaggle_silver@1.00": {
+        "n_nonlexical_positives": 23,
+        "recalled_count": 16,
+        "paraphrase_recall": 0.6957,
+        "full_gold_oof_macro_f1": 0.9757
+      },
+      "E5c_plus_negex_hybrid@1.00": {
+        "n_nonlexical_positives": 23,
+        "recalled_count": 14,
+        "paraphrase_recall": 0.6087,
+        "full_gold_oof_macro_f1": 0.9781
+      }
+    },
+    "all_23_cases": [
+      {
+        "listing_hash": "2b5e75ac45a8",
+        "neighborhood": "Imbiribeira",
+        "attribute": "elevador",
+        "prob_e5c": 0.9932,
+        "prob_e5c_hybrid": 0.15,
+        "snippet": "Apartamento de 65 metros quadrados no bairro Boa Viagem com 2 quartos. Apartamento amplo em excelente localização, próximo ao Shopping Center Recife (500mt), 2km da praia, fácil e rápido acesso a Via "
+      },
+      {
+        "listing_hash": "d26e083f0fc6",
+        "neighborhood": "Espinheiro",
+        "attribute": "portaria_acesso",
+        "prob_e5c": 0.6706,
+        "prob_e5c_hybrid": 0.6706,
+        "snippet": "Apartamento aluguel 2 quartos na melhor localização Espinheiro!!. Apt não está mobiliado, apenas armários fixos em todos os cômodos e ar cond split. Valor com taxas R$3.900 (cond. inclui gás e não inc"
+      },
+      {
+        "listing_hash": "1486892111da",
+        "neighborhood": "Madalena",
+        "attribute": "vaga_garagem",
+        "prob_e5c": 0.123,
+        "prob_e5c_hybrid": 0.123,
+        "snippet": "Apt. Exclusivo na Av. Beira Rio, Madalena - Recife. Descubra seu novo lar na vibrante cidade de Recife, Pernambuco! Este apartamento espetacular na procurada Avenida Beira Rio, no bairro Madalena, ofe"
+      },
+      {
+        "listing_hash": "1486892111da",
+        "neighborhood": "Madalena",
+        "attribute": "portaria_acesso",
+        "prob_e5c": 0.0151,
+        "prob_e5c_hybrid": 0.0151,
+        "snippet": "Apt. Exclusivo na Av. Beira Rio, Madalena - Recife. Descubra seu novo lar na vibrante cidade de Recife, Pernambuco! Este apartamento espetacular na procurada Avenida Beira Rio, no bairro Madalena, ofe"
+      },
+      {
+        "listing_hash": "6d6c00c7fcd8",
+        "neighborhood": "Boa Vista",
+        "attribute": "portaria_acesso",
+        "prob_e5c": 0.1877,
+        "prob_e5c_hybrid": 0.1877,
+        "snippet": "Ótimo 03 Quartos, 01 Vaga, 1ºAndar Não Tem Elevador na Boa Vista Excelente Localização. *Ouvi Dizer Que Existe Paraíso na Terra, Eu Chamo Esse Pedacinho de Paraíso do Lar. *Acredito Que Você Encontrou"
+      },
+      {
+        "listing_hash": "b0836dc4bbdc",
+        "neighborhood": "Várzea",
+        "attribute": "portaria_acesso",
+        "prob_e5c": 0.8115,
+        "prob_e5c_hybrid": 0.8115,
+        "snippet": "Excelente apartamento próximo à Praça dana Várzea. Pronto para morar.. Apartamento pronto para morar com sala para dois ambientes, 2 quartos , banheiro, cozinha integrada e área de serviço. Posição na"
+      },
+      {
+        "listing_hash": "dda2579d57a0",
+        "neighborhood": "Torre",
+        "attribute": "vaga_garagem",
+        "prob_e5c": 0.995,
+        "prob_e5c_hybrid": 0.15,
+        "snippet": "Apartamento para locação no CANOPUS, TORRE, Recife, PE. Edf. Canopus - Torre Apartamento: - 51 m2 - 2 quartos - Sala para 2 ambientes - BWc social - Cozinha americana | Area de serviço - Wc de servic"
+      },
+      {
+        "listing_hash": "23d65ee00851",
+        "neighborhood": "Imbiribeira",
+        "attribute": "portaria_acesso",
+        "prob_e5c": 0.9361,
+        "prob_e5c_hybrid": 0.9361,
+        "snippet": "🏡 Seu próximo endereço pode ser pertinho da Lagoa do Araçá por R$ 1600. 2 quartos com suíte | 55 m² | Imbiribeira No Edifício Copacabana, este apartamento combina sala para dois ambientes, cozinha ame"
+      },
+      {
+        "listing_hash": "62422052e151",
+        "neighborhood": "Pina",
+        "attribute": "portaria_acesso",
+        "prob_e5c": 0.1652,
+        "prob_e5c_hybrid": 0.1652,
+        "snippet": "Parque Shopping – 36 m² | 1 Quarto | Mobiliado | Andar Alto para alugar. Unidade com 36 m², 1 quarto, totalmente mobiliada, com layout funcional e pronta para uso imediato. Apartamento em andar alto, "
+      },
+      {
+        "listing_hash": "705acd0b6191",
+        "neighborhood": "Casa Forte",
+        "attribute": "portaria_acesso",
+        "prob_e5c": 0.8189,
+        "prob_e5c_hybrid": 0.8189,
+        "snippet": "O endereço que une praticidade e sofisticação. Seu espaço inteligente no coração de Casa Forte Imagine viver em um apartamento compacto, moderno e cheio de estilo, onde cada metro quadrado foi pensado"
+      },
+      {
+        "listing_hash": "ceac135df852",
+        "neighborhood": "Casa Forte",
+        "attribute": "portaria_acesso",
+        "prob_e5c": 0.9949,
+        "prob_e5c_hybrid": 0.9949,
+        "snippet": "Seu espaço inteligente em Casa Forte Viver em um apartamento compacto, moderno e cheio de estilo é possível. Cada detalhe foi planejado para oferecer praticidade e conforto. Com 30,89 m², o Casa Forte"
+      },
+      {
+        "listing_hash": "6f72aa95a512",
+        "neighborhood": "Boa Vista",
+        "attribute": "portaria_acesso",
+        "prob_e5c": 0.9996,
+        "prob_e5c_hybrid": 0.9996,
+        "snippet": "EDF. HAUS SMART LIVING - TÉRREO: Piscina; Espaço Gourmet integrado à piscina; Lobby/Concierge; Coworking; Pet care; Lavanderia compartilhada; Delivery room; Bicicletário; Rooftop: Espaço Gourmet; Fitn"
+      },
+      {
+        "listing_hash": "dd6eb6887610",
+        "neighborhood": "Graças",
+        "attribute": "portaria_acesso",
+        "prob_e5c": 0.6429,
+        "prob_e5c_hybrid": 0.6429,
+        "snippet": "Apartamento com 1 dormitório para alugar, 34 m² por R$ 2.450,00/mês - Graças - Recife/PE. Edifício Studio Prime Graças Sala, quarto com guarda-roupa, cozinha com armários, área de serviço, wc social c"
+      },
+      {
+        "listing_hash": "663b268ac16a",
+        "neighborhood": "Boa Vista",
+        "attribute": "portaria_acesso",
+        "prob_e5c": 0.9547,
+        "prob_e5c_hybrid": 0.9547,
+        "snippet": "FLAT NA BOA VISTA. Excelente Flat para Locação na Boa Vista – Pronto para Morar! Ótima oportunidade no bairro da Boa Vista, Recife. Flat funcional, bem distribuído e estrategicamente localizado na Av."
+      },
+      {
+        "listing_hash": "3f85ffd81a2c",
+        "neighborhood": "Tamarineira",
+        "attribute": "lavanderia",
+        "prob_e5c": 0.8731,
+        "prob_e5c_hybrid": 0.8731,
+        "snippet": "Apartamento para locação, TAMARINEIRA, Recife, PE. VALOR COM TODAS AS TAXAS 3.400,00 Dois quartos um banheiro social Cozinha americana com área de serviço integrada Sala dois ambientes Uma vaga de g"
+      },
+      {
+        "listing_hash": "aecee96c5a36",
+        "neighborhood": "Paissandu",
+        "attribute": "mobiliado",
+        "prob_e5c": 0.001,
+        "prob_e5c_hybrid": 0.001,
+        "snippet": "Apartamento para locação no VERSATTI RESIDENCE &amp; SERVICE, PAISSANDU, Recife, PE. Aluguel de apartamento com 1 quarto e com mobília no bairro do paysssandu valor 3.000. As taxas inclusas Código :"
+      },
+      {
+        "listing_hash": "0f6eb9033cab",
+        "neighborhood": "Caxangá",
+        "attribute": "vaga_garagem",
+        "prob_e5c": 0.9677,
+        "prob_e5c_hybrid": 0.9677,
+        "snippet": "Apartamento 2 quartos · CAXANGÁ, Recife. Venha desfrutar da maior área de lazer da região. Próximo a UFPE E UFRPE Valor do Pacote de locação inclui: Seguro Fiança, Condomínio, água, gás e IPTU. 2 quar"
+      },
+      {
+        "listing_hash": "56593ba3c482",
+        "neighborhood": "Recife",
+        "attribute": "portaria_acesso",
+        "prob_e5c": 0.6664,
+        "prob_e5c_hybrid": 0.6664,
+        "snippet": "Aluguel - Apartamento 2 Quartos - Bairro do Recife - Mobiliado. Aluguel de apartamento - Bairro do Recife - Recife/PE. - 2 quartos, sendo 1 suíte; - Sala dois ambientes; - Banheiro social; - Cozinha; "
+      },
+      {
+        "listing_hash": "7abd7c81d744",
+        "neighborhood": "Boa Viagem",
+        "attribute": "portaria_acesso",
+        "prob_e5c": 0.9297,
+        "prob_e5c_hybrid": 0.9297,
+        "snippet": "Imóvel para aluguel tem 54 metros quadrados com 2 quartos em Boa Viagem - Recife - PE. O imóvel no bairro Boa Viagem possui 54 metros quadrados com 2 quartos sendo 1 suite e 1 banheiro Possui espaço g"
+      },
+      {
+        "listing_hash": "8fcaffa2c412",
+        "neighborhood": "Rosarinho",
+        "attribute": "mobiliado",
+        "prob_e5c": 0.0076,
+        "prob_e5c_hybrid": 0.0076,
+        "snippet": "FLAT para aluguel com 33 metros quadrados com 1 quarto em Rosarinho - Recife - PE. O FLAT no bairro Rosarinho possui 33 metros quadrados com 1 quarto e 1 banheiro. Excelente bairro para se morar, com "
+      },
+      {
+        "listing_hash": "4d4035e3171c",
+        "neighborhood": "Iputinga",
+        "attribute": "portaria_acesso",
+        "prob_e5c": 0.8877,
+        "prob_e5c_hybrid": 0.8877,
+        "snippet": "Imóvel para venda possui 45 metros quadrados com 2 quartos em Iputinga - Recife - PE. O imóvel está localizado no bairro Iputinga tem 45 metros quadrados com 2 quartos sendo 1 suite e 1 banheiro Possu"
+      },
+      {
+        "listing_hash": "7874dca836d8",
+        "neighborhood": "Jardim São Paulo",
+        "attribute": "portaria_acesso",
+        "prob_e5c": 0.8357,
+        "prob_e5c_hybrid": 0.8357,
+        "snippet": "CEci- Apartamento com 2 Quartos à venda, 49m² - Jardim São Paulo. Entre em contato com: Cecília Simone (81) 9 85 41 71 98 [CONTATO_CORRETOR_REMOVIDO] [CRECI_REMOVIDO] Valerão Mendes Imobiliária O imóv"
+      },
+      {
+        "listing_hash": "fbec7ebd5d3b",
+        "neighborhood": "Poço",
+        "attribute": "vaga_garagem",
+        "prob_e5c": 0.0389,
+        "prob_e5c_hybrid": 0.0389,
+        "snippet": "Apartamento à Venda em Poço da panela. Excelente localização no Poço da Panela próximo do novo Parque, andar alto nascente 196m² área útil varanda integrada a sala cortina de vidro todo ambientado exc"
+      }
+    ]
+  }
+}

@@ -1,0 +1,710 @@
+{
+  "protocol": "Strictly controlled context ablation: identical XLM-R backbone, Kaggle EN -> ZAP Silver PT-BR cascade, Masked Weighted BCE, Mosbach schedule, seed=42, 5-fold CV",
+  "auxiliary_256_train_info": {
+    "kaggle_256": {
+      "best_val_macro_f1": 0.9493147023492416,
+      "best_val_loss": 0.06258993595838547,
+      "best_epoch": 3,
+      "epochs_configured": 3,
+      "train_seconds": 548.04,
+      "peak_vram_gb": 5.366,
+      "precision_mode": "bf16",
+      "total_params": 278048262,
+      "trainable_params": 278048262
+    },
+    "kaggle_256_test_macro_f1": 0.9348,
+    "silver_256": {
+      "best_val_macro_f1": 0.9765822807536066,
+      "best_val_loss": 0.0802212804555893,
+      "best_epoch": 5,
+      "epochs_configured": 5,
+      "train_seconds": 65.17,
+      "peak_vram_gb": 5.36,
+      "precision_mode": "bf16",
+      "total_params": 278048262,
+      "trainable_params": 278048262
+    }
+  },
+  "e5c_controlled_by_fraction": {
+    "0.00": {
+      "e5c_256_fold_macro_mean": 0.9101,
+      "e5c_256_fold_macro_sd": 0.0303,
+      "e5c_256_fold_micro_mean": 0.91,
+      "e5c_256_ece_cal_mean": 0.0562,
+      "e5c_512_fold_macro_mean": 0.9538,
+      "e5c_512_fold_macro_sd": 0.0108,
+      "e5c_512_fold_micro_mean": 0.936,
+      "e5c_512_ece_cal_mean": 0.0443,
+      "delta_fold_macro_pp": 4.38
+    },
+    "0.25": {
+      "e5c_256_fold_macro_mean": 0.9164,
+      "e5c_256_fold_macro_sd": 0.0341,
+      "e5c_256_fold_micro_mean": 0.9224,
+      "e5c_256_ece_cal_mean": 0.0487,
+      "e5c_512_fold_macro_mean": 0.9624,
+      "e5c_512_fold_macro_sd": 0.0163,
+      "e5c_512_fold_micro_mean": 0.9543,
+      "e5c_512_ece_cal_mean": 0.0326,
+      "delta_fold_macro_pp": 4.6
+    },
+    "0.50": {
+      "e5c_256_fold_macro_mean": 0.9222,
+      "e5c_256_fold_macro_sd": 0.0374,
+      "e5c_256_fold_micro_mean": 0.9281,
+      "e5c_256_ece_cal_mean": 0.0404,
+      "e5c_512_fold_macro_mean": 0.9626,
+      "e5c_512_fold_macro_sd": 0.0162,
+      "e5c_512_fold_micro_mean": 0.9589,
+      "e5c_512_ece_cal_mean": 0.0274,
+      "delta_fold_macro_pp": 4.04
+    },
+    "1.00": {
+      "e5c_256_fold_macro_mean": 0.9174,
+      "e5c_256_fold_macro_sd": 0.0373,
+      "e5c_256_fold_micro_mean": 0.9273,
+      "e5c_256_ece_cal_mean": 0.042,
+      "e5c_512_fold_macro_mean": 0.9756,
+      "e5c_512_fold_macro_sd": 0.0112,
+      "e5c_512_fold_micro_mean": 0.9729,
+      "e5c_512_ece_cal_mean": 0.0257,
+      "delta_fold_macro_pp": 5.83
+    }
+  },
+  "e5c_100pct_oof_reconciled": {
+    "e5c_256": {
+      "macro_f1": 0.9214,
+      "micro_f1": 0.9273,
+      "ece_cal": 0.0347,
+      "fp": 31,
+      "fn": 38,
+      "total_errors": 69,
+      "fn_in_gt256_subtokens": 27
+    },
+    "e5c_512": {
+      "macro_f1": 0.9757,
+      "micro_f1": 0.9729,
+      "ece_cal": 0.0123,
+      "fp": 14,
+      "fn": 12,
+      "total_errors": 26,
+      "fn_in_gt256_subtokens": 6
+    },
+    "delta_oof_macro_pp": 5.43,
+    "bootstrap_512_vs_256": {
+      "delta_oof": 0.0543,
+      "ci95_low": 0.0326,
+      "ci95_high": 0.0795,
+      "p_value_two_sided": 0.0,
+      "significant_p005": true
+    },
+    "fn256_recovered_by_512_total": 32,
+    "fn256_recovered_in_gt256_truncated": 25,
+    "truncated_gold_count": 72,
+    "truncated_recovery_examples": [
+      {
+        "listing_hash": "af1d2be8e2d5",
+        "neighborhood": "Boa Viagem",
+        "subtoken_len_xlmr": 536,
+        "attribute": "lavanderia",
+        "prob_256": 0.0253,
+        "prob_512": 0.9841,
+        "snippet_tail": "sagem e relaxamento [1] Praticidade e Business • Espaço Coworking (estações de trabalho com internet) • Salas de reuniões executivas • Brinquedoteca / Espaço kids • Lavanderia coletiva equipada (sistema pay-per-use) [1, 2, 3] Chave do anúncio: rzdBjSihDV1TY9NV"
+      },
+      {
+        "listing_hash": "6a33861b7179",
+        "neighborhood": "Várzea",
+        "subtoken_len_xlmr": 572,
+        "attribute": "vaga_garagem",
+        "prob_256": 0.4336,
+        "prob_512": 0.7302,
+        "snippet_tail": "oral moderna ,porém com muita planta ,madeira e rústica .feita com todos os ambientes de living integrados (desdenho living até a piscina). Venderemos com tudo ,exceto com decoração solta). Incluso os 4 tapetes. Todos os quartos possuem ar-condicionado e cama."
+      },
+      {
+        "listing_hash": "a1ca856241db",
+        "neighborhood": "Boa Viagem",
+        "subtoken_len_xlmr": 380,
+        "attribute": "elevador",
+        "prob_256": 0.0771,
+        "prob_512": 0.9944,
+        "snippet_tail": "• Jardim • Bicicletário • Portaria 24h • Portão eletrônico • Condomínio fechado • Elevador • Acesso para deficientes • Aceita animais de estimação 💰 Aluguel: R$ 5.000/mês — condomínio e IPTU já inclusos! Garantia: Caução 📲 Entre em contato e agende sua visita!"
+      },
+      {
+        "listing_hash": "a1ca856241db",
+        "neighborhood": "Boa Viagem",
+        "subtoken_len_xlmr": 380,
+        "attribute": "aceita_animais",
+        "prob_256": 0.0547,
+        "prob_512": 0.9972,
+        "snippet_tail": "• Jardim • Bicicletário • Portaria 24h • Portão eletrônico • Condomínio fechado • Elevador • Acesso para deficientes • Aceita animais de estimação 💰 Aluguel: R$ 5.000/mês — condomínio e IPTU já inclusos! Garantia: Caução 📲 Entre em contato e agende sua visita!"
+      },
+      {
+        "listing_hash": "b1e7a2589541",
+        "neighborhood": "Boa Viagem",
+        "subtoken_len_xlmr": 345,
+        "attribute": "aceita_animais",
+        "prob_256": 0.3067,
+        "prob_512": 0.9999,
+        "snippet_tail": "al para quem busca qualidade de vida em uma área residencial, cheia de conveniência e acessibilidade. Não perca a oportunidade de morar em um dos bairros mais desejados do Recife. Este imóvel é ocupado pelo proprietário e está pronto para uma visita agende já!"
+      },
+      {
+        "listing_hash": "b1e7a2589541",
+        "neighborhood": "Boa Viagem",
+        "subtoken_len_xlmr": 345,
+        "attribute": "vaga_garagem",
+        "prob_256": 0.2059,
+        "prob_512": 0.9664,
+        "snippet_tail": "al para quem busca qualidade de vida em uma área residencial, cheia de conveniência e acessibilidade. Não perca a oportunidade de morar em um dos bairros mais desejados do Recife. Este imóvel é ocupado pelo proprietário e está pronto para uma visita agende já!"
+      },
+      {
+        "listing_hash": "da540458710e",
+        "neighborhood": "Pina",
+        "subtoken_len_xlmr": 495,
+        "attribute": "aceita_animais",
+        "prob_256": 0.1131,
+        "prob_512": 0.9963,
+        "snippet_tail": "rápido aos principais eixos da cidade. Este imóvel representa uma oportunidade racional para quem prioriza o custo-benefício aliado a uma localização que reduz o tempo de deslocamento diário, sem abrir mão do conforto de um apartamento amplo e bem estruturado."
+      },
+      {
+        "listing_hash": "da540458710e",
+        "neighborhood": "Pina",
+        "subtoken_len_xlmr": 495,
+        "attribute": "vaga_garagem",
+        "prob_256": 0.4337,
+        "prob_512": 0.9907,
+        "snippet_tail": "rápido aos principais eixos da cidade. Este imóvel representa uma oportunidade racional para quem prioriza o custo-benefício aliado a uma localização que reduz o tempo de deslocamento diário, sem abrir mão do conforto de um apartamento amplo e bem estruturado."
+      },
+      {
+        "listing_hash": "4a69a135030e",
+        "neighborhood": "Graças",
+        "subtoken_len_xlmr": 610,
+        "attribute": "aceita_animais",
+        "prob_256": 0.0443,
+        "prob_512": 0.9945,
+        "snippet_tail": "praxe, inclusive cópia completa do IRPF-2026. Preencher ficha-cadastro por e-mail. *Contrato padrão, feito por um Escritório de Advocacia. *Fotos meramente ilustrativas, consultar previamente disponibilidade. **Valores podem ser alterados sem aviso prévio."
+      },
+      {
+        "listing_hash": "341674920331",
+        "neighborhood": "Espinheiro",
+        "subtoken_len_xlmr": 332,
+        "attribute": "vaga_garagem",
+        "prob_256": 0.0797,
+        "prob_512": 0.966,
+        "snippet_tail": "oferece uma vista aberta impressionante em direção sul. Desfrute de um condomínio inteligente e segurança ininterrupta, tudo isso com uma vaga coberta disponível. Viva com estilo e segurança no coração do Nordeste brasileiro. Faça deste espaço seu próximo lar!"
+      },
+      {
+        "listing_hash": "cb163154c0f4",
+        "neighborhood": "Espinheiro",
+        "subtoken_len_xlmr": 419,
+        "attribute": "elevador",
+        "prob_256": 0.0985,
+        "prob_512": 0.9939,
+        "snippet_tail": "ver. Compacto, funcional e em um dos bairros mais desejados do Recife. Perfeito para quem busca praticidade sem abrir mão de conforto e localização. As informações estão sujeitas a alterações. Consulte o corretor responsável. Chave do anúncio: zyjrTBCqQ3hXIq5k"
+      },
+      {
+        "listing_hash": "cb163154c0f4",
+        "neighborhood": "Espinheiro",
+        "subtoken_len_xlmr": 419,
+        "attribute": "portaria_acesso",
+        "prob_256": 0.0587,
+        "prob_512": 0.9971,
+        "snippet_tail": "ver. Compacto, funcional e em um dos bairros mais desejados do Recife. Perfeito para quem busca praticidade sem abrir mão de conforto e localização. As informações estão sujeitas a alterações. Consulte o corretor responsável. Chave do anúncio: zyjrTBCqQ3hXIq5k"
+      },
+      {
+        "listing_hash": "cb163154c0f4",
+        "neighborhood": "Espinheiro",
+        "subtoken_len_xlmr": 419,
+        "attribute": "lavanderia",
+        "prob_256": 0.0078,
+        "prob_512": 0.9998,
+        "snippet_tail": "ver. Compacto, funcional e em um dos bairros mais desejados do Recife. Perfeito para quem busca praticidade sem abrir mão de conforto e localização. As informações estão sujeitas a alterações. Consulte o corretor responsável. Chave do anúncio: zyjrTBCqQ3hXIq5k"
+      },
+      {
+        "listing_hash": "a1444d6f06cc",
+        "neighborhood": "Espinheiro",
+        "subtoken_len_xlmr": 420,
+        "attribute": "aceita_animais",
+        "prob_256": 0.1932,
+        "prob_512": 0.9986,
+        "snippet_tail": "para todos os membros da família. Conecte-se ao estilo de vida que você sempre sonhou e transforme este apartamento em seu novo endereço. Agende sua visita e surpreenda-se com cada detalhe! ESTUDAMOS PROPOSTAS! ACEITA FINANCIAMENTO OU CONSÓRCIO IMOBILIÁRIO. FP"
+      },
+      {
+        "listing_hash": "c339b75c9f82",
+        "neighborhood": "Aflitos",
+        "subtoken_len_xlmr": 338,
+        "attribute": "elevador",
+        "prob_256": 0.065,
+        "prob_512": 0.9898,
+        "snippet_tail": "a. Além disso, é pet friendly, possui acessibilidade universal e excelente estrutura para quem procura apartamento para alugar em Recife com conforto, mobilidade e alto padrão. Uma ótima oportunidade para viver bem em Aflitos, perto de tudo o que você precisa."
+      },
+      {
+        "listing_hash": "c339b75c9f82",
+        "neighborhood": "Aflitos",
+        "subtoken_len_xlmr": 338,
+        "attribute": "aceita_animais",
+        "prob_256": 0.0566,
+        "prob_512": 0.9975,
+        "snippet_tail": "a. Além disso, é pet friendly, possui acessibilidade universal e excelente estrutura para quem procura apartamento para alugar em Recife com conforto, mobilidade e alto padrão. Uma ótima oportunidade para viver bem em Aflitos, perto de tudo o que você precisa."
+      },
+      {
+        "listing_hash": "cc146e329545",
+        "neighborhood": "Pina",
+        "subtoken_len_xlmr": 479,
+        "attribute": "elevador",
+        "prob_256": 0.0127,
+        "prob_512": 0.9977,
+        "snippet_tail": "s: Alto Padrão, Bicicletário, Circuito de TV, Frente para o Mar, Litoral, Portão Eletrônico, Quadra Mar, Sistema de Incêndio Estrutura: Cozinha, Cozinha Americana, Elevador de Serviço, Entrada de Serviço, Lavanderia, Portaria 24h, Zelador Acabamento: Piso Frio"
+      },
+      {
+        "listing_hash": "cc146e329545",
+        "neighborhood": "Pina",
+        "subtoken_len_xlmr": 479,
+        "attribute": "lavanderia",
+        "prob_256": 0.0134,
+        "prob_512": 1.0,
+        "snippet_tail": "s: Alto Padrão, Bicicletário, Circuito de TV, Frente para o Mar, Litoral, Portão Eletrônico, Quadra Mar, Sistema de Incêndio Estrutura: Cozinha, Cozinha Americana, Elevador de Serviço, Entrada de Serviço, Lavanderia, Portaria 24h, Zelador Acabamento: Piso Frio"
+      },
+      {
+        "listing_hash": "a786b4c3f742",
+        "neighborhood": "Boa Vista",
+        "subtoken_len_xlmr": 610,
+        "attribute": "elevador",
+        "prob_256": 0.0676,
+        "prob_512": 1.0,
+        "snippet_tail": "comuns: Arqmulti. Projeto Paisagista: Luciano Lacerda. -- Garantia Locatícia: Aceita Pets: Se aceita contrato de temporada, 12 meses ou apenas 30/36 meses: Seguro Contra Incêndio Obrigatório: Consumo de água e gás individualizado: Vaga Coberta/descoberta:"
+      },
+      {
+        "listing_hash": "a786b4c3f742",
+        "neighborhood": "Boa Vista",
+        "subtoken_len_xlmr": 610,
+        "attribute": "portaria_acesso",
+        "prob_256": 0.0594,
+        "prob_512": 0.9988,
+        "snippet_tail": "comuns: Arqmulti. Projeto Paisagista: Luciano Lacerda. -- Garantia Locatícia: Aceita Pets: Se aceita contrato de temporada, 12 meses ou apenas 30/36 meses: Seguro Contra Incêndio Obrigatório: Consumo de água e gás individualizado: Vaga Coberta/descoberta:"
+      },
+      {
+        "listing_hash": "bd5c2e05d89a",
+        "neighborhood": "Imbiribeira",
+        "subtoken_len_xlmr": 601,
+        "attribute": "lavanderia",
+        "prob_256": 0.0021,
+        "prob_512": 0.9999,
+        "snippet_tail": "em. Praticidade absoluta com proximidade imediata aos melhores shoppings, colégios de referência, supermercados, hospitals de ponta e a poucos minutos da praia. --- Para mais informações, valores e agendamento de visitas com total discrição, entre em contato.."
+      },
+      {
+        "listing_hash": "0a78c18be864",
+        "neighborhood": "Graças",
+        "subtoken_len_xlmr": 422,
+        "attribute": "elevador",
+        "prob_256": 0.313,
+        "prob_512": 0.9844,
+        "snippet_tail": "radicionais, restaurantes conceituados e mercados. Investimento e Encargos: Valor de Venda: R$ 1.800.000,00 Condomínio: R$ 1.115/mês IPTU: R$ 200 Agende sua visita e encante-se pessoalmente com cada detalhe: Alexandre Menezes Corretor de Imóveis | CRECI 23.464"
+      },
+      {
+        "listing_hash": "dec24cbfebb1",
+        "neighborhood": "Jaqueira",
+        "subtoken_len_xlmr": 503,
+        "attribute": "vaga_garagem",
+        "prob_256": 0.2497,
+        "prob_512": 0.9937,
+        "snippet_tail": " Parque da Jaqueira , reunindo localização, conforto e praticidade em um único imóvel. [CONTATO_CORRETOR_REMOVIDO] .) e venha conhecer. Imóveis mobiliados com essa localização e configuração têm excelente procura na Jaqueira. Chave do anúncio: 6QS7KSgOwJ3tbfUo"
+      },
+      {
+        "listing_hash": "2f0d3fce08e3",
+        "neighborhood": "Encruzilhada",
+        "subtoken_len_xlmr": 323,
+        "attribute": "portaria_acesso",
+        "prob_256": 0.2669,
+        "prob_512": 0.9982,
+        "snippet_tail": " rápida - Gerador de emergência, poço complementar à Compesa e central de gás - Fachada em cerâmica com esquadrias em bronze e vidros verdes Tudo isso em uma localização estratégica, com fácil acesso a escolas, comércio, transporte público e serviços diversos."
+      },
+      {
+        "listing_hash": "7e7922d2560a",
+        "neighborhood": "Casa Amarela",
+        "subtoken_len_xlmr": 385,
+        "attribute": "portaria_acesso",
+        "prob_256": 0.4534,
+        "prob_512": 0.9991,
+        "snippet_tail": " Responsável Consulte valores e disponibilidade. ----------------------------------- Gostou? Entre em contato comigo e agende uma visita. Será um prazer apresentar o melhor desse e de outros empreendimentos para você e sua família morarem onde sempre sonharam."
+      }
+    ]
+  },
+  "shared_arms_256_vs_512": {
+    "E2_xlmr_kaggle_masked@0.00_s42": {
+      "f1_256": 0.3927,
+      "f1_512": 0.5281,
+      "delta_pp": 13.54
+    },
+    "E2_xlmr_kaggle_masked@1.00_s42": {
+      "f1_256": 0.8666,
+      "f1_512": 0.8572,
+      "delta_pp": -0.94
+    },
+    "E3_xlmr_kaggle_unmasked_an@0.00_s42": {
+      "f1_256": 0.3145,
+      "f1_512": 0.336,
+      "delta_pp": 2.15
+    },
+    "E5a_bertimbau_zap_silver@0.00_s42": {
+      "f1_256": 0.81,
+      "f1_512": 0.8632,
+      "delta_pp": 5.32
+    },
+    "E5a_bertimbau_zap_silver@1.00_s42": {
+      "f1_256": 0.8607,
+      "f1_512": 0.9235,
+      "delta_pp": 6.28
+    },
+    "E5b_xlmr_zap_silver@0.00_s42": {
+      "f1_256": 0.7726,
+      "f1_512": 0.7987,
+      "delta_pp": 2.61
+    },
+    "E5b_xlmr_zap_silver@1.00_s42": {
+      "f1_256": 0.7871,
+      "f1_512": 0.8392,
+      "delta_pp": 5.22
+    }
+  },
+  "combined_gain_note": {
+    "previous_256_winner_key": "E6b_E2_xlmr_kaggle_masked_asl_m10@1.00_s42",
+    "previous_256_winner_fold_macro": 0.8724,
+    "current_512_winner_fold_macro": 0.9756,
+    "combined_configuration_gain_pp": 10.32,
+    "explanation": "+10.32 p.p. compara E6b_E2_asl_m10@256 (0.8724) com E5c@512 (0.9756) — é um ganho combinado (cascata + BCE + janela 512), não efeito isolado do contexto."
+  },
+  "runs_256_full": {
+    "E5c_xlmr_kaggle_silver@0.00_s42": {
+      "arm_id": "E5c_xlmr_kaggle_silver_256",
+      "fraction": 0.0,
+      "seed": 42,
+      "n_folds": 5,
+      "macro_f1_mean": 0.9100719813961973,
+      "macro_f1_sd": 0.030347576373235645,
+      "inner_val_macro_f1_mean": null,
+      "inner_val_macro_f1_sd": 0.0,
+      "micro_f1_mean": 0.9099660045505897,
+      "micro_f1_sd": 0.015525157271861724,
+      "ece_raw_mean": 0.05622116297581377,
+      "ece_cal_mean": 0.05622116297581377,
+      "brier_raw_mean": 0.06366474084557805,
+      "brier_cal_mean": 0.06366474084557805,
+      "tau_mean": 1.0,
+      "tau_sd": 0.0,
+      "peak_vram_gb_max": 0.0,
+      "train_seconds_total": 0.0,
+      "per_attribute": {
+        "elevador": {
+          "precision_mean": 0.8429571254339058,
+          "precision_sd": 0.08293864903248296,
+          "recall_mean": 0.9375,
+          "recall_sd": 0.04419417382415922,
+          "f1_mean": 0.8841311489868365,
+          "f1_sd": 0.03203563706626531,
+          "support_pos_total": 80
+        },
+        "aceita_animais": {
+          "precision_mean": 1.0,
+          "precision_sd": 0.0,
+          "recall_mean": 0.8357142857142857,
+          "recall_sd": 0.23602522781106539,
+          "f1_mean": 0.8933333333333333,
+          "f1_sd": 0.16733200530681513,
+          "support_pos_total": 39
+        },
+        "vaga_garagem": {
+          "precision_mean": 0.8550135581320042,
+          "precision_sd": 0.06196634332360797,
+          "recall_mean": 0.9862068965517242,
+          "recall_sd": 0.01888698474155743,
+          "f1_mean": 0.914846364485898,
+          "f1_sd": 0.03633935576357785,
+          "support_pos_total": 145
+        },
+        "mobiliado": {
+          "precision_mean": 0.9800000000000001,
+          "precision_sd": 0.04472135954999579,
+          "recall_mean": 0.9272727272727274,
+          "recall_sd": 0.07606000241218867,
+          "f1_mean": 0.9523809523809523,
+          "f1_sd": 0.0583211843519804,
+          "support_pos_total": 56
+        },
+        "portaria_acesso": {
+          "precision_mean": 0.903815186423882,
+          "precision_sd": 0.05826354057419622,
+          "recall_mean": 0.8974637681159422,
+          "recall_sd": 0.058710746851332186,
+          "f1_mean": 0.897980985548706,
+          "f1_sd": 0.018528064693430123,
+          "support_pos_total": 118
+        },
+        "lavanderia": {
+          "precision_mean": 0.9777777777777779,
+          "precision_sd": 0.04969039949999535,
+          "recall_mean": 0.875,
+          "recall_sd": 0.125,
+          "f1_mean": 0.9177591036414565,
+          "f1_sd": 0.0610392361891719,
+          "support_pos_total": 40
+        }
+      },
+      "fold_macro_f1s": [
+        0.8695322168137943,
+        0.9205627705627705,
+        0.9300794727660401,
+        0.8878929349517585,
+        0.9422925118866227
+      ]
+    },
+    "E5c_xlmr_kaggle_silver@0.25_s42": {
+      "arm_id": "E5c_xlmr_kaggle_silver_256",
+      "fraction": 0.25,
+      "seed": 42,
+      "n_folds": 5,
+      "macro_f1_mean": 0.9164005755992346,
+      "macro_f1_sd": 0.03414114425589033,
+      "inner_val_macro_f1_mean": 0.9454398560434724,
+      "inner_val_macro_f1_sd": 0.03229891108091096,
+      "micro_f1_mean": 0.9224393879859658,
+      "micro_f1_sd": 0.02240623183944891,
+      "ece_raw_mean": 0.048875463197636235,
+      "ece_cal_mean": 0.04871683168300821,
+      "brier_raw_mean": 0.05538653861971069,
+      "brier_cal_mean": 0.05434717772314812,
+      "tau_mean": 1.2246844719547318,
+      "tau_sd": 0.2911260879355493,
+      "peak_vram_gb_max": 5.36,
+      "train_seconds_total": 27.8,
+      "per_attribute": {
+        "elevador": {
+          "precision_mean": 0.8977756892230577,
+          "precision_sd": 0.11474741116296792,
+          "recall_mean": 0.9125,
+          "recall_sd": 0.07126096406869611,
+          "f1_mean": 0.8978785558957971,
+          "f1_sd": 0.03734287584981074,
+          "support_pos_total": 80
+        },
+        "aceita_animais": {
+          "precision_mean": 0.975,
+          "precision_sd": 0.055901699437494734,
+          "recall_mean": 0.8357142857142857,
+          "recall_sd": 0.23602522781106539,
+          "f1_mean": 0.8816666666666666,
+          "f1_sd": 0.16587311080729417,
+          "support_pos_total": 39
+        },
+        "vaga_garagem": {
+          "precision_mean": 0.9173118279569892,
+          "precision_sd": 0.052136887139319146,
+          "recall_mean": 0.9724137931034484,
+          "recall_sd": 0.015421158465515773,
+          "f1_mean": 0.9437102898953414,
+          "f1_sd": 0.034001834968323895,
+          "support_pos_total": 145
+        },
+        "mobiliado": {
+          "precision_mean": 0.9800000000000001,
+          "precision_sd": 0.04472135954999579,
+          "recall_mean": 0.9272727272727274,
+          "recall_sd": 0.07606000241218867,
+          "f1_mean": 0.9523809523809523,
+          "f1_sd": 0.0583211843519804,
+          "support_pos_total": 56
+        },
+        "portaria_acesso": {
+          "precision_mean": 0.9254408634843416,
+          "precision_sd": 0.05189132310198886,
+          "recall_mean": 0.8894927536231882,
+          "recall_sd": 0.049330611609384435,
+          "f1_mean": 0.905007885115193,
+          "f1_sd": 0.011714289673676588,
+          "support_pos_total": 118
+        },
+        "lavanderia": {
+          "precision_mean": 0.9777777777777779,
+          "precision_sd": 0.04969039949999535,
+          "recall_mean": 0.875,
+          "recall_sd": 0.125,
+          "f1_mean": 0.9177591036414565,
+          "f1_sd": 0.0610392361891719,
+          "support_pos_total": 40
+        }
+      },
+      "fold_macro_f1s": [
+        0.8774464248893493,
+        0.9119619316653215,
+        0.9560429606625259,
+        0.8904657819411917,
+        0.9460857788377844
+      ]
+    },
+    "E5c_xlmr_kaggle_silver@0.50_s42": {
+      "arm_id": "E5c_xlmr_kaggle_silver_256",
+      "fraction": 0.5,
+      "seed": 42,
+      "n_folds": 5,
+      "macro_f1_mean": 0.9222473541083527,
+      "macro_f1_sd": 0.03743416959908003,
+      "inner_val_macro_f1_mean": 0.9635148560850153,
+      "inner_val_macro_f1_sd": 0.011873544179971229,
+      "micro_f1_mean": 0.9281234735313264,
+      "micro_f1_sd": 0.02463539716646286,
+      "ece_raw_mean": 0.042192898425600055,
+      "ece_cal_mean": 0.04042001577353153,
+      "brier_raw_mean": 0.05020839787803827,
+      "brier_cal_mean": 0.04986741619368708,
+      "tau_mean": 1.0985702740700625,
+      "tau_sd": 0.06841991953507363,
+      "peak_vram_gb_max": 5.366,
+      "train_seconds_total": 38.82,
+      "per_attribute": {
+        "elevador": {
+          "precision_mean": 0.9315583075335396,
+          "precision_sd": 0.07034681314448704,
+          "recall_mean": 0.9125,
+          "recall_sd": 0.07126096406869611,
+          "f1_mean": 0.9181792178900077,
+          "f1_sd": 0.028484964025233987,
+          "support_pos_total": 80
+        },
+        "aceita_animais": {
+          "precision_mean": 1.0,
+          "precision_sd": 0.0,
+          "recall_mean": 0.8357142857142857,
+          "recall_sd": 0.23602522781106539,
+          "f1_mean": 0.8933333333333333,
+          "f1_sd": 0.16733200530681513,
+          "support_pos_total": 39
+        },
+        "vaga_garagem": {
+          "precision_mean": 0.9480573653265534,
+          "precision_sd": 0.0468020172305255,
+          "recall_mean": 0.9586206896551724,
+          "recall_sd": 0.028850345742554347,
+          "f1_mean": 0.9523741660539138,
+          "f1_sd": 0.02075625682943086,
+          "support_pos_total": 145
+        },
+        "mobiliado": {
+          "precision_mean": 0.9800000000000001,
+          "precision_sd": 0.04472135954999579,
+          "recall_mean": 0.9272727272727274,
+          "recall_sd": 0.07606000241218867,
+          "f1_mean": 0.9523809523809523,
+          "f1_sd": 0.0583211843519804,
+          "support_pos_total": 56
+        },
+        "portaria_acesso": {
+          "precision_mean": 0.8985297805642632,
+          "precision_sd": 0.06692583891169286,
+          "recall_mean": 0.9068840579710145,
+          "recall_sd": 0.06827331112193255,
+          "f1_mean": 0.8994573513504521,
+          "f1_sd": 0.035373264326820156,
+          "support_pos_total": 118
+        },
+        "lavanderia": {
+          "precision_mean": 0.9777777777777779,
+          "precision_sd": 0.04969039949999535,
+          "recall_mean": 0.875,
+          "recall_sd": 0.125,
+          "f1_mean": 0.9177591036414565,
+          "f1_sd": 0.0610392361891719,
+          "support_pos_total": 40
+        }
+      },
+      "fold_macro_f1s": [
+        0.874896333814668,
+        0.9239503328213005,
+        0.9598163996781509,
+        0.8953338176774124,
+        0.9572398865502314
+      ]
+    },
+    "E5c_xlmr_kaggle_silver@1.00_s42": {
+      "arm_id": "E5c_xlmr_kaggle_silver_256",
+      "fraction": 1.0,
+      "seed": 42,
+      "n_folds": 5,
+      "macro_f1_mean": 0.9173749729873399,
+      "macro_f1_sd": 0.03726161345700602,
+      "inner_val_macro_f1_mean": 0.9483719917034099,
+      "inner_val_macro_f1_sd": 0.025775071555829608,
+      "micro_f1_mean": 0.927277949984963,
+      "micro_f1_sd": 0.020901882120155767,
+      "ece_raw_mean": 0.03896530341034814,
+      "ece_cal_mean": 0.042001422996549284,
+      "brier_raw_mean": 0.04845204984566866,
+      "brier_cal_mean": 0.04877152650149681,
+      "tau_mean": 1.0902604632898716,
+      "tau_sd": 0.16473007828190134,
+      "peak_vram_gb_max": 5.36,
+      "train_seconds_total": 43.17,
+      "per_attribute": {
+        "elevador": {
+          "precision_mean": 0.9424019607843137,
+          "precision_sd": 0.06811124133132476,
+          "recall_mean": 0.925,
+          "recall_sd": 0.06846531968814576,
+          "f1_mean": 0.9307687140990485,
+          "f1_sd": 0.040132990989453964,
+          "support_pos_total": 80
+        },
+        "aceita_animais": {
+          "precision_mean": 0.9099999999999999,
+          "precision_sd": 0.12449899597988731,
+          "recall_mean": 0.8357142857142857,
+          "recall_sd": 0.23602522781106539,
+          "f1_mean": 0.8602020202020203,
+          "f1_sd": 0.18036682231717857,
+          "support_pos_total": 39
+        },
+        "vaga_garagem": {
+          "precision_mean": 0.965024630541872,
+          "precision_sd": 0.024392320896976002,
+          "recall_mean": 0.9517241379310345,
+          "recall_sd": 0.0308423169310316,
+          "f1_mean": 0.9582577132486388,
+          "f1_sd": 0.026331430360339216,
+          "support_pos_total": 145
+        },
+        "mobiliado": {
+          "precision_mean": 0.9646153846153848,
+          "precision_sd": 0.0491345213005271,
+          "recall_mean": 0.9454545454545455,
+          "recall_sd": 0.08131156281817416,
+          "f1_mean": 0.9539047619047618,
+          "f1_sd": 0.0584206343815432,
+          "support_pos_total": 56
+        },
+        "portaria_acesso": {
+          "precision_mean": 0.8873703703703704,
+          "precision_sd": 0.03689751498132334,
+          "recall_mean": 0.9076086956521741,
+          "recall_sd": 0.07393213379497054,
+          "f1_mean": 0.8947860962566845,
+          "f1_sd": 0.024345381076522975,
+          "support_pos_total": 118
+        },
+        "lavanderia": {
+          "precision_mean": 0.9492063492063492,
+          "precision_sd": 0.07045187625768938,
+          "recall_mean": 0.875,
+          "recall_sd": 0.125,
+          "f1_mean": 0.9063305322128852,
+          "f1_sd": 0.07817123726889674,
+          "support_pos_total": 40
+        }
+      },
+      "fold_macro_f1s": [
+        0.8678696379833352,
+        0.9175663656267105,
+        0.9626792114695341,
+        0.8965501990269792,
+        0.9422094508301404
+      ]
+    }
+  }
+}

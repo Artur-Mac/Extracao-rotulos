@@ -1,0 +1,111 @@
+{
+  "n_nonlexical_positives": 23,
+  "models": {
+    "E0a_lexical_negex_aware@1.00": {
+      "n_nonlexical_positives": 23,
+      "recalled_count": 0,
+      "paraphrase_recall": 0.0,
+      "mean_prob_calibrated": 0.01
+    },
+    "E0b_tfidf_logreg@1.00": {
+      "n_nonlexical_positives": 23,
+      "recalled_count": 16,
+      "paraphrase_recall": 0.6957,
+      "mean_prob_calibrated": 0.5818
+    },
+    "E1_xlmr_direct@1.00": {
+      "n_nonlexical_positives": 23,
+      "recalled_count": 19,
+      "paraphrase_recall": 0.8261,
+      "mean_prob_calibrated": 0.5959
+    },
+    "E2_xlmr_kaggle_masked@1.00": {
+      "n_nonlexical_positives": 23,
+      "recalled_count": 11,
+      "paraphrase_recall": 0.4783,
+      "mean_prob_calibrated": 0.5554
+    },
+    "E4_bertimbau_direct@1.00": {
+      "n_nonlexical_positives": 23,
+      "recalled_count": 17,
+      "paraphrase_recall": 0.7391,
+      "mean_prob_calibrated": 0.6002
+    },
+    "E5a_bertimbau_zap_silver@1.00": {
+      "n_nonlexical_positives": 23,
+      "recalled_count": 17,
+      "paraphrase_recall": 0.7391,
+      "mean_prob_calibrated": 0.6734
+    },
+    "E5b_xlmr_zap_silver@1.00": {
+      "n_nonlexical_positives": 23,
+      "recalled_count": 18,
+      "paraphrase_recall": 0.7826,
+      "mean_prob_calibrated": 0.6465
+    },
+    "E5c_xlmr_kaggle_silver@1.00": {
+      "n_nonlexical_positives": 23,
+      "recalled_count": 16,
+      "paraphrase_recall": 0.6957,
+      "mean_prob_calibrated": 0.6311
+    }
+  },
+  "examples": [
+    {
+      "listing_hash": "2b5e75ac45a8",
+      "attribute": "elevador",
+      "winner_prob": 0.993,
+      "recovered": true,
+      "snippet": "Apartamento de 65 metros quadrados no bairro Boa Viagem com 2 quartos. Apartamento amplo em excelente localização, próximo ao Shopping Center Recife (500mt), 2km da praia, fácil e rápido acesso a Via Mangue, 500mt dos co"
+    },
+    {
+      "listing_hash": "d26e083f0fc6",
+      "attribute": "portaria_acesso",
+      "winner_prob": 0.671,
+      "recovered": true,
+      "snippet": "Apartamento aluguel 2 quartos na melhor localização Espinheiro!!. Apt não está mobiliado, apenas armários fixos em todos os cômodos e ar cond split. Valor com taxas R$3.900 (cond. inclui gás e não inclui água). O apartam"
+    },
+    {
+      "listing_hash": "1486892111da",
+      "attribute": "vaga_garagem",
+      "winner_prob": 0.123,
+      "recovered": false,
+      "snippet": "Apt. Exclusivo na Av. Beira Rio, Madalena - Recife. Descubra seu novo lar na vibrante cidade de Recife, Pernambuco! Este apartamento espetacular na procurada Avenida Beira Rio, no bairro Madalena, oferece uma oportunidad"
+    },
+    {
+      "listing_hash": "1486892111da",
+      "attribute": "portaria_acesso",
+      "winner_prob": 0.015,
+      "recovered": false,
+      "snippet": "Apt. Exclusivo na Av. Beira Rio, Madalena - Recife. Descubra seu novo lar na vibrante cidade de Recife, Pernambuco! Este apartamento espetacular na procurada Avenida Beira Rio, no bairro Madalena, oferece uma oportunidad"
+    },
+    {
+      "listing_hash": "6d6c00c7fcd8",
+      "attribute": "portaria_acesso",
+      "winner_prob": 0.188,
+      "recovered": false,
+      "snippet": "Ótimo 03 Quartos, 01 Vaga, 1ºAndar Não Tem Elevador na Boa Vista Excelente Localização. *Ouvi Dizer Que Existe Paraíso na Terra, Eu Chamo Esse Pedacinho de Paraíso do Lar. *Acredito Que Você Encontrou o Apartamento dos S"
+    },
+    {
+      "listing_hash": "b0836dc4bbdc",
+      "attribute": "portaria_acesso",
+      "winner_prob": 0.811,
+      "recovered": true,
+      "snippet": "Excelente apartamento próximo à Praça dana Várzea. Pronto para morar.. Apartamento pronto para morar com sala para dois ambientes, 2 quartos , banheiro, cozinha integrada e área de serviço. Posição nascente e conta com u"
+    },
+    {
+      "listing_hash": "dda2579d57a0",
+      "attribute": "vaga_garagem",
+      "winner_prob": 0.995,
+      "recovered": true,
+      "snippet": "Apartamento para locação no CANOPUS, TORRE, Recife, PE. Edf. Canopus - Torre Apartamento: - 51 m2 - 2 quartos - Sala para 2 ambientes - BWc social - Cozinha americana | Area de serviço - Wc de serviço - Não possui arm"
+    },
+    {
+      "listing_hash": "23d65ee00851",
+      "attribute": "portaria_acesso",
+      "winner_prob": 0.936,
+      "recovered": true,
+      "snippet": "🏡 Seu próximo endereço pode ser pertinho da Lagoa do Araçá por R$ 1600. 2 quartos com suíte | 55 m² | Imbiribeira No Edifício Copacabana, este apartamento combina sala para dois ambientes, cozinha americana e dois quarto"
+    }
+  ]
+}

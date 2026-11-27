@@ -1,0 +1,266 @@
+{
+  "n_gold": 200,
+  "n_blind_recheck": 40,
+  "positive_counts": {
+    "elevador": 80,
+    "aceita_animais": 39,
+    "vaga_garagem": 145,
+    "mobiliado": 56,
+    "portaria_acesso": 118,
+    "lavanderia": 40
+  },
+  "ambiguous_masked_counts": {
+    "elevador": 0,
+    "aceita_animais": 20,
+    "vaga_garagem": 5,
+    "mobiliado": 58,
+    "portaria_acesso": 3,
+    "lavanderia": 1
+  },
+  "area_de_servico_positive": 89,
+  "intra_adjudicator_blind_40": {
+    "mean_po": 0.9833333333333334,
+    "mean_kappa": 0.9669148056244831,
+    "mean_gwet_ac1": 0.9667497921862012,
+    "per_attribute": {
+      "elevador": {
+        "n": 40,
+        "po": 1.0,
+        "kappa": 1.0,
+        "gwet_ac1": 1.0,
+        "pos_a": 11,
+        "pos_b": 11,
+        "prevalence": 0.275
+      },
+      "aceita_animais": {
+        "n": 36,
+        "po": 1.0,
+        "kappa": 1.0,
+        "gwet_ac1": 1.0,
+        "pos_a": 3,
+        "pos_b": 3,
+        "prevalence": 0.08333333333333333
+      },
+      "vaga_garagem": {
+        "n": 39,
+        "po": 1.0,
+        "kappa": 1.0,
+        "gwet_ac1": 1.0,
+        "pos_a": 27,
+        "pos_b": 27,
+        "prevalence": 0.6923076923076923
+      },
+      "mobiliado": {
+        "n": 28,
+        "po": 1.0,
+        "kappa": 1.0,
+        "gwet_ac1": 1.0,
+        "pos_a": 12,
+        "pos_b": 12,
+        "prevalence": 0.42857142857142855
+      },
+      "portaria_acesso": {
+        "n": 40,
+        "po": 0.9,
+        "kappa": 0.8014888337468983,
+        "gwet_ac1": 0.800498753117207,
+        "pos_a": 23,
+        "pos_b": 19,
+        "prevalence": 0.5249999999999999
+      },
+      "lavanderia": {
+        "n": 39,
+        "po": 1.0,
+        "kappa": 1.0,
+        "gwet_ac1": 1.0,
+        "pos_a": 11,
+        "pos_b": 11,
+        "prevalence": 0.28205128205128205
+      }
+    }
+  },
+  "gemma4_vs_adjudicated_gold": {
+    "mean_po": 0.9966159052453469,
+    "mean_kappa": 0.992896293091014,
+    "mean_gwet_ac1": 0.9935396068014496,
+    "per_attribute": {
+      "elevador": {
+        "n": 200,
+        "po": 1.0,
+        "kappa": 1.0,
+        "gwet_ac1": 1.0,
+        "pos_a": 80,
+        "pos_b": 80,
+        "prevalence": 0.4
+      },
+      "aceita_animais": {
+        "n": 180,
+        "po": 1.0,
+        "kappa": 1.0,
+        "gwet_ac1": 1.0,
+        "pos_a": 39,
+        "pos_b": 39,
+        "prevalence": 0.21666666666666667
+      },
+      "vaga_garagem": {
+        "n": 195,
+        "po": 1.0,
+        "kappa": 1.0,
+        "gwet_ac1": 1.0,
+        "pos_a": 145,
+        "pos_b": 145,
+        "prevalence": 0.7435897435897436
+      },
+      "mobiliado": {
+        "n": 142,
+        "po": 1.0,
+        "kappa": 1.0,
+        "gwet_ac1": 1.0,
+        "pos_a": 56,
+        "pos_b": 56,
+        "prevalence": 0.39436619718309857
+      },
+      "portaria_acesso": {
+        "n": 197,
+        "po": 0.9796954314720813,
+        "kappa": 0.9573777585460841,
+        "gwet_ac1": 0.961237640808697,
+        "pos_a": 118,
+        "pos_b": 122,
+        "prevalence": 0.6091370558375635
+      },
+      "lavanderia": {
+        "n": 199,
+        "po": 1.0,
+        "kappa": 1.0,
+        "gwet_ac1": 1.0,
+        "pos_a": 40,
+        "pos_b": 40,
+        "prevalence": 0.20100502512562815
+      }
+    }
+  },
+  "hermes4_vs_adjudicated_gold": {
+    "mean_po": 0.9957111724253908,
+    "mean_kappa": 0.989410595306785,
+    "mean_gwet_ac1": 0.9925011293426471,
+    "per_attribute": {
+      "elevador": {
+        "n": 200,
+        "po": 0.995,
+        "kappa": 0.9896049896049895,
+        "gwet_ac1": 0.9903663206570167,
+        "pos_a": 80,
+        "pos_b": 81,
+        "prevalence": 0.4025
+      },
+      "aceita_animais": {
+        "n": 180,
+        "po": 0.9944444444444445,
+        "kappa": 0.9837837837837838,
+        "gwet_ac1": 0.99154949414333,
+        "pos_a": 39,
+        "pos_b": 40,
+        "prevalence": 0.21944444444444444
+      },
+      "vaga_garagem": {
+        "n": 195,
+        "po": 1.0,
+        "kappa": 1.0,
+        "gwet_ac1": 1.0,
+        "pos_a": 145,
+        "pos_b": 145,
+        "prevalence": 0.7435897435897436
+      },
+      "mobiliado": {
+        "n": 142,
+        "po": 1.0,
+        "kappa": 1.0,
+        "gwet_ac1": 1.0,
+        "pos_a": 56,
+        "pos_b": 56,
+        "prevalence": 0.39436619718309857
+      },
+      "portaria_acesso": {
+        "n": 197,
+        "po": 0.9898477157360406,
+        "kappa": 0.9788671958807122,
+        "gwet_ac1": 0.9804611951400942,
+        "pos_a": 118,
+        "pos_b": 118,
+        "prevalence": 0.5989847715736041
+      },
+      "lavanderia": {
+        "n": 199,
+        "po": 0.9949748743718593,
+        "kappa": 0.9842076025712244,
+        "gwet_ac1": 0.9926297661154421,
+        "pos_a": 40,
+        "pos_b": 39,
+        "prevalence": 0.1984924623115578
+      }
+    }
+  },
+  "gemma4_vs_hermes4_200": {
+    "mean_po": 0.9791666666666666,
+    "mean_kappa": 0.948126241976317,
+    "mean_gwet_ac1": 0.9643352853006909,
+    "per_attribute": {
+      "elevador": {
+        "n": 200,
+        "po": 0.995,
+        "kappa": 0.9896049896049895,
+        "gwet_ac1": 0.9903663206570167,
+        "pos_a": 80,
+        "pos_b": 81,
+        "prevalence": 0.4025
+      },
+      "aceita_animais": {
+        "n": 200,
+        "po": 0.965,
+        "kappa": 0.8956158663883088,
+        "gwet_ac1": 0.9473931423203381,
+        "pos_a": 39,
+        "pos_b": 46,
+        "prevalence": 0.21250000000000002
+      },
+      "vaga_garagem": {
+        "n": 200,
+        "po": 0.995,
+        "kappa": 0.987389659520807,
+        "gwet_ac1": 0.9917151674571778,
+        "pos_a": 146,
+        "pos_b": 145,
+        "prevalence": 0.7275
+      },
+      "mobiliado": {
+        "n": 200,
+        "po": 0.96,
+        "kappa": 0.9049429657794676,
+        "gwet_ac1": 0.9310344827586207,
+        "pos_a": 56,
+        "pos_b": 64,
+        "prevalence": 0.30000000000000004
+      },
+      "portaria_acesso": {
+        "n": 200,
+        "po": 0.965,
+        "kappa": 0.926976841226789,
+        "gwet_ac1": 0.9328231088505553,
+        "pos_a": 123,
+        "pos_b": 118,
+        "prevalence": 0.6025
+      },
+      "lavanderia": {
+        "n": 200,
+        "po": 0.995,
+        "kappa": 0.9842271293375394,
+        "gwet_ac1": 0.9926794897604362,
+        "pos_a": 40,
+        "pos_b": 39,
+        "prevalence": 0.1975
+      }
+    }
+  },
+  "provenance": "Dual local LLM span-first GBNF pre-labeling (Gemma-4-12B & Hermes-4-14B) + full disagreement/span/ambiguous adjudication against Tabela I + 20% blind re-check; pipelines/audit_ui.py available for human spot-check."
+}

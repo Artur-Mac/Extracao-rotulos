@@ -1,0 +1,652 @@
+{
+  "aux_xlmr_kaggle_masked": {
+    "train_info": {
+      "best_val_macro_f1": 0.820831532178771,
+      "best_val_loss": 0.11625302582979202,
+      "best_epoch": 3,
+      "epochs_configured": 3,
+      "train_seconds": 640.32,
+      "peak_vram_gb": 6.642,
+      "precision_mode": "bf16",
+      "total_params": 278048262,
+      "trainable_params": 278048262
+    },
+    "kaggle_test": {
+      "macro_f1": 0.8121518805002165,
+      "micro_f1": 0.9900797929695924,
+      "micro_precision": 0.9888003446047814,
+      "micro_recall": 0.9913625566832218,
+      "per_attribute": {
+        "elevador": {
+          "precision": 0.9978213507625272,
+          "recall": 1.0,
+          "f1": 0.9989094874591058,
+          "support_pos": 916,
+          "support_eval": 3247
+        },
+        "aceita_animais": {
+          "precision": 0.9662288930581614,
+          "recall": 0.9942084942084942,
+          "f1": 0.9800190294957184,
+          "support_pos": 518,
+          "support_eval": 3052
+        },
+        "vaga_garagem": {
+          "precision": 0.9032258064516129,
+          "recall": 0.9032258064516129,
+          "f1": 0.9032258064516129,
+          "support_pos": 62,
+          "support_eval": 4721
+        },
+        "mobiliado": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support_pos": 28,
+          "support_eval": 5173
+        },
+        "portaria_acesso": {
+          "precision": 0.993943472409152,
+          "recall": 0.9979729729729729,
+          "f1": 0.9959541469993257,
+          "support_pos": 1480,
+          "support_eval": 4401
+        },
+        "lavanderia": {
+          "precision": 0.9896593673965937,
+          "recall": 1.0,
+          "f1": 0.9948028125955365,
+          "support_pos": 1627,
+          "support_eval": 3663
+        }
+      }
+    },
+    "recife_zeroshot": {
+      "overall": {
+        "macro_f1": 0.532107227610129,
+        "micro_f1": 0.5944363103953149,
+        "micro_precision": 0.9902439024390244,
+        "micro_recall": 0.4246861924686193,
+        "per_attribute": {
+          "elevador": {
+            "precision": 0.9672131147540983,
+            "recall": 0.7375,
+            "f1": 0.8368794326241135,
+            "support_pos": 80,
+            "support_eval": 200
+          },
+          "aceita_animais": {
+            "precision": 1.0,
+            "recall": 0.41025641025641024,
+            "f1": 0.5818181818181819,
+            "support_pos": 39,
+            "support_eval": 180
+          },
+          "vaga_garagem": {
+            "precision": 1.0,
+            "recall": 0.6,
+            "f1": 0.7499999999999999,
+            "support_pos": 145,
+            "support_eval": 195
+          },
+          "mobiliado": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support_pos": 56,
+            "support_eval": 142
+          },
+          "portaria_acesso": {
+            "precision": 1.0,
+            "recall": 0.025423728813559324,
+            "f1": 0.04958677685950414,
+            "support_pos": 118,
+            "support_eval": 197
+          },
+          "lavanderia": {
+            "precision": 1.0,
+            "recall": 0.95,
+            "f1": 0.9743589743589743,
+            "support_pos": 40,
+            "support_eval": 199
+          }
+        }
+      },
+      "calibration_tau1": {
+        "ece": 0.24452454042932326,
+        "brier": 0.23560892734435795
+      },
+      "fold_macro_f1_mean": 0.52934737291922,
+      "fold_macro_f1_sd": 0.024104722762124536,
+      "fold_micro_f1_mean": 0.5942311010420027,
+      "fold_micro_f1_sd": 0.022991345075046292,
+      "fold_macro_f1s": [
+        0.5021164021164021,
+        0.5436480304565411,
+        0.5131451157538114,
+        0.5625046451133408,
+        0.5253226711560045
+      ]
+    }
+  },
+  "aux_xlmr_kaggle_unmasked_an": {
+    "train_info": {
+      "best_val_macro_f1": 0.734067898923926,
+      "best_val_loss": 0.22068217396736145,
+      "best_epoch": 2,
+      "epochs_configured": 3,
+      "train_seconds": 634.17,
+      "peak_vram_gb": 6.644,
+      "precision_mode": "bf16",
+      "total_params": 278048262,
+      "trainable_params": 278048262
+    },
+    "kaggle_test": {
+      "macro_f1": 0.7423572463682991,
+      "micro_f1": 0.9810910671593132,
+      "micro_precision": 0.9875300809450887,
+      "micro_recall": 0.9747354782984237,
+      "per_attribute": {
+        "elevador": {
+          "precision": 0.9989047097480832,
+          "recall": 0.9956331877729258,
+          "f1": 0.9972662657189721,
+          "support_pos": 916,
+          "support_eval": 3247
+        },
+        "aceita_animais": {
+          "precision": 0.9691119691119691,
+          "recall": 0.9691119691119691,
+          "f1": 0.9691119691119691,
+          "support_pos": 518,
+          "support_eval": 3052
+        },
+        "vaga_garagem": {
+          "precision": 0.5471698113207547,
+          "recall": 0.46774193548387094,
+          "f1": 0.5043478260869565,
+          "support_pos": 62,
+          "support_eval": 4721
+        },
+        "mobiliado": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support_pos": 28,
+          "support_eval": 5173
+        },
+        "portaria_acesso": {
+          "precision": 0.9972789115646259,
+          "recall": 0.9905405405405405,
+          "f1": 0.9938983050847459,
+          "support_pos": 1480,
+          "support_eval": 4401
+        },
+        "lavanderia": {
+          "precision": 0.9925788497217068,
+          "recall": 0.986478180700676,
+          "f1": 0.9895191122071516,
+          "support_pos": 1627,
+          "support_eval": 3663
+        }
+      }
+    },
+    "recife_zeroshot": {
+      "overall": {
+        "macro_f1": 0.33743224932249327,
+        "micro_f1": 0.3104056437389771,
+        "micro_precision": 0.9887640449438202,
+        "micro_recall": 0.18410041841004185,
+        "per_attribute": {
+          "elevador": {
+            "precision": 0.9767441860465116,
+            "recall": 0.525,
+            "f1": 0.6829268292682928,
+            "support_pos": 80,
+            "support_eval": 200
+          },
+          "aceita_animais": {
+            "precision": 1.0,
+            "recall": 0.23076923076923078,
+            "f1": 0.375,
+            "support_pos": 39,
+            "support_eval": 180
+          },
+          "vaga_garagem": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support_pos": 145,
+            "support_eval": 195
+          },
+          "mobiliado": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support_pos": 56,
+            "support_eval": 142
+          },
+          "portaria_acesso": {
+            "precision": 1.0,
+            "recall": 0.01694915254237288,
+            "f1": 0.03333333333333333,
+            "support_pos": 118,
+            "support_eval": 197
+          },
+          "lavanderia": {
+            "precision": 1.0,
+            "recall": 0.875,
+            "f1": 0.9333333333333333,
+            "support_pos": 40,
+            "support_eval": 199
+          }
+        }
+      },
+      "calibration_tau1": {
+        "ece": 0.34806685772345186,
+        "brier": 0.3417544505809233
+      },
+      "fold_macro_f1_mean": 0.33602675102675106,
+      "fold_macro_f1_sd": 0.015423485979397692,
+      "fold_micro_f1_mean": 0.3100542534762174,
+      "fold_micro_f1_sd": 0.024191962502333762,
+      "fold_macro_f1s": [
+        0.3205387205387205,
+        0.32186609686609685,
+        0.33396825396825397,
+        0.35042735042735046,
+        0.35333333333333333
+      ]
+    }
+  },
+  "aux_xlmr_zap_silver_masked": {
+    "train_info": {
+      "best_val_macro_f1": 0.8323863443135426,
+      "best_val_loss": 0.3119235336780548,
+      "best_epoch": 4,
+      "epochs_configured": 5,
+      "train_seconds": 92.23,
+      "peak_vram_gb": 6.638,
+      "precision_mode": "bf16",
+      "total_params": 278048262,
+      "trainable_params": 278048262
+    },
+    "silver_val": {
+      "macro_f1": 0.8323863443135426,
+      "micro_f1": 0.9368541905855339,
+      "micro_precision": 0.9107142857142857,
+      "micro_recall": 0.9645390070921985,
+      "per_attribute": {
+        "elevador": {
+          "precision": 0.9223300970873787,
+          "recall": 1.0,
+          "f1": 0.9595959595959597,
+          "support_pos": 95,
+          "support_eval": 163
+        },
+        "aceita_animais": {
+          "precision": 0.2,
+          "recall": 0.3333333333333333,
+          "f1": 0.25,
+          "support_pos": 6,
+          "support_eval": 153
+        },
+        "vaga_garagem": {
+          "precision": 0.9473684210526315,
+          "recall": 1.0,
+          "f1": 0.972972972972973,
+          "support_pos": 180,
+          "support_eval": 190
+        },
+        "mobiliado": {
+          "precision": 0.9791666666666666,
+          "recall": 1.0,
+          "f1": 0.9894736842105264,
+          "support_pos": 47,
+          "support_eval": 213
+        },
+        "portaria_acesso": {
+          "precision": 0.8470588235294118,
+          "recall": 0.8780487804878049,
+          "f1": 0.8622754491017964,
+          "support_pos": 82,
+          "support_eval": 137
+        },
+        "lavanderia": {
+          "precision": 1.0,
+          "recall": 0.9230769230769231,
+          "f1": 0.9600000000000001,
+          "support_pos": 13,
+          "support_eval": 165
+        }
+      }
+    },
+    "recife_zeroshot": {
+      "overall": {
+        "macro_f1": 0.7986068330932956,
+        "micro_f1": 0.8388349514563107,
+        "micro_precision": 0.782608695652174,
+        "micro_recall": 0.9037656903765691,
+        "per_attribute": {
+          "elevador": {
+            "precision": 0.7407407407407407,
+            "recall": 1.0,
+            "f1": 0.851063829787234,
+            "support_pos": 80,
+            "support_eval": 200
+          },
+          "aceita_animais": {
+            "precision": 0.5238095238095238,
+            "recall": 0.28205128205128205,
+            "f1": 0.36666666666666664,
+            "support_pos": 39,
+            "support_eval": 180
+          },
+          "vaga_garagem": {
+            "precision": 0.7435897435897436,
+            "recall": 1.0,
+            "f1": 0.8529411764705882,
+            "support_pos": 145,
+            "support_eval": 195
+          },
+          "mobiliado": {
+            "precision": 0.8813559322033898,
+            "recall": 0.9285714285714286,
+            "f1": 0.9043478260869564,
+            "support_pos": 56,
+            "support_eval": 142
+          },
+          "portaria_acesso": {
+            "precision": 0.8203125,
+            "recall": 0.8898305084745762,
+            "f1": 0.853658536585366,
+            "support_pos": 118,
+            "support_eval": 197
+          },
+          "lavanderia": {
+            "precision": 0.9512195121951219,
+            "recall": 0.975,
+            "f1": 0.9629629629629629,
+            "support_pos": 40,
+            "support_eval": 199
+          }
+        }
+      },
+      "calibration_tau1": {
+        "ece": 0.08452774736501431,
+        "brier": 0.12152422489822301
+      },
+      "fold_macro_f1_mean": 0.7987158737948385,
+      "fold_macro_f1_sd": 0.030207183373771332,
+      "fold_micro_f1_mean": 0.8387528483680295,
+      "fold_micro_f1_sd": 0.013700002071430926,
+      "fold_macro_f1s": [
+        0.8303208556149732,
+        0.8245217558783997,
+        0.7581080411962763,
+        0.7804424210306563,
+        0.8001862952538875
+      ]
+    }
+  },
+  "aux_bertimbau_zap_silver_masked": {
+    "train_info": {
+      "best_val_macro_f1": 0.9319608043702123,
+      "best_val_loss": 0.20477263629436493,
+      "best_epoch": 5,
+      "epochs_configured": 5,
+      "train_seconds": 73.43,
+      "peak_vram_gb": 4.749,
+      "precision_mode": "bf16",
+      "total_params": 108927750,
+      "trainable_params": 108927750
+    },
+    "silver_val": {
+      "macro_f1": 0.9319608043702123,
+      "micro_f1": 0.9617612977983777,
+      "micro_precision": 0.9431818181818182,
+      "micro_recall": 0.9810874704491725,
+      "per_attribute": {
+        "elevador": {
+          "precision": 0.9595959595959596,
+          "recall": 1.0,
+          "f1": 0.979381443298969,
+          "support_pos": 95,
+          "support_eval": 163
+        },
+        "aceita_animais": {
+          "precision": 0.7142857142857143,
+          "recall": 0.8333333333333334,
+          "f1": 0.7692307692307692,
+          "support_pos": 6,
+          "support_eval": 153
+        },
+        "vaga_garagem": {
+          "precision": 0.9473684210526315,
+          "recall": 1.0,
+          "f1": 0.972972972972973,
+          "support_pos": 180,
+          "support_eval": 190
+        },
+        "mobiliado": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support_pos": 47,
+          "support_eval": 213
+        },
+        "portaria_acesso": {
+          "precision": 0.8941176470588236,
+          "recall": 0.926829268292683,
+          "f1": 0.9101796407185628,
+          "support_pos": 82,
+          "support_eval": 137
+        },
+        "lavanderia": {
+          "precision": 1.0,
+          "recall": 0.9230769230769231,
+          "f1": 0.9600000000000001,
+          "support_pos": 13,
+          "support_eval": 165
+        }
+      }
+    },
+    "recife_zeroshot": {
+      "overall": {
+        "macro_f1": 0.8635739396595105,
+        "micro_f1": 0.8659384309831182,
+        "micro_precision": 0.8241965973534972,
+        "micro_recall": 0.9121338912133892,
+        "per_attribute": {
+          "elevador": {
+            "precision": 0.8080808080808081,
+            "recall": 1.0,
+            "f1": 0.893854748603352,
+            "support_pos": 80,
+            "support_eval": 200
+          },
+          "aceita_animais": {
+            "precision": 0.8888888888888888,
+            "recall": 0.6153846153846154,
+            "f1": 0.7272727272727274,
+            "support_pos": 39,
+            "support_eval": 180
+          },
+          "vaga_garagem": {
+            "precision": 0.7435897435897436,
+            "recall": 1.0,
+            "f1": 0.8529411764705882,
+            "support_pos": 145,
+            "support_eval": 195
+          },
+          "mobiliado": {
+            "precision": 0.9245283018867925,
+            "recall": 0.875,
+            "f1": 0.8990825688073395,
+            "support_pos": 56,
+            "support_eval": 142
+          },
+          "portaria_acesso": {
+            "precision": 0.8632478632478633,
+            "recall": 0.8559322033898306,
+            "f1": 0.8595744680851065,
+            "support_pos": 118,
+            "support_eval": 197
+          },
+          "lavanderia": {
+            "precision": 0.9736842105263158,
+            "recall": 0.925,
+            "f1": 0.9487179487179489,
+            "support_pos": 40,
+            "support_eval": 199
+          }
+        }
+      },
+      "calibration_tau1": {
+        "ece": 0.06258718174131653,
+        "brier": 0.09964145154392032
+      },
+      "fold_macro_f1_mean": 0.8632396325002958,
+      "fold_macro_f1_sd": 0.02093085468261938,
+      "fold_micro_f1_mean": 0.8658174380713856,
+      "fold_micro_f1_sd": 0.013133854180936943,
+      "fold_macro_f1s": [
+        0.8797839128721482,
+        0.8467042006951156,
+        0.8349323062558356,
+        0.8787234788513562,
+        0.8760542638270232
+      ]
+    }
+  },
+  "aux_xlmr_kaggle_then_zap_silver_masked": {
+    "train_info": {
+      "best_val_macro_f1": 0.9908436213991769,
+      "best_val_loss": 0.040043655782938004,
+      "best_epoch": 2,
+      "epochs_configured": 5,
+      "train_seconds": 87.47,
+      "peak_vram_gb": 6.642,
+      "precision_mode": "bf16",
+      "total_params": 278048262,
+      "trainable_params": 278048262
+    },
+    "silver_val": {
+      "macro_f1": 0.9908436213991769,
+      "micro_f1": 0.9881516587677726,
+      "micro_precision": 0.9904988123515439,
+      "micro_recall": 0.9858156028368794,
+      "per_attribute": {
+        "elevador": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support_pos": 95,
+          "support_eval": 163
+        },
+        "aceita_animais": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support_pos": 6,
+          "support_eval": 153
+        },
+        "vaga_garagem": {
+          "precision": 0.9944444444444445,
+          "recall": 0.9944444444444445,
+          "f1": 0.9944444444444445,
+          "support_pos": 180,
+          "support_eval": 190
+        },
+        "mobiliado": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support_pos": 47,
+          "support_eval": 213
+        },
+        "portaria_acesso": {
+          "precision": 0.9625,
+          "recall": 0.9390243902439024,
+          "f1": 0.9506172839506174,
+          "support_pos": 82,
+          "support_eval": 137
+        },
+        "lavanderia": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support_pos": 13,
+          "support_eval": 165
+        }
+      }
+    },
+    "recife_zeroshot": {
+      "overall": {
+        "macro_f1": 0.9545178690473132,
+        "micro_f1": 0.9367346938775509,
+        "micro_precision": 0.9143426294820717,
+        "micro_recall": 0.9602510460251046,
+        "per_attribute": {
+          "elevador": {
+            "precision": 0.9411764705882353,
+            "recall": 1.0,
+            "f1": 0.9696969696969697,
+            "support_pos": 80,
+            "support_eval": 200
+          },
+          "aceita_animais": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support_pos": 39,
+            "support_eval": 180
+          },
+          "vaga_garagem": {
+            "precision": 0.8304093567251462,
+            "recall": 0.9793103448275862,
+            "f1": 0.8987341772151899,
+            "support_pos": 145,
+            "support_eval": 195
+          },
+          "mobiliado": {
+            "precision": 0.9454545454545454,
+            "recall": 0.9285714285714286,
+            "f1": 0.9369369369369368,
+            "support_pos": 56,
+            "support_eval": 142
+          },
+          "portaria_acesso": {
+            "precision": 0.9464285714285714,
+            "recall": 0.8983050847457628,
+            "f1": 0.9217391304347826,
+            "support_pos": 118,
+            "support_eval": 197
+          },
+          "lavanderia": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support_pos": 40,
+            "support_eval": 199
+          }
+        }
+      },
+      "calibration_tau1": {
+        "ece": 0.031330330778623086,
+        "brier": 0.04477857912463375
+      },
+      "fold_macro_f1_mean": 0.954607514308908,
+      "fold_macro_f1_sd": 0.011391973834931204,
+      "fold_micro_f1_mean": 0.9370902765100938,
+      "fold_micro_f1_sd": 0.017521910163661635,
+      "fold_macro_f1s": [
+        0.9630877335225162,
+        0.9683151123829091,
+        0.940403117375399,
+        0.9470336597996173,
+        0.9541979484640981
+      ]
+    }
+  }
+}

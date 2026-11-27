@@ -1,0 +1,348 @@
+attributes:
+  - elevador
+  - aceita_animais
+  - vaga_garagem
+  - mobiliado
+  - portaria_acesso
+  - lavanderia
+
+auxiliary_attributes:
+  - area_de_servico
+
+attribute_display_names:
+  elevador: "Elevador"
+  aceita_animais: "Aceita animais"
+  vaga_garagem: "Vaga de garagem"
+  mobiliado: "Mobiliado"
+  portaria_acesso: "Portaria / controle de acesso"
+  lavanderia: "Lavanderia (estrita)"
+  area_de_servico: "Área de serviço"
+
+kaggle_features_map:
+  elevador:
+    - "elevator"
+  aceita_animais:
+    - "dogs allowed"
+    - "cats allowed"
+    - "pets on approval"
+    - "pet friendly"
+    - "pets allowed"
+  vaga_garagem:
+    - "garage"
+    - "parking"
+    - "parking space"
+    - "valet parking"
+    - "on-site parking"
+    - "parking garage"
+    - "indoor parking"
+    - "garage parking"
+  mobiliado:
+    - "furnished"
+    - "fully furnished"
+  portaria_acesso:
+    - "doorman"
+    - "full-time doorman"
+    - "part-time doorman"
+    - "24-hour doorman"
+    - "24hr doorman"
+    - "concierge"
+    - "attended lobby"
+    - "virtual doorman"
+  lavanderia:
+    - "laundry in unit"
+    - "laundry in building"
+    - "in-unit laundry"
+    - "washer/dryer"
+    - "washer / dryer"
+    - "washer in unit"
+    - "laundry room"
+    - "on-site laundry"
+    - "laundry"
+  area_de_servico: []
+
+zap_amenities_map:
+  elevador:
+    - "ELEVATOR"
+    - "SERVICE_ELEVATOR"
+  aceita_animais:
+    - "PETS_ALLOWED"
+  vaga_garagem:
+    - "GARAGE"
+    - "PARKING"
+    - "COVERED_PARKING"
+  mobiliado:
+    - "FURNISHED"
+  portaria_acesso:
+    - "CONCIERGE_24H"
+    - "ELECTRONIC_GATE"
+    - "GATED_COMMUNITY"
+    - "WATCHMAN"
+    - "DOORMAN"
+    - "SECURITY_24H"
+  lavanderia:
+    - "LAUNDRY"
+  area_de_servico:
+    - "SERVICE_AREA"
+
+lexicons:
+  en:
+    elevador:
+      affirmative:
+        - '\belevators?\b'
+        - '\belevator\s+(?:building|access)\b'
+        - '\bpassenger\s+lift\b'
+      negative_phrases:
+        - '\bno\s+elevators?\b'
+        - '\bwithout\s+(?:an?\s+)?elevator\b'
+        - '\bwalk[\s-]?up\b'
+        - '\bstairs\s+only\b'
+      ambiguous:
+        - '\bfull[\s-]service\s+building\b'
+    aceita_animais:
+      affirmative:
+        - '\bpet[\s-]?friendly\b'
+        - '\bpets?\s+(?:are\s+)?(?:allowed|welcome|ok|okay|accepted|permitted)\b'
+        - '\bdogs?\s+(?:and\s+cats?\s+)?(?:are\s+)?(?:allowed|welcome|ok|okay|permitted)\b'
+        - '\bcats?\s+(?:and\s+dogs?\s+)?(?:are\s+)?(?:allowed|welcome|ok|okay|permitted)\b'
+        - '\ballows?\s+pets?\b'
+        - '\bpets?\s+on\s+approval\b'
+      negative_phrases:
+        - '\bno\s+pets?\b'
+        - '\bpets?\s+(?:are\s+)?not\s+(?:allowed|permitted|accepted)\b'
+        - '\bno\s+(?:dogs?|cats?|animals?)\b'
+        - '\bsorry[,\s]+no\s+pets?\b'
+      ambiguous:
+        - '\bnear\s+dog\s+park\b'
+        - '\bpet\s+spa\s+nearby\b'
+    vaga_garagem:
+      affirmative:
+        - '\bgarage\b'
+        - '\bparking\s+(?:space|spot|garage|included|available|on[\s-]?site|in\s+building)\b'
+        - '\bon[\s-]?site\s+parking\b'
+        - '\bindoor\s+parking\b'
+        - '\bunderground\s+parking\b'
+        - '\bvalet\s+parking\b'
+        - '\bassigned\s+parking\b'
+        - '\bprivate\s+parking\b'
+        - '\battached\s+garage\b'
+      negative_phrases:
+        - '\bno\s+parking\b'
+        - '\bno\s+garage\b'
+        - '\bstreet\s+parking\s+only\b'
+      ambiguous:
+        - '\bparking\s+nearby\b'
+        - '\bnear\s+parking\b'
+    mobiliado:
+      affirmative:
+        - '\bfully\s+furnished\b'
+        - '\bcompletely\s+furnished\b'
+        - '\bfurnished\b'
+        - '\bcomes\s+furnished\b'
+      negative_phrases:
+        - '\bunfurnished\b'
+        - '\bnot\s+furnished\b'
+        - '\bno\s+furniture\b'
+      ambiguous:
+        - '\bpartially\s+furnished\b'
+        - '\bsemi[\s-]?furnished\b'
+        - '\bmove[\s-]?in\s+ready\b'
+    portaria_acesso:
+      affirmative:
+        - '\bdoorman\b'
+        - '\bconcierge\b'
+        - '\battended\s+lobby\b'
+        - '\bvirtual\s+doorman\b'
+        - '\b24[\s-]?(?:hour|hr|h)\s+(?:doorman|concierge|security|front\s+desk)\b'
+        - '\bkey[\s-]?fob\s+(?:access|entry)\b'
+        - '\bgated\s+(?:community|entry|access)\b'
+      negative_phrases:
+        - '\bno\s+doorman\b'
+        - '\bunattended\s+lobby\b'
+      ambiguous:
+        - '\bprivate\s+entrance\b'
+        - '\bseparate\s+entrance\b'
+    lavanderia:
+      affirmative:
+        - '\blaundry\s+(?:in[\s-]?unit|in[\s-]?building|room|facilities|facility|on[\s-]?site)\b'
+        - '\bin[\s-]?(?:unit|building)\s+laundry\b'
+        - '\bwasher\s*(?:/|and|&)\s*dryer\b'
+        - '\bwasher[\s-]?dryer\b'
+        - '\bw/d\s+in[\s-]?unit\b'
+        - '\blaundry\b'
+      negative_phrases:
+        - '\bno\s+laundry\b'
+        - '\bno\s+washer\b'
+      ambiguous: []
+    area_de_servico:
+      affirmative: []
+      negative_phrases: []
+      ambiguous: []
+
+  pt:
+    elevador:
+      affirmative:
+        - '\belevador(?:es)?\b'
+        - '\belevador\s+(?:social|privativo|panorâmico|panoramico|de\s+serviço|de\s+servico)\b'
+        - '\bcom\s+elevador\b'
+        - '\bpossui\s+elevador\b'
+      negative_phrases:
+        - '\bsem\s+elevador\b'
+        - '\bn[aã]o\s+(?:tem|possui|conta\s+com)\s+elevador\b'
+        - '\bpr[eé]dio\s+caix[aã]o\b'
+        - '\b(?:\d+[º°o]?\s+)?andar\s+de\s+escada\b'
+        - '\b(?:apenas|s[oó]|somente)\s+escada\b'
+        - '\bacesso\s+por\s+escada\b'
+      ambiguous:
+        - '\bcondom[ií]nio\s+completo\b'
+        - '\blazer\s+completo\b'
+    aceita_animais:
+      affirmative:
+        - '\baceita(?:m|mos)?\s+(?:animais|animal|pets?|c[aã]es|c[aã]o|cachorros?|gatos?)\b'
+        - '\bpermite(?:m)?\s+(?:animais|animal|pets?|c[aã]es|cachorros?|gatos?)\b'
+        - '\banimais(?:\s+de\s+estima[cç][aã]o)?\s+(?:s[aã]o\s+)?permitidos\b'
+        - '\bpet[\s-]?friendly\b'
+        - '\bbem[\s-]?vindo(?:s)?\s+(?:o\s+seu\s+)?pet\b'
+      negative_phrases:
+        - '\bn[aã]o\s+(?:aceita|permite|admite)(?:m|mos)?\s+(?:animais|animal|pets?|c[aã]es|cachorros?|gatos?)\b'
+        - '\bproibido\s+(?:animais|pets?)\b'
+        - '\bsem\s+(?:animais|pets?)\b'
+        - '\bveda(?:do|da)\s+(?:a\s+)?(?:perman[eê]ncia\s+de\s+)?animais\b'
+      ambiguous:
+        - '\b[aá]rea\s+pet\b'
+        - '\bpet\s+place\b'
+        - '\bespa[cç]o\s+pet\b'
+        - '\bpet\s+care\b'
+        - '\bpet\s+shop\b'
+    vaga_garagem:
+      affirmative:
+        - '\bvagas?\s+(?:de\s+)?garagem\b'
+        - '\b(?:com|possui|inclui|direito\s+a)\s+(?:\d+\s+|uma\s+|duas\s+)?vagas?\b'
+        - '\b(?:\d+|uma|duas|tr[eê]s)\s+vagas?(?:\s+(?:cobertas?|rotativas?|fixas?|presas?|soltas?|privativas?|demarcadas?|de\s+garagem))?\b'
+        - '\bgaragem\s+(?:coberta|rotativa|privativa|inclu[ií]da|inclusa|no\s+pr[eé]dio|subterr[aâ]nea)\b'
+        - '\bvaga\s+(?:coberta|rotativa|fixa|presa|solta|privativa|de\s+estacionamento)\b'
+        - '\bgaragem\b'
+        - '\bestacionamento\s+(?:privativo|coberto|inclu[ií]do|interno|rotativo)\b'
+      negative_phrases:
+        - '\bsem\s+(?:vaga(?:\s+de\s+garagem)?|garagem)\b'
+        - '\bn[aã]o\s+(?:tem|possui|inclui)\s+(?:vaga|garagem)\b'
+        - '\b0\s+vagas?\b'
+      ambiguous:
+        - '\bestacionamento\s+pr[oó]ximo\b'
+        - '\bestacionamento\s+em\s+frente\b'
+        - '\bpr[oó]ximo\s+a\s+estacionamento\b'
+        - '\bvaga\s+opcional\b'
+    mobiliado:
+      affirmative:
+        - '\b(?:totalmente|100%|todo|completamente|apartamento|im[oó]vel|flat|studio)?\s*mobiliad[oa]s?\b'
+        - '\bporteira\s+fechada\b'
+        - '\bcom\s+mob[ií]lia\b'
+        - '\bentrego?\s+mobiliad[oa]\b'
+      negative_phrases:
+        - '\bsem\s+mob[ií]lia\b'
+        - '\bn[aã]o\s+(?:[eé]\s+)?mobiliad[oa]\b'
+        - '\bdesmobiliad[oa]\b'
+      ambiguous:
+        - '\bsemi[\s-]?mobiliad[oa]\b'
+        - '\barm[aá]rios\s+planejados\b'
+        - '\bm[oó]veis\s+planejados\b'
+        - '\barm[aá]rios\s+embutidos\b'
+        - '\bpronto\s+para\s+morar\b'
+        - '\bprojetado\b'
+    portaria_acesso:
+      affirmative:
+        - '\bportaria(?:\s+(?:24\s*h(?:oras)?|remota|virtual|eletr[oô]nica|presencial|blindada))?\b'
+        - '\bporteiro(?:\s+24\s*h(?:oras)?)?\b'
+        - '\bport[aã]o\s+(?:eletr[oô]nico|autom[aá]tico)\b'
+        - '\bguarita(?:\s+de\s+seguran[cç]a)?\b'
+        - '\bcontrole\s+de\s+acesso\b'
+        - '\bcondom[ií]nio\s+fechado\b'
+        - '\bseguran[cç]a\s+24\s*h(?:oras)?\b'
+        - '\bvigil[aâ]ncia\s+24\s*h(?:oras)?\b'
+        - '\bzeladoria\b'
+      negative_phrases:
+        - '\bsem\s+(?:portaria|porteiro)\b'
+        - '\bn[aã]o\s+(?:tem|possui)\s+(?:portaria|porteiro)\b'
+      ambiguous:
+        - '\bentrada\s+independente\b'
+        - '\bacesso\s+independente\b'
+    lavanderia:
+      affirmative:
+        - '\blavanderia(?:\s+(?:compartilhada|coletiva|no\s+pr[eé]dio|no\s+edif[ií]cio|no\s+condom[ií]nio|no\s+apartamento|equipada|comum))?\b'
+        - '\bespa[cç]o\s+laundry\b'
+        - '\blaundry\b'
+      negative_phrases:
+        - '\bsem\s+lavanderia\b'
+        - '\bn[aã]o\s+(?:tem|possui)\s+lavanderia\b'
+      ambiguous:
+        - '\b[aá]rea\s+de\s+servi[cç]o\b'
+    area_de_servico:
+      affirmative:
+        - '\b[aá]rea\s+de\s+servi[cç]o\b'
+      negative_phrases:
+        - '\bsem\s+[aá]rea\s+de\s+servi[cç]o\b'
+      ambiguous: []
+
+negex:
+  window_tokens: 6
+  clause_breakers_regex: '[.!?;:\n\r]|,(?:\s+(?:mas|por[eé]m|contudo|todavia|entretanto|but|however|although|yet))?\b|\b(?:mas|por[eé]m|contudo|todavia|entretanto|exceto|salvo|but|however|except|though|whereas)\b'
+  en:
+    pre_triggers:
+      - 'no'
+      - 'not'
+      - 'without'
+      - 'never'
+      - 'neither'
+      - 'nor'
+      - 'lacks'
+      - 'lacking'
+      - 'missing'
+      - 'unavailable'
+      - 'excluded'
+      - 'excludes'
+      - 'none'
+      - 'zero'
+    post_triggers:
+      - 'not allowed'
+      - 'not permitted'
+      - 'not included'
+      - 'not available'
+      - 'not furnished'
+      - 'unavailable'
+      - 'prohibited'
+      - 'forbidden'
+  pt:
+    pre_triggers:
+      - 'sem'
+      - 'nao'
+      - 'não'
+      - 'nunca'
+      - 'jamais'
+      - 'proibido'
+      - 'proibida'
+      - 'proibidos'
+      - 'proibidas'
+      - 'vedado'
+      - 'vedada'
+      - 'dispensa'
+      - 'isento'
+      - 'ausente'
+      - 'zero'
+      - 'nenhum'
+      - 'nenhuma'
+      - 'nem'
+    post_triggers:
+      - 'nao permitido'
+      - 'não permitido'
+      - 'nao permitidos'
+      - 'não permitidos'
+      - 'nao aceito'
+      - 'não aceito'
+      - 'nao incluido'
+      - 'não incluído'
+      - 'nao incluso'
+      - 'não incluso'
+      - 'indisponivel'
+      - 'indisponível'
+      - 'proibido'
+      - 'proibida'
+      - 'inexistente'

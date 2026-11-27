@@ -1,0 +1,288 @@
+{
+  "n_raw": 49352,
+  "short_discarded": 3803,
+  "dedup_stats": {
+    "total_input": 45549,
+    "exact_duplicates_removed": 8225,
+    "near_duplicates_removed": 1763,
+    "kept_unique": 35561
+  },
+  "split_counts": {
+    "train": 24893,
+    "val": 5371,
+    "test": 5297
+  },
+  "top_50_features": [
+    {
+      "feature": "elevator",
+      "count": 24701
+    },
+    {
+      "feature": "hardwood floors",
+      "count": 23342
+    },
+    {
+      "feature": "cats allowed",
+      "count": 21305
+    },
+    {
+      "feature": "dishwasher",
+      "count": 20542
+    },
+    {
+      "feature": "dogs allowed",
+      "count": 19924
+    },
+    {
+      "feature": "doorman",
+      "count": 19885
+    },
+    {
+      "feature": "laundry in building",
+      "count": 18787
+    },
+    {
+      "feature": "no fee",
+      "count": 17800
+    },
+    {
+      "feature": "fitness center",
+      "count": 12425
+    },
+    {
+      "feature": "laundry in unit",
+      "count": 9333
+    },
+    {
+      "feature": "pre-war",
+      "count": 8932
+    },
+    {
+      "feature": "roof deck",
+      "count": 6497
+    },
+    {
+      "feature": "outdoor space",
+      "count": 5252
+    },
+    {
+      "feature": "dining room",
+      "count": 5139
+    },
+    {
+      "feature": "high speed internet",
+      "count": 4282
+    },
+    {
+      "feature": "balcony",
+      "count": 2962
+    },
+    {
+      "feature": "swimming pool",
+      "count": 2703
+    },
+    {
+      "feature": "new construction",
+      "count": 2603
+    },
+    {
+      "feature": "terrace",
+      "count": 2288
+    },
+    {
+      "feature": "loft",
+      "count": 2048
+    },
+    {
+      "feature": "garden/patio",
+      "count": 1932
+    },
+    {
+      "feature": "exclusive",
+      "count": 1583
+    },
+    {
+      "feature": "wheelchair access",
+      "count": 1356
+    },
+    {
+      "feature": "common outdoor space",
+      "count": 1279
+    },
+    {
+      "feature": "hardwood",
+      "count": 1053
+    },
+    {
+      "feature": "prewar",
+      "count": 1027
+    },
+    {
+      "feature": "simplex",
+      "count": 903
+    },
+    {
+      "feature": "fireplace",
+      "count": 902
+    },
+    {
+      "feature": "lowrise",
+      "count": 785
+    },
+    {
+      "feature": "reduced fee",
+      "count": 687
+    },
+    {
+      "feature": "furnished",
+      "count": 668
+    },
+    {
+      "feature": "multi-level",
+      "count": 617
+    },
+    {
+      "feature": "high ceilings",
+      "count": 613
+    },
+    {
+      "feature": "private outdoor space",
+      "count": 523
+    },
+    {
+      "feature": "publicoutdoor",
+      "count": 423
+    },
+    {
+      "feature": "garage",
+      "count": 418
+    },
+    {
+      "feature": "parking space",
+      "count": 417
+    },
+    {
+      "feature": "live in super",
+      "count": 365
+    },
+    {
+      "feature": "renovated",
+      "count": 336
+    },
+    {
+      "feature": "on-site laundry",
+      "count": 313
+    },
+    {
+      "feature": "laundry",
+      "count": 281
+    },
+    {
+      "feature": "green building",
+      "count": 245
+    },
+    {
+      "feature": "storage",
+      "count": 217
+    },
+    {
+      "feature": "pool",
+      "count": 213
+    },
+    {
+      "feature": "laundry room",
+      "count": 180
+    },
+    {
+      "feature": "washer in unit",
+      "count": 180
+    },
+    {
+      "feature": "dryer in unit",
+      "count": 180
+    },
+    {
+      "feature": "stainless steel appliances",
+      "count": 177
+    },
+    {
+      "feature": "high ceiling",
+      "count": 171
+    },
+    {
+      "feature": "concierge",
+      "count": 166
+    }
+  ],
+  "attributes": {
+    "elevador": {
+      "struct_positive_total": 18012,
+      "anchored_positive_total": 6091,
+      "reliable_negative_total": 15788,
+      "masked_total": 13682,
+      "masked_pct": 38.47,
+      "train_anchored_positive": 4245,
+      "val_anchored_positive": 930,
+      "test_anchored_positive": 916
+    },
+    "aceita_animais": {
+      "struct_positive_total": 17233,
+      "anchored_positive_total": 3339,
+      "reliable_negative_total": 17110,
+      "masked_total": 15112,
+      "masked_pct": 42.5,
+      "train_anchored_positive": 2355,
+      "val_anchored_positive": 466,
+      "test_anchored_positive": 518
+    },
+    "vaga_garagem": {
+      "struct_positive_total": 876,
+      "anchored_positive_total": 440,
+      "reliable_negative_total": 31449,
+      "masked_total": 3672,
+      "masked_pct": 10.33,
+      "train_anchored_positive": 324,
+      "val_anchored_positive": 54,
+      "test_anchored_positive": 62
+    },
+    "mobiliado": {
+      "struct_positive_total": 503,
+      "anchored_positive_total": 219,
+      "reliable_negative_total": 34312,
+      "masked_total": 1030,
+      "masked_pct": 2.9,
+      "train_anchored_positive": 152,
+      "val_anchored_positive": 39,
+      "test_anchored_positive": 28
+    },
+    "portaria_acesso": {
+      "struct_positive_total": 14472,
+      "anchored_positive_total": 9805,
+      "reliable_negative_total": 19795,
+      "masked_total": 5961,
+      "masked_pct": 16.76,
+      "train_anchored_positive": 6836,
+      "val_anchored_positive": 1489,
+      "test_anchored_positive": 1480
+    },
+    "lavanderia": {
+      "struct_positive_total": 17035,
+      "anchored_positive_total": 10964,
+      "reliable_negative_total": 13024,
+      "masked_total": 11573,
+      "masked_pct": 32.54,
+      "train_anchored_positive": 7695,
+      "val_anchored_positive": 1642,
+      "test_anchored_positive": 1627
+    }
+  },
+  "pii_audit_hits": {
+    "email": 0,
+    "url": 0,
+    "phone": 0,
+    "creci": 0,
+    "cpf": 0,
+    "cnpj": 0
+  },
+  "parquet_path": "/home/v/Documents/p&d-vereda/data/processed/kaggle_clean.parquet"
+}

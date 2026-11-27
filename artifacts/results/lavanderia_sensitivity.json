@@ -1,0 +1,72 @@
+{
+  "E0a_lexical_negex_aware@1.00": {
+    "strict_lavanderia": {
+      "precision": 1.0,
+      "recall": 0.975,
+      "f1": 0.9873,
+      "support_pos": 40
+    },
+    "union_lavanderia_plus_area_servico": {
+      "precision": 1.0,
+      "recall": 0.3277,
+      "f1": 0.4937,
+      "support_pos": 119
+    }
+  },
+  "E0b_tfidf_logreg@1.00": {
+    "strict_lavanderia": {
+      "precision": 0.8889,
+      "recall": 0.4,
+      "f1": 0.5517,
+      "support_pos": 40
+    },
+    "union_lavanderia_plus_area_servico": {
+      "precision": 0.9444,
+      "recall": 0.1429,
+      "f1": 0.2482,
+      "support_pos": 119
+    }
+  },
+  "E2_xlmr_kaggle_masked@1.00": {
+    "strict_lavanderia": {
+      "precision": 0.9524,
+      "recall": 1.0,
+      "f1": 0.9756,
+      "support_pos": 40
+    },
+    "union_lavanderia_plus_area_servico": {
+      "precision": 0.9762,
+      "recall": 0.3445,
+      "f1": 0.5093,
+      "support_pos": 119
+    }
+  },
+  "E5a_bertimbau_zap_silver@1.00": {
+    "strict_lavanderia": {
+      "precision": 0.9737,
+      "recall": 0.925,
+      "f1": 0.9487,
+      "support_pos": 40
+    },
+    "union_lavanderia_plus_area_servico": {
+      "precision": 0.9737,
+      "recall": 0.3109,
+      "f1": 0.4713,
+      "support_pos": 119
+    }
+  },
+  "E5c_xlmr_kaggle_silver@1.00": {
+    "strict_lavanderia": {
+      "precision": 0.9756,
+      "recall": 1.0,
+      "f1": 0.9877,
+      "support_pos": 40
+    },
+    "union_lavanderia_plus_area_servico": {
+      "precision": 0.9756,
+      "recall": 0.3361,
+      "f1": 0.5,
+      "support_pos": 119
+    }
+  }
+}

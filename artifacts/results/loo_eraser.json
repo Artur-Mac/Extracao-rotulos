@@ -1,0 +1,159 @@
+{
+  "overall_comprehensiveness": 0.638,
+  "overall_sufficiency": 0.1067,
+  "n_explained_total": 498,
+  "per_attribute": {
+    "elevador": {
+      "n_explained_positives": 81,
+      "comprehensiveness_mean": 0.855,
+      "sufficiency_mean": 0.0628
+    },
+    "aceita_animais": {
+      "n_explained_positives": 44,
+      "comprehensiveness_mean": 0.9141,
+      "sufficiency_mean": 0.086
+    },
+    "vaga_garagem": {
+      "n_explained_positives": 148,
+      "comprehensiveness_mean": 0.5659,
+      "sufficiency_mean": 0.0576
+    },
+    "mobiliado": {
+      "n_explained_positives": 64,
+      "comprehensiveness_mean": 0.4152,
+      "sufficiency_mean": 0.2347
+    },
+    "portaria_acesso": {
+      "n_explained_positives": 120,
+      "comprehensiveness_mean": 0.4906,
+      "sufficiency_mean": 0.1637
+    },
+    "lavanderia": {
+      "n_explained_positives": 41,
+      "comprehensiveness_mean": 0.952,
+      "sufficiency_mean": 0.0267
+    }
+  },
+  "qualitative_examples": [
+    {
+      "fold": 0,
+      "listing_hash": "a0982b5192b2",
+      "neighborhood": "Imbiribeira",
+      "attribute": "mobiliado",
+      "prob_full": 0.938,
+      "rationale_clause": "NÃO MOBILIADO - APENAS COM OS MÓVEIS FIXOS.",
+      "comprehensiveness": 0.196,
+      "sufficiency": -0.004
+    },
+    {
+      "fold": 0,
+      "listing_hash": "472f4991d598",
+      "neighborhood": "Madalena",
+      "attribute": "vaga_garagem",
+      "prob_full": 0.984,
+      "rationale_clause": "- Garagem rotativa",
+      "comprehensiveness": 0.832,
+      "sufficiency": -0.004
+    },
+    {
+      "fold": 0,
+      "listing_hash": "472f4991d598",
+      "neighborhood": "Madalena",
+      "attribute": "portaria_acesso",
+      "prob_full": 0.952,
+      "rationale_clause": "- Guarita de segurança",
+      "comprehensiveness": 0.943,
+      "sufficiency": -0.046
+    },
+    {
+      "fold": 0,
+      "listing_hash": "e7ecaf95b19a",
+      "neighborhood": "Boa Vista",
+      "attribute": "vaga_garagem",
+      "prob_full": 0.995,
+      "rationale_clause": "1 vaga de garagem",
+      "comprehensiveness": 0.945,
+      "sufficiency": -0.001
+    },
+    {
+      "fold": 0,
+      "listing_hash": "e7ecaf95b19a",
+      "neighborhood": "Boa Vista",
+      "attribute": "mobiliado",
+      "prob_full": 0.906,
+      "rationale_clause": "Valor mobiliado: R$ 540.000",
+      "comprehensiveness": 0.877,
+      "sufficiency": -0.072
+    },
+    {
+      "fold": 0,
+      "listing_hash": "43a9aae305eb",
+      "neighborhood": "Várzea",
+      "attribute": "vaga_garagem",
+      "prob_full": 0.98,
+      "rationale_clause": "Garagem",
+      "comprehensiveness": 0.85,
+      "sufficiency": 0.741
+    },
+    {
+      "fold": 0,
+      "listing_hash": "43a9aae305eb",
+      "neighborhood": "Várzea",
+      "attribute": "lavanderia",
+      "prob_full": 0.998,
+      "rationale_clause": "Lavanderia",
+      "comprehensiveness": 0.985,
+      "sufficiency": 0.007
+    },
+    {
+      "fold": 0,
+      "listing_hash": "c00e12e072b1",
+      "neighborhood": "Boa Viagem",
+      "attribute": "vaga_garagem",
+      "prob_full": 0.997,
+      "rationale_clause": "▫️ 1 vaga de garagem rotativa",
+      "comprehensiveness": 0.936,
+      "sufficiency": 0.002
+    },
+    {
+      "fold": 0,
+      "listing_hash": "c00e12e072b1",
+      "neighborhood": "Boa Viagem",
+      "attribute": "portaria_acesso",
+      "prob_full": 0.992,
+      "rationale_clause": "🔒 Portaria 24 horas",
+      "comprehensiveness": 0.977,
+      "sufficiency": -0.007
+    },
+    {
+      "fold": 0,
+      "listing_hash": "a1ca856241db",
+      "neighborhood": "Boa Viagem",
+      "attribute": "elevador",
+      "prob_full": 0.995,
+      "rationale_clause": "• Elevador",
+      "comprehensiveness": 0.974,
+      "sufficiency": 0.042
+    },
+    {
+      "fold": 0,
+      "listing_hash": "a1ca856241db",
+      "neighborhood": "Boa Viagem",
+      "attribute": "aceita_animais",
+      "prob_full": 0.997,
+      "rationale_clause": "• Aceita animais de estimação",
+      "comprehensiveness": 0.949,
+      "sufficiency": -0.002
+    },
+    {
+      "fold": 0,
+      "listing_hash": "a1ca856241db",
+      "neighborhood": "Boa Viagem",
+      "attribute": "vaga_garagem",
+      "prob_full": 0.994,
+      "rationale_clause": "• 1 vaga de estacionamento",
+      "comprehensiveness": 0.486,
+      "sufficiency": -0.0
+    }
+  ]
+}

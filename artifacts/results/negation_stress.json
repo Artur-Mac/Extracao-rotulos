@@ -1,0 +1,48 @@
+{
+  "n_stress_listings": 140,
+  "n_negated_or_trap_pairs": 160,
+  "models": {
+    "E0a_lexical_raw_regex@1.00": {
+      "stress_macro_f1": 0.9566,
+      "stress_micro_f1": 0.9595,
+      "trap_negative_pairs": 113,
+      "false_positives_on_traps": 16,
+      "trap_fpr": 0.1416
+    },
+    "E0a_lexical_negex_aware@1.00": {
+      "stress_macro_f1": 0.9627,
+      "stress_micro_f1": 0.9639,
+      "trap_negative_pairs": 113,
+      "false_positives_on_traps": 0,
+      "trap_fpr": 0.0
+    },
+    "E0b_tfidf_logreg@1.00": {
+      "stress_macro_f1": 0.727,
+      "stress_micro_f1": 0.7907,
+      "trap_negative_pairs": 113,
+      "false_positives_on_traps": 13,
+      "trap_fpr": 0.115
+    },
+    "E2_xlmr_kaggle_masked@1.00": {
+      "stress_macro_f1": 0.8693,
+      "stress_micro_f1": 0.8835,
+      "trap_negative_pairs": 113,
+      "false_positives_on_traps": 9,
+      "trap_fpr": 0.0796
+    },
+    "E5a_bertimbau_zap_silver@1.00": {
+      "stress_macro_f1": 0.9259,
+      "stress_micro_f1": 0.9224,
+      "trap_negative_pairs": 113,
+      "false_positives_on_traps": 11,
+      "trap_fpr": 0.0973
+    },
+    "E5c_xlmr_kaggle_silver@1.00": {
+      "stress_macro_f1": 0.9818,
+      "stress_micro_f1": 0.9796,
+      "trap_negative_pairs": 113,
+      "false_positives_on_traps": 4,
+      "trap_fpr": 0.0354
+    }
+  }
+}

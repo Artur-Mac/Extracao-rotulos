@@ -1,0 +1,4079 @@
+{
+  "winner_key": "E5c_xlmr_kaggle_silver@1.00_s42",
+  "winner_arm": "E5c_xlmr_kaggle_silver",
+  "selection_criterion": "inner_val_macro_f1_mean",
+  "winner_inner_val_macro_f1_mean": 0.9765125792181267,
+  "best_bce_backbone_for_e6b": "E5c_xlmr_kaggle_silver",
+  "max_length": 512,
+  "fallback_f5_triggered": true,
+  "production_tau": 0.7922902678023928,
+  "runs": {
+    "E0a_lexical_raw_regex@1.00_s42": {
+      "arm_id": "E0a_lexical_raw_regex",
+      "fraction": 1.0,
+      "seed": 42,
+      "n_folds": 5,
+      "macro_f1_mean": 0.9589343255755198,
+      "macro_f1_sd": 0.01792235623962856,
+      "inner_val_macro_f1_mean": null,
+      "inner_val_macro_f1_sd": 0.0,
+      "micro_f1_mean": 0.9602159368148723,
+      "micro_f1_sd": 0.014438463031309032,
+      "ece_raw_mean": 0.024597826526077587,
+      "ece_cal_mean": 0.024597826526077587,
+      "brier_raw_mean": 0.03356640811214802,
+      "brier_cal_mean": 0.03356640811214802,
+      "tau_mean": 1.0,
+      "tau_sd": 0.0,
+      "peak_vram_gb_max": 0.0,
+      "train_seconds_total": 0.0,
+      "per_attribute": {
+        "elevador": {
+          "precision_mean": 0.9542483660130718,
+          "precision_sd": 0.04690424867453376,
+          "recall_mean": 1.0,
+          "recall_sd": 0.0,
+          "f1_mean": 0.976114081996435,
+          "f1_sd": 0.02471876569119262,
+          "support_pos_total": 80
+        },
+        "aceita_animais": {
+          "precision_mean": 0.8933333333333333,
+          "precision_sd": 0.10587670444063639,
+          "recall_mean": 1.0,
+          "recall_sd": 0.0,
+          "f1_mean": 0.9410130718954248,
+          "f1_sd": 0.05923174442123667,
+          "support_pos_total": 39
+        },
+        "vaga_garagem": {
+          "precision_mean": 0.9793103448275863,
+          "precision_sd": 0.01888698474155743,
+          "recall_mean": 0.9793103448275863,
+          "recall_sd": 0.01888698474155743,
+          "f1_mean": 0.9793103448275863,
+          "f1_sd": 0.01888698474155743,
+          "support_pos_total": 145
+        },
+        "mobiliado": {
+          "precision_mean": 0.914918414918415,
+          "precision_sd": 0.0645552462854432,
+          "recall_mean": 0.9636363636363636,
+          "recall_sd": 0.08131156281817414,
+          "f1_mean": 0.9382450592885376,
+          "f1_sd": 0.06958844384086364,
+          "support_pos_total": 56
+        },
+        "portaria_acesso": {
+          "precision_mean": 0.9904761904761905,
+          "precision_sd": 0.02129588549999802,
+          "recall_mean": 0.8815217391304347,
+          "recall_sd": 0.055447805612467434,
+          "f1_mean": 0.9322567287784679,
+          "f1_sd": 0.036396602146134896,
+          "support_pos_total": 118
+        },
+        "lavanderia": {
+          "precision_mean": 1.0,
+          "precision_sd": 0.0,
+          "recall_mean": 0.975,
+          "recall_sd": 0.05590169943749474,
+          "f1_mean": 0.9866666666666667,
+          "f1_sd": 0.029814239699997188,
+          "support_pos_total": 40
+        }
+      },
+      "fold_macro_f1s": [
+        0.9637457912457913,
+        0.9768806073153898,
+        0.9449189546640823,
+        0.9357884337688555,
+        0.9733378408834797
+      ]
+    },
+    "E0a_lexical_negex_aware@1.00_s42": {
+      "arm_id": "E0a_lexical_negex_aware",
+      "fraction": 1.0,
+      "seed": 42,
+      "n_folds": 5,
+      "macro_f1_mean": 0.9646750174748778,
+      "macro_f1_sd": 0.01874035704179031,
+      "inner_val_macro_f1_mean": null,
+      "inner_val_macro_f1_sd": 0.0,
+      "micro_f1_mean": 0.9631417465551504,
+      "micro_f1_sd": 0.017696862848373487,
+      "ece_raw_mean": 0.0269757201147336,
+      "ece_cal_mean": 0.0269757201147336,
+      "brier_raw_mean": 0.03004675392881671,
+      "brier_cal_mean": 0.03004675392881671,
+      "tau_mean": 1.0,
+      "tau_sd": 0.0,
+      "peak_vram_gb_max": 0.0,
+      "train_seconds_total": 0.0,
+      "per_attribute": {
+        "elevador": {
+          "precision_mean": 1.0,
+          "precision_sd": 0.0,
+          "recall_mean": 0.9875,
+          "recall_sd": 0.02795084971874737,
+          "f1_mean": 0.9935483870967742,
+          "f1_sd": 0.014426245016127662,
+          "support_pos_total": 80
+        },
+        "aceita_animais": {
+          "precision_mean": 0.9777777777777779,
+          "precision_sd": 0.04969039949999535,
+          "recall_mean": 1.0,
+          "recall_sd": 0.0,
+          "f1_mean": 0.9882352941176471,
+          "f1_sd": 0.026306682088232825,
+          "support_pos_total": 39
+        },
+        "vaga_garagem": {
+          "precision_mean": 1.0,
+          "precision_sd": 0.0,
+          "recall_mean": 0.9517241379310345,
+          "recall_sd": 0.0393163939689358,
+          "f1_mean": 0.9749305080884028,
+          "f1_sd": 0.02075989953552243,
+          "support_pos_total": 145
+        },
+        "mobiliado": {
+          "precision_mean": 0.9818181818181818,
+          "precision_sd": 0.0406557814090871,
+          "recall_mean": 0.8575757575757577,
+          "recall_sd": 0.07988743228160039,
+          "f1_mean": 0.9130097972203235,
+          "f1_sd": 0.045161775973483545,
+          "support_pos_total": 56
+        },
+        "portaria_acesso": {
+          "precision_mean": 1.0,
+          "precision_sd": 0.0,
+          "recall_mean": 0.8731884057971016,
+          "recall_sd": 0.05186034495760738,
+          "f1_mean": 0.9316594516594516,
+          "f1_sd": 0.02900569300347111,
+          "support_pos_total": 118
+        },
+        "lavanderia": {
+          "precision_mean": 1.0,
+          "precision_sd": 0.0,
+          "recall_mean": 0.975,
+          "recall_sd": 0.05590169943749474,
+          "f1_mean": 0.9866666666666667,
+          "f1_sd": 0.029814239699997188,
+          "support_pos_total": 40
+        }
+      },
+      "fold_macro_f1s": [
+        0.9811447811447812,
+        0.9732664995822891,
+        0.9539406671759613,
+        0.936994735127163,
+        0.9780284043441938
+      ]
+    },
+    "E0b_tfidf_logreg@0.25_s42": {
+      "arm_id": "E0b_tfidf_logreg",
+      "fraction": 0.25,
+      "seed": 42,
+      "n_folds": 5,
+      "macro_f1_mean": 0.5027074466913888,
+      "macro_f1_sd": 0.03751996907738603,
+      "inner_val_macro_f1_mean": null,
+      "inner_val_macro_f1_sd": 0.0,
+      "micro_f1_mean": 0.6980171395839865,
+      "micro_f1_sd": 0.011889997795475834,
+      "ece_raw_mean": 0.1711365035848595,
+      "ece_cal_mean": 0.05972353850634493,
+      "brier_raw_mean": 0.20573654633022972,
+      "brier_cal_mean": 0.17168855590944904,
+      "tau_mean": 0.2776952941392083,
+      "tau_sd": 0.03076003486089329,
+      "peak_vram_gb_max": 0.0,
+      "train_seconds_total": 2.576,
+      "per_attribute": {
+        "elevador": {
+          "precision_mean": 0.7858547008547009,
+          "precision_sd": 0.16703938709555718,
+          "recall_mean": 0.425,
+          "recall_sd": 0.10269797953221865,
+          "f1_mean": 0.5399931792345585,
+          "f1_sd": 0.09367905562905644,
+          "support_pos_total": 80
+        },
+        "aceita_animais": {
+          "precision_mean": 0.6,
+          "precision_sd": 0.5477225575051662,
+          "recall_mean": 0.13214285714285715,
+          "recall_sd": 0.13458174058154837,
+          "f1_mean": 0.21333333333333337,
+          "f1_sd": 0.2117534088812728,
+          "support_pos_total": 39
+        },
+        "vaga_garagem": {
+          "precision_mean": 0.7791645781119466,
+          "precision_sd": 0.028335498167073956,
+          "recall_mean": 0.993103448275862,
+          "recall_sd": 0.015421158465515774,
+          "f1_mean": 0.8729606773823193,
+          "f1_sd": 0.018695160701905602,
+          "support_pos_total": 145
+        },
+        "mobiliado": {
+          "precision_mean": 0.7113186813186814,
+          "precision_sd": 0.21337917570390794,
+          "recall_mean": 0.45,
+          "recall_sd": 0.2532842130137279,
+          "f1_mean": 0.5272875816993464,
+          "f1_sd": 0.21352745867375525,
+          "support_pos_total": 56
+        },
+        "portaria_acesso": {
+          "precision_mean": 0.68493727925953,
+          "precision_sd": 0.08113273113187647,
+          "recall_mean": 0.9163043478260869,
+          "recall_sd": 0.08311052444342969,
+          "f1_mean": 0.7782254640543311,
+          "f1_sd": 0.03210198858170389,
+          "support_pos_total": 118
+        },
+        "lavanderia": {
+          "precision_mean": 0.3,
+          "precision_sd": 0.4472135954999579,
+          "recall_mean": 0.05,
+          "recall_sd": 0.06846531968814577,
+          "f1_mean": 0.08444444444444445,
+          "f1_sd": 0.1158969316480471,
+          "support_pos_total": 40
+        }
+      },
+      "fold_macro_f1s": [
+        0.5530365890852252,
+        0.46969881969881966,
+        0.4613136130580067,
+        0.513133438241197,
+        0.5163547733736956
+      ]
+    },
+    "E0b_tfidf_logreg@0.50_s42": {
+      "arm_id": "E0b_tfidf_logreg",
+      "fraction": 0.5,
+      "seed": 42,
+      "n_folds": 5,
+      "macro_f1_mean": 0.6270894152640024,
+      "macro_f1_sd": 0.0315789749425454,
+      "inner_val_macro_f1_mean": null,
+      "inner_val_macro_f1_sd": 0.0,
+      "micro_f1_mean": 0.7450012838525243,
+      "micro_f1_sd": 0.0183817840083885,
+      "ece_raw_mean": 0.19269863159543446,
+      "ece_cal_mean": 0.06828679772740455,
+      "brier_raw_mean": 0.1917578957653489,
+      "brier_cal_mean": 0.14837896131597547,
+      "tau_mean": 0.2576607597713359,
+      "tau_sd": 0.031175425656570405,
+      "peak_vram_gb_max": 0.0,
+      "train_seconds_total": 11.055,
+      "per_attribute": {
+        "elevador": {
+          "precision_mean": 0.7905781799899447,
+          "precision_sd": 0.07045362082427681,
+          "recall_mean": 0.575,
+          "recall_sd": 0.12022115038544591,
+          "f1_mean": 0.6569240414757656,
+          "f1_sd": 0.06780866649628144,
+          "support_pos_total": 80
+        },
+        "aceita_animais": {
+          "precision_mean": 1.0,
+          "precision_sd": 0.0,
+          "recall_mean": 0.3928571428571429,
+          "recall_sd": 0.2276347997139636,
+          "f1_mean": 0.5335353535353534,
+          "f1_sd": 0.23584549960452017,
+          "support_pos_total": 39
+        },
+        "vaga_garagem": {
+          "precision_mean": 0.7984561031619856,
+          "precision_sd": 0.03178627875442694,
+          "recall_mean": 0.9793103448275862,
+          "recall_sd": 0.01888698474155743,
+          "f1_mean": 0.8794999444999444,
+          "f1_sd": 0.024279994543127587,
+          "support_pos_total": 145
+        },
+        "mobiliado": {
+          "precision_mean": 0.8095238095238095,
+          "precision_sd": 0.1749635530559413,
+          "recall_mean": 0.5,
+          "recall_sd": 0.1016394535227177,
+          "f1_mean": 0.6162464985994397,
+          "f1_sd": 0.12352662402204533,
+          "support_pos_total": 56
+        },
+        "portaria_acesso": {
+          "precision_mean": 0.7031505376344086,
+          "precision_sd": 0.10088047174898769,
+          "recall_mean": 0.9076086956521741,
+          "recall_sd": 0.053495735725483336,
+          "f1_mean": 0.7894619666048237,
+          "f1_sd": 0.06730187036254336,
+          "support_pos_total": 118
+        },
+        "lavanderia": {
+          "precision_mean": 1.0,
+          "precision_sd": 0.0,
+          "recall_mean": 0.175,
+          "recall_sd": 0.11180339887498948,
+          "f1_mean": 0.28686868686868683,
+          "f1_sd": 0.14455388945453185,
+          "support_pos_total": 40
+        }
+      },
+      "fold_macro_f1s": [
+        0.6610907610907611,
+        0.6134686446451152,
+        0.6373992386923422,
+        0.5795722795722796,
+        0.6439161523195137
+      ]
+    },
+    "E0b_tfidf_logreg@1.00_s42": {
+      "arm_id": "E0b_tfidf_logreg",
+      "fraction": 1.0,
+      "seed": 42,
+      "n_folds": 5,
+      "macro_f1_mean": 0.7149762408484297,
+      "macro_f1_sd": 0.03177565837437771,
+      "inner_val_macro_f1_mean": null,
+      "inner_val_macro_f1_sd": 0.0,
+      "micro_f1_mean": 0.7748281661343535,
+      "micro_f1_sd": 0.03312473396366844,
+      "ece_raw_mean": 0.18793849900324658,
+      "ece_cal_mean": 0.05844145768581753,
+      "brier_raw_mean": 0.17341864401612056,
+      "brier_cal_mean": 0.12916163377518736,
+      "tau_mean": 0.27212619032864055,
+      "tau_sd": 0.018842027083921364,
+      "peak_vram_gb_max": 0.0,
+      "train_seconds_total": 14.778000000000002,
+      "per_attribute": {
+        "elevador": {
+          "precision_mean": 0.7440126050420168,
+          "precision_sd": 0.0898935071691505,
+          "recall_mean": 0.65,
+          "recall_sd": 0.1956559480312316,
+          "f1_mean": 0.6850757575757577,
+          "f1_sd": 0.1566478177219891,
+          "support_pos_total": 80
+        },
+        "aceita_animais": {
+          "precision_mean": 0.9314285714285715,
+          "precision_sd": 0.09604420750840921,
+          "recall_mean": 0.5964285714285714,
+          "recall_sd": 0.2354164785382428,
+          "f1_mean": 0.6997802197802198,
+          "f1_sd": 0.19451232371446883,
+          "support_pos_total": 39
+        },
+        "vaga_garagem": {
+          "precision_mean": 0.7963883669766022,
+          "precision_sd": 0.029878015047035533,
+          "recall_mean": 0.9655172413793103,
+          "recall_sd": 0.024382992454708544,
+          "f1_mean": 0.8724466930918544,
+          "f1_sd": 0.019103343171046158,
+          "support_pos_total": 145
+        },
+        "mobiliado": {
+          "precision_mean": 0.8005050505050505,
+          "precision_sd": 0.16994405412516403,
+          "recall_mean": 0.6242424242424243,
+          "recall_sd": 0.12045216311728361,
+          "f1_mean": 0.6926004851701447,
+          "f1_sd": 0.10738449333662939,
+          "support_pos_total": 56
+        },
+        "portaria_acesso": {
+          "precision_mean": 0.725071225071225,
+          "precision_sd": 0.09478020612615254,
+          "recall_mean": 0.8902173913043478,
+          "recall_sd": 0.06311527645699753,
+          "f1_mean": 0.7970971466154595,
+          "f1_sd": 0.07136213922231135,
+          "support_pos_total": 118
+        },
+        "lavanderia": {
+          "precision_mean": 0.9,
+          "precision_sd": 0.14907119849998599,
+          "recall_mean": 0.4,
+          "recall_sd": 0.13693063937629152,
+          "f1_mean": 0.5428571428571428,
+          "f1_sd": 0.12402427414351504,
+          "support_pos_total": 40
+        }
+      },
+      "fold_macro_f1s": [
+        0.7411976911976911,
+        0.6755816294939491,
+        0.7077721458203915,
+        0.6974182048185843,
+        0.7529115329115328
+      ]
+    },
+    "E7a_gemma4_12b@0.00_s42": {
+      "arm_id": "E7a_gemma4_12b",
+      "fraction": 0.0,
+      "seed": 42,
+      "n_folds": 5,
+      "macro_f1_mean": 0.9958876827326675,
+      "macro_f1_sd": 0.0014297574420251795,
+      "inner_val_macro_f1_mean": null,
+      "inner_val_macro_f1_sd": 0.0,
+      "micro_f1_mean": 0.9937713646320969,
+      "micro_f1_sd": 0.0022813100698050514,
+      "ece_raw_mean": 0.009225063628651126,
+      "ece_cal_mean": 0.009225063628651126,
+      "brier_raw_mean": 0.004075823536541024,
+      "brier_cal_mean": 0.004075823536541024,
+      "tau_mean": 1.0,
+      "tau_sd": 0.0,
+      "peak_vram_gb_max": 0.0,
+      "train_seconds_total": 0.0,
+      "per_attribute": {
+        "elevador": {
+          "precision_mean": 1.0,
+          "precision_sd": 0.0,
+          "recall_mean": 1.0,
+          "recall_sd": 0.0,
+          "f1_mean": 1.0,
+          "f1_sd": 0.0,
+          "support_pos_total": 80
+        },
+        "aceita_animais": {
+          "precision_mean": 1.0,
+          "precision_sd": 0.0,
+          "recall_mean": 1.0,
+          "recall_sd": 0.0,
+          "f1_mean": 1.0,
+          "f1_sd": 0.0,
+          "support_pos_total": 39
+        },
+        "vaga_garagem": {
+          "precision_mean": 1.0,
+          "precision_sd": 0.0,
+          "recall_mean": 1.0,
+          "recall_sd": 0.0,
+          "f1_mean": 1.0,
+          "f1_sd": 0.0,
+          "support_pos_total": 145
+        },
+        "mobiliado": {
+          "precision_mean": 1.0,
+          "precision_sd": 0.0,
+          "recall_mean": 1.0,
+          "recall_sd": 0.0,
+          "f1_mean": 1.0,
+          "f1_sd": 0.0,
+          "support_pos_total": 56
+        },
+        "portaria_acesso": {
+          "precision_mean": 0.951948717948718,
+          "precision_sd": 0.01616132305596084,
+          "recall_mean": 1.0,
+          "recall_sd": 0.0,
+          "f1_mean": 0.9753260963960052,
+          "f1_sd": 0.008578544652150863,
+          "support_pos_total": 118
+        },
+        "lavanderia": {
+          "precision_mean": 1.0,
+          "precision_sd": 0.0,
+          "recall_mean": 1.0,
+          "recall_sd": 0.0,
+          "f1_mean": 1.0,
+          "f1_sd": 0.0,
+          "support_pos_total": 40
+        }
+      },
+      "fold_macro_f1s": [
+        0.9964539007092199,
+        0.9964539007092199,
+        0.9965986394557823,
+        0.9933333333333333,
+        0.9965986394557823
+      ]
+    },
+    "E7b_hermes4_14b@0.00_s42": {
+      "arm_id": "E7b_hermes4_14b",
+      "fraction": 0.0,
+      "seed": 42,
+      "n_folds": 5,
+      "macro_f1_mean": 0.9933884527376392,
+      "macro_f1_sd": 0.004676732529656209,
+      "inner_val_macro_f1_mean": null,
+      "inner_val_macro_f1_sd": 0.0,
+      "micro_f1_mean": 0.9947750757595657,
+      "micro_f1_sd": 0.0036830830299904482,
+      "ece_raw_mean": 0.00741300044439062,
+      "ece_cal_mean": 0.00741300044439062,
+      "brier_raw_mean": 0.004498577950147456,
+      "brier_cal_mean": 0.004498577950147456,
+      "tau_mean": 1.0,
+      "tau_sd": 0.0,
+      "peak_vram_gb_max": 0.0,
+      "train_seconds_total": 0.0,
+      "per_attribute": {
+        "elevador": {
+          "precision_mean": 0.9882352941176471,
+          "precision_sd": 0.02630668208823283,
+          "recall_mean": 1.0,
+          "recall_sd": 0.0,
+          "f1_mean": 0.9939393939393939,
+          "f1_sd": 0.01355192713636235,
+          "support_pos_total": 80
+        },
+        "aceita_animais": {
+          "precision_mean": 0.9777777777777779,
+          "precision_sd": 0.04969039949999535,
+          "recall_mean": 1.0,
+          "recall_sd": 0.0,
+          "f1_mean": 0.9882352941176471,
+          "f1_sd": 0.026306682088232825,
+          "support_pos_total": 39
+        },
+        "vaga_garagem": {
+          "precision_mean": 1.0,
+          "precision_sd": 0.0,
+          "recall_mean": 1.0,
+          "recall_sd": 0.0,
+          "f1_mean": 1.0,
+          "f1_sd": 0.0,
+          "support_pos_total": 145
+        },
+        "mobiliado": {
+          "precision_mean": 1.0,
+          "precision_sd": 0.0,
+          "recall_mean": 1.0,
+          "recall_sd": 0.0,
+          "f1_mean": 1.0,
+          "f1_sd": 0.0,
+          "support_pos_total": 56
+        },
+        "portaria_acesso": {
+          "precision_mean": 0.9916666666666668,
+          "precision_sd": 0.01863389981249823,
+          "recall_mean": 0.9916666666666666,
+          "recall_sd": 0.01863389981249823,
+          "f1_mean": 0.9914893617021276,
+          "f1_sd": 0.011653671436280147,
+          "support_pos_total": 118
+        },
+        "lavanderia": {
+          "precision_mean": 1.0,
+          "precision_sd": 0.0,
+          "recall_mean": 0.975,
+          "recall_sd": 0.055901699437494734,
+          "f1_mean": 0.9866666666666667,
+          "f1_sd": 0.029814239699997188,
+          "support_pos_total": 40
+        }
+      },
+      "fold_macro_f1s": [
+        0.9914033956587148,
+        0.9888888888888889,
+        0.9901960784313726,
+        1.0,
+        0.9964539007092199
+      ]
+    },
+    "E1_xlmr_direct@0.25_s42": {
+      "arm_id": "E1_xlmr_direct",
+      "fraction": 0.25,
+      "seed": 42,
+      "n_folds": 5,
+      "macro_f1_mean": 0.4455572112443066,
+      "macro_f1_sd": 0.17672680039431427,
+      "inner_val_macro_f1_mean": 0.4752700815292651,
+      "inner_val_macro_f1_sd": 0.18097475186698844,
+      "micro_f1_mean": 0.5623005189446774,
+      "micro_f1_sd": 0.08691490789168341,
+      "ece_raw_mean": 0.14458713031405562,
+      "ece_cal_mean": 0.12925812085038535,
+      "brier_raw_mean": 0.24514757879006707,
+      "brier_cal_mean": 0.242346928858222,
+      "tau_mean": 1.5541949780347755,
+      "tau_sd": 0.7393590191195172,
+      "peak_vram_gb_max": 6.666,
+      "train_seconds_total": 49.43,
+      "per_attribute": {
+        "elevador": {
+          "precision_mean": 0.33327687033676145,
+          "precision_sd": 0.19022372798846357,
+          "recall_mean": 0.65,
+          "recall_sd": 0.4252756459051,
+          "f1_mean": 0.43219421101774047,
+          "f1_sd": 0.25393112954344793,
+          "support_pos_total": 80
+        },
+        "aceita_animais": {
+          "precision_mean": 0.16665738870507454,
+          "precision_sd": 0.10456033074636736,
+          "recall_mean": 0.6857142857142857,
+          "recall_sd": 0.45624912636203746,
+          "f1_mean": 0.26758099781355593,
+          "f1_sd": 0.16969482994780385,
+          "support_pos_total": 39
+        },
+        "vaga_garagem": {
+          "precision_mean": 0.7587038400196295,
+          "precision_sd": 0.03588275750112539,
+          "recall_mean": 0.9862068965517242,
+          "recall_sd": 0.030842316931031597,
+          "f1_mean": 0.8566202893625265,
+          "f1_sd": 0.011959810837737237,
+          "support_pos_total": 145
+        },
+        "mobiliado": {
+          "precision_mean": 0.24590858416945377,
+          "precision_sd": 0.22844678759146297,
+          "recall_mean": 0.47424242424242424,
+          "recall_sd": 0.48019786631894096,
+          "f1_mean": 0.31636469221835073,
+          "f1_sd": 0.298414105884626,
+          "support_pos_total": 56
+        },
+        "portaria_acesso": {
+          "precision_mean": 0.47071428571428564,
+          "precision_sd": 0.2635898173995625,
+          "recall_mean": 0.6811594202898551,
+          "recall_sd": 0.40953249712883455,
+          "f1_mean": 0.5524420024420025,
+          "f1_sd": 0.3133742212646397,
+          "support_pos_total": 118
+        },
+        "lavanderia": {
+          "precision_mean": 0.19993589743589743,
+          "precision_sd": 0.13468870103583025,
+          "recall_mean": 0.4,
+          "recall_sd": 0.270993542358485,
+          "f1_mean": 0.24814107461166288,
+          "f1_sd": 0.15375669577218964,
+          "support_pos_total": 40
+        }
+      },
+      "fold_macro_f1s": [
+        0.537465282626573,
+        0.4793099838570161,
+        0.48126780626780624,
+        0.5896463651126492,
+        0.1400966183574879
+      ]
+    },
+    "E1_xlmr_direct@0.50_s42": {
+      "arm_id": "E1_xlmr_direct",
+      "fraction": 0.5,
+      "seed": 42,
+      "n_folds": 5,
+      "macro_f1_mean": 0.5717810095278869,
+      "macro_f1_sd": 0.05077623821515168,
+      "inner_val_macro_f1_mean": 0.5704176702447924,
+      "inner_val_macro_f1_sd": 0.06434136272740809,
+      "micro_f1_mean": 0.6438395734429494,
+      "micro_f1_sd": 0.02247583800217735,
+      "ece_raw_mean": 0.16496906242230752,
+      "ece_cal_mean": 0.1561607407446231,
+      "brier_raw_mean": 0.23855378091025217,
+      "brier_cal_mean": 0.23676300495153849,
+      "tau_mean": 1.5410781134084448,
+      "tau_sd": 0.48930411170679006,
+      "peak_vram_gb_max": 6.647,
+      "train_seconds_total": 63.650000000000006,
+      "per_attribute": {
+        "elevador": {
+          "precision_mean": 0.4543040293040293,
+          "precision_sd": 0.12773674907912536,
+          "recall_mean": 0.6875,
+          "recall_sd": 0.22963966338592295,
+          "f1_mean": 0.5338744178023116,
+          "f1_sd": 0.13671139420482664,
+          "support_pos_total": 80
+        },
+        "aceita_animais": {
+          "precision_mean": 0.38873993558776165,
+          "precision_sd": 0.10882742318404337,
+          "recall_mean": 0.875,
+          "recall_sd": 0.15309310892394862,
+          "f1_mean": 0.5197685812676325,
+          "f1_sd": 0.06575885663169374,
+          "support_pos_total": 39
+        },
+        "vaga_garagem": {
+          "precision_mean": 0.7437854251012146,
+          "precision_sd": 0.013493513717509335,
+          "recall_mean": 1.0,
+          "recall_sd": 0.0,
+          "f1_mean": 0.8530149762695475,
+          "f1_sd": 0.008871913053904447,
+          "support_pos_total": 145
+        },
+        "mobiliado": {
+          "precision_mean": 0.35811965811965807,
+          "precision_sd": 0.20982427275337295,
+          "recall_mean": 0.5636363636363637,
+          "recall_sd": 0.3931226965534482,
+          "f1_mean": 0.42263063063063067,
+          "f1_sd": 0.25574904508237567,
+          "support_pos_total": 56
+        },
+        "portaria_acesso": {
+          "precision_mean": 0.6232034515905485,
+          "precision_sd": 0.0665080579016624,
+          "recall_mean": 0.975,
+          "recall_sd": 0.03726779962499651,
+          "f1_mean": 0.7583092159030815,
+          "f1_sd": 0.04490703348385859,
+          "support_pos_total": 118
+        },
+        "lavanderia": {
+          "precision_mean": 0.24935606060606058,
+          "precision_sd": 0.09023340277626694,
+          "recall_mean": 0.625,
+          "recall_sd": 0.25,
+          "f1_mean": 0.34308823529411764,
+          "f1_sd": 0.10744305243044301,
+          "support_pos_total": 40
+        }
+      },
+      "fold_macro_f1s": [
+        0.5032129219668752,
+        0.6057263043236875,
+        0.5329280985265602,
+        0.6197025902908256,
+        0.597335132531486
+      ]
+    },
+    "E1_xlmr_direct@1.00_s42": {
+      "arm_id": "E1_xlmr_direct",
+      "fraction": 1.0,
+      "seed": 42,
+      "n_folds": 5,
+      "macro_f1_mean": 0.5685971483823474,
+      "macro_f1_sd": 0.07868352602503721,
+      "inner_val_macro_f1_mean": 0.5627013556928033,
+      "inner_val_macro_f1_sd": 0.06265629554286685,
+      "micro_f1_mean": 0.6395044054908838,
+      "micro_f1_sd": 0.05816722409479195,
+      "ece_raw_mean": 0.14153776592338163,
+      "ece_cal_mean": 0.1439283329053021,
+      "brier_raw_mean": 0.22993944665577964,
+      "brier_cal_mean": 0.22846484782295856,
+      "tau_mean": 1.4489302155355586,
+      "tau_sd": 0.8566786626377202,
+      "peak_vram_gb_max": 6.666,
+      "train_seconds_total": 67.86,
+      "per_attribute": {
+        "elevador": {
+          "precision_mean": 0.44296655930276624,
+          "precision_sd": 0.03733986146401992,
+          "recall_mean": 0.75,
+          "recall_sd": 0.21194781197266463,
+          "f1_mean": 0.5435221382178785,
+          "f1_sd": 0.07953381971975934,
+          "support_pos_total": 80
+        },
+        "aceita_animais": {
+          "precision_mean": 0.24283034953111682,
+          "precision_sd": 0.18260683101501826,
+          "recall_mean": 0.6357142857142858,
+          "recall_sd": 0.41661139089132954,
+          "f1_mean": 0.3473401245048104,
+          "f1_sd": 0.24668143443090762,
+          "support_pos_total": 39
+        },
+        "vaga_garagem": {
+          "precision_mean": 0.7602848676876137,
+          "precision_sd": 0.03918113514300825,
+          "recall_mean": 0.9310344827586207,
+          "recall_sd": 0.15421158465515794,
+          "f1_mean": 0.8285805871292758,
+          "f1_sd": 0.055393283320658376,
+          "support_pos_total": 145
+        },
+        "mobiliado": {
+          "precision_mean": 0.421987503828936,
+          "precision_sd": 0.0929112013818217,
+          "recall_mean": 0.8,
+          "recall_sd": 0.17486712783337588,
+          "f1_mean": 0.5492905877084376,
+          "f1_sd": 0.10876149132061935,
+          "support_pos_total": 56
+        },
+        "portaria_acesso": {
+          "precision_mean": 0.6466691928760895,
+          "precision_sd": 0.07025242744188027,
+          "recall_mean": 0.880072463768116,
+          "recall_sd": 0.15558841770384926,
+          "f1_mean": 0.7368818483006049,
+          "f1_sd": 0.06884708584902222,
+          "support_pos_total": 118
+        },
+        "lavanderia": {
+          "precision_mean": 0.37969924812030076,
+          "precision_sd": 0.2869899144694625,
+          "recall_mean": 0.525,
+          "recall_sd": 0.3235544776386196,
+          "f1_mean": 0.4059676044330776,
+          "f1_sd": 0.26481012673496296,
+          "support_pos_total": 40
+        }
+      },
+      "fold_macro_f1s": [
+        0.4610254124960007,
+        0.6510762833957761,
+        0.5642951243553612,
+        0.5287996280518713,
+        0.6377892936127281
+      ]
+    },
+    "E2_xlmr_kaggle_masked@0.00_s42": {
+      "arm_id": "E2_xlmr_kaggle_masked",
+      "fraction": 0.0,
+      "seed": 42,
+      "n_folds": 5,
+      "macro_f1_mean": 0.5281213192793732,
+      "macro_f1_sd": 0.022066313951933952,
+      "inner_val_macro_f1_mean": null,
+      "inner_val_macro_f1_sd": 0.0,
+      "micro_f1_mean": 0.5922292242825407,
+      "micro_f1_sd": 0.02064352192073211,
+      "ece_raw_mean": 0.24832512195990625,
+      "ece_cal_mean": 0.24832512195990625,
+      "brier_raw_mean": 0.23561373324097543,
+      "brier_cal_mean": 0.23561373324097543,
+      "tau_mean": 1.0,
+      "tau_sd": 0.0,
+      "peak_vram_gb_max": 0.0,
+      "train_seconds_total": 0.0,
+      "per_attribute": {
+        "elevador": {
+          "precision_mean": 0.9666666666666668,
+          "precision_sd": 0.07453559924999298,
+          "recall_mean": 0.725,
+          "recall_sd": 0.07126096406869613,
+          "f1_mean": 0.8279875935048349,
+          "f1_sd": 0.06982610228534378,
+          "support_pos_total": 80
+        },
+        "aceita_animais": {
+          "precision_mean": 1.0,
+          "precision_sd": 0.0,
+          "recall_mean": 0.40714285714285714,
+          "recall_sd": 0.12777531299998798,
+          "f1_mean": 0.57000777000777,
+          "f1_sd": 0.11965004665044228,
+          "support_pos_total": 39
+        },
+        "vaga_garagem": {
+          "precision_mean": 1.0,
+          "precision_sd": 0.0,
+          "recall_mean": 0.6,
+          "recall_sd": 0.0393163939689358,
+          "f1_mean": 0.7493992188303011,
+          "f1_sd": 0.030567904347251325,
+          "support_pos_total": 145
+        },
+        "mobiliado": {
+          "precision_mean": 0.0,
+          "precision_sd": 0.0,
+          "recall_mean": 0.0,
+          "recall_sd": 0.0,
+          "f1_mean": 0.0,
+          "f1_sd": 0.0,
+          "support_pos_total": 56
+        },
+        "portaria_acesso": {
+          "precision_mean": 0.4,
+          "precision_sd": 0.5477225575051662,
+          "recall_mean": 0.02572463768115942,
+          "recall_sd": 0.038693548767670366,
+          "f1_mean": 0.048,
+          "f1_sd": 0.07155417527999328,
+          "support_pos_total": 118
+        },
+        "lavanderia": {
+          "precision_mean": 1.0,
+          "precision_sd": 0.0,
+          "recall_mean": 0.95,
+          "recall_sd": 0.06846531968814577,
+          "f1_mean": 0.9733333333333334,
+          "f1_sd": 0.036514837167011066,
+          "support_pos_total": 40
+        }
+      },
+      "fold_macro_f1s": [
+        0.5021164021164021,
+        0.5436480304565411,
+        0.5131451157538114,
+        0.5563743769141071,
+        0.5253226711560045
+      ]
+    },
+    "E2_xlmr_kaggle_masked@0.25_s42": {
+      "arm_id": "E2_xlmr_kaggle_masked",
+      "fraction": 0.25,
+      "seed": 42,
+      "n_folds": 5,
+      "macro_f1_mean": 0.7660685657769579,
+      "macro_f1_sd": 0.011791893931175678,
+      "inner_val_macro_f1_mean": 0.7848449793516521,
+      "inner_val_macro_f1_sd": 0.03047781012030923,
+      "micro_f1_mean": 0.8361316057734867,
+      "micro_f1_sd": 0.026395084694031852,
+      "ece_raw_mean": 0.06926835946217301,
+      "ece_cal_mean": 0.06823062230574453,
+      "brier_raw_mean": 0.0945361784250545,
+      "brier_cal_mean": 0.09203624984119421,
+      "tau_mean": 1.3741757524319396,
+      "tau_sd": 0.06525104605645356,
+      "peak_vram_gb_max": 6.666,
+      "train_seconds_total": 49.8,
+      "per_attribute": {
+        "elevador": {
+          "precision_mean": 0.9542483660130718,
+          "precision_sd": 0.04690424867453376,
+          "recall_mean": 1.0,
+          "recall_sd": 0.0,
+          "f1_mean": 0.976114081996435,
+          "f1_sd": 0.02471876569119262,
+          "support_pos_total": 80
+        },
+        "aceita_animais": {
+          "precision_mean": 0.9333333333333332,
+          "precision_sd": 0.09938079899999067,
+          "recall_mean": 0.975,
+          "recall_sd": 0.05590169943749474,
+          "f1_mean": 0.9499019607843138,
+          "f1_sd": 0.05239414182573033,
+          "support_pos_total": 39
+        },
+        "vaga_garagem": {
+          "precision_mean": 0.9336206896551724,
+          "precision_sd": 0.0659074135294738,
+          "recall_mean": 0.8965517241379309,
+          "recall_sd": 0.04876598490941711,
+          "f1_mean": 0.9125976174025918,
+          "f1_sd": 0.028626435985810415,
+          "support_pos_total": 145
+        },
+        "mobiliado": {
+          "precision_mean": 0.0,
+          "precision_sd": 0.0,
+          "recall_mean": 0.0,
+          "recall_sd": 0.0,
+          "f1_mean": 0.0,
+          "f1_sd": 0.0,
+          "support_pos_total": 56
+        },
+        "portaria_acesso": {
+          "precision_mean": 0.748904761904762,
+          "precision_sd": 0.0517389224836896,
+          "recall_mean": 0.8221014492753623,
+          "recall_sd": 0.017395078092982356,
+          "f1_mean": 0.7827977344784067,
+          "f1_sd": 0.026864594057220463,
+          "support_pos_total": 118
+        },
+        "lavanderia": {
+          "precision_mean": 0.975,
+          "precision_sd": 0.05590169943749474,
+          "recall_mean": 0.975,
+          "recall_sd": 0.05590169943749474,
+          "f1_mean": 0.975,
+          "f1_sd": 0.05590169943749474,
+          "support_pos_total": 40
+        }
+      },
+      "fold_macro_f1s": [
+        0.7662835249042145,
+        0.7636495675711362,
+        0.7509682564449299,
+        0.7654320987654321,
+        0.7840093811990768
+      ]
+    },
+    "E2_xlmr_kaggle_masked@0.50_s42": {
+      "arm_id": "E2_xlmr_kaggle_masked",
+      "fraction": 0.5,
+      "seed": 42,
+      "n_folds": 5,
+      "macro_f1_mean": 0.8225785193095533,
+      "macro_f1_sd": 0.028006147854150395,
+      "inner_val_macro_f1_mean": 0.8196230615544768,
+      "inner_val_macro_f1_sd": 0.04504533574906608,
+      "micro_f1_mean": 0.8524081289966887,
+      "micro_f1_sd": 0.014125271181357677,
+      "ece_raw_mean": 0.06432751297326951,
+      "ece_cal_mean": 0.061204259136259195,
+      "brier_raw_mean": 0.08520719497485871,
+      "brier_cal_mean": 0.08316450600615286,
+      "tau_mean": 1.2506683768382552,
+      "tau_sd": 0.12696771085995884,
+      "peak_vram_gb_max": 6.647,
+      "train_seconds_total": 60.42,
+      "per_attribute": {
+        "elevador": {
+          "precision_mean": 0.9660130718954247,
+          "precision_sd": 0.05007576812909271,
+          "recall_mean": 1.0,
+          "recall_sd": 0.0,
+          "f1_mean": 0.982174688057041,
+          "f1_sd": 0.026409148645328083,
+          "support_pos_total": 80
+        },
+        "aceita_animais": {
+          "precision_mean": 0.975,
+          "precision_sd": 0.055901699437494734,
+          "recall_mean": 1.0,
+          "recall_sd": 0.0,
+          "f1_mean": 0.9866666666666667,
+          "f1_sd": 0.029814239699997188,
+          "support_pos_total": 39
+        },
+        "vaga_garagem": {
+          "precision_mean": 0.9135091044990935,
+          "precision_sd": 0.022357882712635346,
+          "recall_mean": 0.9310344827586207,
+          "recall_sd": 0.05452202862359277,
+          "f1_mean": 0.920997906334245,
+          "f1_sd": 0.018238907736597136,
+          "support_pos_total": 145
+        },
+        "mobiliado": {
+          "precision_mean": 0.2583333333333333,
+          "precision_sd": 0.1705564603667639,
+          "recall_mean": 0.27272727272727276,
+          "recall_sd": 0.2727272727272727,
+          "f1_mean": 0.25560798548094377,
+          "f1_sd": 0.201101115422846,
+          "support_pos_total": 56
+        },
+        "portaria_acesso": {
+          "precision_mean": 0.823731485905399,
+          "precision_sd": 0.08634645456265776,
+          "recall_mean": 0.8311594202898551,
+          "recall_sd": 0.07279588745824768,
+          "f1_mean": 0.8240107974229973,
+          "f1_sd": 0.049025285108369066,
+          "support_pos_total": 118
+        },
+        "lavanderia": {
+          "precision_mean": 0.9377777777777776,
+          "precision_sd": 0.09081251885201132,
+          "recall_mean": 1.0,
+          "recall_sd": 0.0,
+          "f1_mean": 0.9660130718954247,
+          "f1_sd": 0.05007576812909267,
+          "support_pos_total": 40
+        }
+      },
+      "fold_macro_f1s": [
+        0.787852152355195,
+        0.8165946266632766,
+        0.8141829072054354,
+        0.8647307465811687,
+        0.8295321637426901
+      ]
+    },
+    "E2_xlmr_kaggle_masked@1.00_s42": {
+      "arm_id": "E2_xlmr_kaggle_masked",
+      "fraction": 1.0,
+      "seed": 42,
+      "n_folds": 5,
+      "macro_f1_mean": 0.857181386880369,
+      "macro_f1_sd": 0.02188426610489626,
+      "inner_val_macro_f1_mean": 0.8493109972844787,
+      "inner_val_macro_f1_sd": 0.04798363469336544,
+      "micro_f1_mean": 0.8671187581162263,
+      "micro_f1_sd": 0.020196535651015396,
+      "ece_raw_mean": 0.05611221462883785,
+      "ece_cal_mean": 0.0574437122205488,
+      "brier_raw_mean": 0.07240842118740423,
+      "brier_cal_mean": 0.07097020957340505,
+      "tau_mean": 1.1863425824217555,
+      "tau_sd": 0.12825777126651286,
+      "peak_vram_gb_max": 6.666,
+      "train_seconds_total": 79.0,
+      "per_attribute": {
+        "elevador": {
+          "precision_mean": 0.9764705882352942,
+          "precision_sd": 0.03221897397089213,
+          "recall_mean": 1.0,
+          "recall_sd": 0.0,
+          "f1_mean": 0.9878787878787879,
+          "f1_sd": 0.01659765325773229,
+          "support_pos_total": 80
+        },
+        "aceita_animais": {
+          "precision_mean": 1.0,
+          "precision_sd": 0.0,
+          "recall_mean": 1.0,
+          "recall_sd": 0.0,
+          "f1_mean": 1.0,
+          "f1_sd": 0.0,
+          "support_pos_total": 39
+        },
+        "vaga_garagem": {
+          "precision_mean": 0.9341490545050057,
+          "precision_sd": 0.061307378887209926,
+          "recall_mean": 0.9448275862068964,
+          "recall_sd": 0.0393163939689358,
+          "f1_mean": 0.9388341543513956,
+          "f1_sd": 0.043918097231711854,
+          "support_pos_total": 145
+        },
+        "mobiliado": {
+          "precision_mean": 0.36238095238095236,
+          "precision_sd": 0.10085237634314304,
+          "recall_mean": 0.41060606060606053,
+          "recall_sd": 0.1364057174127367,
+          "f1_mean": 0.38373867034736603,
+          "f1_sd": 0.11531985842997892,
+          "support_pos_total": 56
+        },
+        "portaria_acesso": {
+          "precision_mean": 0.8792946184250532,
+          "precision_sd": 0.08649384326140053,
+          "recall_mean": 0.8387681159420289,
+          "recall_sd": 0.0924356955022386,
+          "f1_mean": 0.8561661204693711,
+          "f1_sd": 0.07152376580485942,
+          "support_pos_total": 118
+        },
+        "lavanderia": {
+          "precision_mean": 0.9555555555555555,
+          "precision_sd": 0.060858061945018485,
+          "recall_mean": 1.0,
+          "recall_sd": 0.0,
+          "f1_mean": 0.9764705882352942,
+          "f1_sd": 0.032218973970892135,
+          "support_pos_total": 40
+        }
+      },
+      "fold_macro_f1s": [
+        0.8546034370416297,
+        0.8250679674592719,
+        0.8509523809523808,
+        0.8785710398868151,
+        0.8767121090617481
+      ]
+    },
+    "E3_xlmr_kaggle_unmasked_an@0.00_s42": {
+      "arm_id": "E3_xlmr_kaggle_unmasked_an",
+      "fraction": 0.0,
+      "seed": 42,
+      "n_folds": 5,
+      "macro_f1_mean": 0.33602675102675106,
+      "macro_f1_sd": 0.015423485979397692,
+      "inner_val_macro_f1_mean": null,
+      "inner_val_macro_f1_sd": 0.0,
+      "micro_f1_mean": 0.3100542534762174,
+      "micro_f1_sd": 0.024191962502333762,
+      "ece_raw_mean": 0.34993764157943535,
+      "ece_cal_mean": 0.34993764157943535,
+      "brier_raw_mean": 0.34170122297954386,
+      "brier_cal_mean": 0.34170122297954386,
+      "tau_mean": 1.0,
+      "tau_sd": 0.0,
+      "peak_vram_gb_max": 0.0,
+      "train_seconds_total": 0.0,
+      "per_attribute": {
+        "elevador": {
+          "precision_mean": 0.9800000000000001,
+          "precision_sd": 0.04472135954999578,
+          "recall_mean": 0.525,
+          "recall_sd": 0.09478594305064438,
+          "f1_mean": 0.6787319347319347,
+          "f1_sd": 0.08364482446101495,
+          "support_pos_total": 80
+        },
+        "aceita_animais": {
+          "precision_mean": 1.0,
+          "precision_sd": 0.0,
+          "recall_mean": 0.23214285714285712,
+          "recall_sd": 0.06185895741317418,
+          "f1_mean": 0.37333333333333335,
+          "f1_sd": 0.08663817195385747,
+          "support_pos_total": 39
+        },
+        "vaga_garagem": {
+          "precision_mean": 0.0,
+          "precision_sd": 0.0,
+          "recall_mean": 0.0,
+          "recall_sd": 0.0,
+          "f1_mean": 0.0,
+          "f1_sd": 0.0,
+          "support_pos_total": 145
+        },
+        "mobiliado": {
+          "precision_mean": 0.0,
+          "precision_sd": 0.0,
+          "recall_mean": 0.0,
+          "recall_sd": 0.0,
+          "f1_mean": 0.0,
+          "f1_sd": 0.0,
+          "support_pos_total": 56
+        },
+        "portaria_acesso": {
+          "precision_mean": 0.4,
+          "precision_sd": 0.5477225575051662,
+          "recall_mean": 0.017028985507246373,
+          "recall_sd": 0.023326693627275175,
+          "f1_mean": 0.03266666666666666,
+          "f1_sd": 0.044746197852132887,
+          "support_pos_total": 118
+        },
+        "lavanderia": {
+          "precision_mean": 1.0,
+          "precision_sd": 0.0,
+          "recall_mean": 0.875,
+          "recall_sd": 0.08838834764831845,
+          "f1_mean": 0.9314285714285715,
+          "f1_sd": 0.05057492589467336,
+          "support_pos_total": 40
+        }
+      },
+      "fold_macro_f1s": [
+        0.3205387205387205,
+        0.32186609686609685,
+        0.33396825396825397,
+        0.35042735042735046,
+        0.35333333333333333
+      ]
+    },
+    "E3_xlmr_kaggle_unmasked_an@0.25_s42": {
+      "arm_id": "E3_xlmr_kaggle_unmasked_an",
+      "fraction": 0.25,
+      "seed": 42,
+      "n_folds": 5,
+      "macro_f1_mean": 0.7413047106671685,
+      "macro_f1_sd": 0.04341562764608523,
+      "inner_val_macro_f1_mean": 0.7554581029813969,
+      "inner_val_macro_f1_sd": 0.017196678154186372,
+      "micro_f1_mean": 0.7944484139135563,
+      "micro_f1_sd": 0.0295482163022668,
+      "ece_raw_mean": 0.07055225966837714,
+      "ece_cal_mean": 0.07095070173059666,
+      "brier_raw_mean": 0.12704053810810925,
+      "brier_cal_mean": 0.12427967067263987,
+      "tau_mean": 1.2395027871568218,
+      "tau_sd": 0.5568513236316117,
+      "peak_vram_gb_max": 6.666,
+      "train_seconds_total": 49.18,
+      "per_attribute": {
+        "elevador": {
+          "precision_mean": 0.9448916408668732,
+          "precision_sd": 0.06454941307948257,
+          "recall_mean": 1.0,
+          "recall_sd": 0.0,
+          "f1_mean": 0.9707359307359308,
+          "f1_sd": 0.035005561405088675,
+          "support_pos_total": 80
+        },
+        "aceita_animais": {
+          "precision_mean": 0.8927777777777777,
+          "precision_sd": 0.12297119004159844,
+          "recall_mean": 0.975,
+          "recall_sd": 0.05590169943749474,
+          "f1_mean": 0.9279411764705883,
+          "f1_sd": 0.07788566280509036,
+          "support_pos_total": 39
+        },
+        "vaga_garagem": {
+          "precision_mean": 0.8176518883415435,
+          "precision_sd": 0.03268435680931904,
+          "recall_mean": 0.7724137931034483,
+          "recall_sd": 0.0626410418089136,
+          "f1_mean": 0.7935326279263546,
+          "f1_sd": 0.04277583777849284,
+          "support_pos_total": 145
+        },
+        "mobiliado": {
+          "precision_mean": 0.075,
+          "precision_sd": 0.16770509831248423,
+          "recall_mean": 0.05,
+          "recall_sd": 0.11180339887498951,
+          "f1_mean": 0.06,
+          "f1_sd": 0.1341640786499874,
+          "support_pos_total": 56
+        },
+        "portaria_acesso": {
+          "precision_mean": 0.6810904967146584,
+          "precision_sd": 0.0970001488089991,
+          "recall_mean": 0.9409420289855073,
+          "recall_sd": 0.09154915994836096,
+          "f1_mean": 0.7814880940875293,
+          "f1_sd": 0.03214779134038665,
+          "support_pos_total": 118
+        },
+        "lavanderia": {
+          "precision_mean": 0.8816666666666666,
+          "precision_sd": 0.2021069573820313,
+          "recall_mean": 0.975,
+          "recall_sd": 0.05590169943749474,
+          "f1_mean": 0.9141304347826086,
+          "f1_sd": 0.13358956554568288,
+          "support_pos_total": 40
+        }
+      },
+      "fold_macro_f1s": [
+        0.7897065438861105,
+        0.6726650116796332,
+        0.752636723774245,
+        0.7331590352364801,
+        0.7583562387593742
+      ]
+    },
+    "E3_xlmr_kaggle_unmasked_an@1.00_s42": {
+      "arm_id": "E3_xlmr_kaggle_unmasked_an",
+      "fraction": 1.0,
+      "seed": 42,
+      "n_folds": 5,
+      "macro_f1_mean": 0.8298544943383106,
+      "macro_f1_sd": 0.026752367873804965,
+      "inner_val_macro_f1_mean": 0.8493668820070484,
+      "inner_val_macro_f1_sd": 0.039782520785571075,
+      "micro_f1_mean": 0.8330977302031842,
+      "micro_f1_sd": 0.015780339788006914,
+      "ece_raw_mean": 0.05481869311511826,
+      "ece_cal_mean": 0.06044276435727044,
+      "brier_raw_mean": 0.08874786998788294,
+      "brier_cal_mean": 0.08978526223798136,
+      "tau_mean": 0.9176015479330637,
+      "tau_sd": 0.15665758074223082,
+      "peak_vram_gb_max": 6.666,
+      "train_seconds_total": 70.36,
+      "per_attribute": {
+        "elevador": {
+          "precision_mean": 0.9882352941176471,
+          "precision_sd": 0.026306682088232825,
+          "recall_mean": 1.0,
+          "recall_sd": 0.0,
+          "f1_mean": 0.9939393939393939,
+          "f1_sd": 0.01355192713636235,
+          "support_pos_total": 80
+        },
+        "aceita_animais": {
+          "precision_mean": 0.975,
+          "precision_sd": 0.055901699437494734,
+          "recall_mean": 0.95,
+          "recall_sd": 0.06846531968814577,
+          "f1_mean": 0.96,
+          "f1_sd": 0.036514837167011066,
+          "support_pos_total": 39
+        },
+        "vaga_garagem": {
+          "precision_mean": 0.8089186217008798,
+          "precision_sd": 0.02135705025362385,
+          "recall_mean": 0.903448275862069,
+          "recall_sd": 0.04496001658760451,
+          "f1_mean": 0.853127974616605,
+          "f1_sd": 0.024955261271673457,
+          "support_pos_total": 145
+        },
+        "mobiliado": {
+          "precision_mean": 0.32492278962867205,
+          "precision_sd": 0.06369981299316298,
+          "recall_mean": 0.396969696969697,
+          "recall_sd": 0.14389951600707593,
+          "f1_mean": 0.35380952380952385,
+          "f1_sd": 0.09845173316997692,
+          "support_pos_total": 56
+        },
+        "portaria_acesso": {
+          "precision_mean": 0.8455636028139777,
+          "precision_sd": 0.08709340289277452,
+          "recall_mean": 0.8731884057971013,
+          "recall_sd": 0.06652523198180632,
+          "f1_mean": 0.8550147795466942,
+          "f1_sd": 0.0396239371022822,
+          "support_pos_total": 118
+        },
+        "lavanderia": {
+          "precision_mean": 0.9527777777777778,
+          "precision_sd": 0.06484787516627086,
+          "recall_mean": 0.975,
+          "recall_sd": 0.05590169943749474,
+          "f1_mean": 0.9632352941176471,
+          "f1_sd": 0.055513488494637865,
+          "support_pos_total": 40
+        }
+      },
+      "fold_macro_f1s": [
+        0.7884686619498577,
+        0.8465501792114695,
+        0.8480555555555555,
+        0.8169917257683216,
+        0.8492063492063492
+      ]
+    },
+    "E4_bertimbau_direct@0.25_s42": {
+      "arm_id": "E4_bertimbau_direct",
+      "fraction": 0.25,
+      "seed": 42,
+      "n_folds": 5,
+      "macro_f1_mean": 0.5359730704430546,
+      "macro_f1_sd": 0.03941404586365946,
+      "inner_val_macro_f1_mean": 0.5996004362557689,
+      "inner_val_macro_f1_sd": 0.04883500483936923,
+      "micro_f1_mean": 0.6301331029741826,
+      "micro_f1_sd": 0.01668014192999892,
+      "ece_raw_mean": 0.13949676328214333,
+      "ece_cal_mean": 0.14643546332411156,
+      "brier_raw_mean": 0.2349496764467523,
+      "brier_cal_mean": 0.23514322971661622,
+      "tau_mean": 0.9613354499206114,
+      "tau_sd": 0.34418256029818456,
+      "peak_vram_gb_max": 4.772,
+      "train_seconds_total": 25.509999999999998,
+      "per_attribute": {
+        "elevador": {
+          "precision_mean": 0.46695813997763025,
+          "precision_sd": 0.0922537207186404,
+          "recall_mean": 0.6375,
+          "recall_sd": 0.18957188610128875,
+          "f1_mean": 0.5317715729193491,
+          "f1_sd": 0.11816717137386724,
+          "support_pos_total": 80
+        },
+        "aceita_animais": {
+          "precision_mean": 0.23168181818181818,
+          "precision_sd": 0.094420086120452,
+          "recall_mean": 0.5107142857142858,
+          "recall_sd": 0.2745009386252121,
+          "f1_mean": 0.3145967686013452,
+          "f1_sd": 0.13627010540963552,
+          "support_pos_total": 39
+        },
+        "vaga_garagem": {
+          "precision_mean": 0.7437854251012146,
+          "precision_sd": 0.013493513717509335,
+          "recall_mean": 1.0,
+          "recall_sd": 0.0,
+          "f1_mean": 0.8530149762695475,
+          "f1_sd": 0.008871913053904447,
+          "support_pos_total": 145
+        },
+        "mobiliado": {
+          "precision_mean": 0.419505957005957,
+          "precision_sd": 0.06949183204013362,
+          "recall_mean": 0.6651515151515152,
+          "recall_sd": 0.3060643564126659,
+          "f1_mean": 0.49060064849538526,
+          "f1_sd": 0.09443934236649235,
+          "support_pos_total": 56
+        },
+        "portaria_acesso": {
+          "precision_mean": 0.5980625159572528,
+          "precision_sd": 0.015788702822079486,
+          "recall_mean": 0.9829710144927535,
+          "recall_sd": 0.023326693627275158,
+          "f1_mean": 0.7434690639873083,
+          "f1_sd": 0.01314913302855928,
+          "support_pos_total": 118
+        },
+        "lavanderia": {
+          "precision_mean": 0.23019841269841274,
+          "precision_sd": 0.11396908989612523,
+          "recall_mean": 0.375,
+          "recall_sd": 0.125,
+          "f1_mean": 0.2823853923853924,
+          "f1_sd": 0.11960702220835832,
+          "support_pos_total": 40
+        }
+      },
+      "fold_macro_f1s": [
+        0.5172950392909724,
+        0.4883832462427553,
+        0.5228227749327493,
+        0.5639847911519739,
+        0.5873795005968224
+      ]
+    },
+    "E4_bertimbau_direct@0.50_s42": {
+      "arm_id": "E4_bertimbau_direct",
+      "fraction": 0.5,
+      "seed": 42,
+      "n_folds": 5,
+      "macro_f1_mean": 0.5456551828234967,
+      "macro_f1_sd": 0.04579133547967382,
+      "inner_val_macro_f1_mean": 0.5823393020935738,
+      "inner_val_macro_f1_sd": 0.051082486046003836,
+      "micro_f1_mean": 0.6271402326761801,
+      "micro_f1_sd": 0.020390526080059163,
+      "ece_raw_mean": 0.13006346199262822,
+      "ece_cal_mean": 0.13313607015791734,
+      "brier_raw_mean": 0.23468418619278658,
+      "brier_cal_mean": 0.23517935713385985,
+      "tau_mean": 0.8366706947322651,
+      "tau_sd": 0.3520535854959281,
+      "peak_vram_gb_max": 4.77,
+      "train_seconds_total": 28.96,
+      "per_attribute": {
+        "elevador": {
+          "precision_mean": 0.3974302874302874,
+          "precision_sd": 0.11755879155527088,
+          "recall_mean": 0.6,
+          "recall_sd": 0.30809393859665596,
+          "f1_mean": 0.46300716496942906,
+          "f1_sd": 0.18172493241152782,
+          "support_pos_total": 80
+        },
+        "aceita_animais": {
+          "precision_mean": 0.32272727272727275,
+          "precision_sd": 0.21100898888063926,
+          "recall_mean": 0.5178571428571429,
+          "recall_sd": 0.30514299090419755,
+          "f1_mean": 0.3898635477582846,
+          "f1_sd": 0.2399957694745738,
+          "support_pos_total": 39
+        },
+        "vaga_garagem": {
+          "precision_mean": 0.7437854251012146,
+          "precision_sd": 0.013493513717509335,
+          "recall_mean": 1.0,
+          "recall_sd": 0.0,
+          "f1_mean": 0.8530149762695475,
+          "f1_sd": 0.008871913053904447,
+          "support_pos_total": 145
+        },
+        "mobiliado": {
+          "precision_mean": 0.42111271081859314,
+          "precision_sd": 0.059410754648659955,
+          "recall_mean": 0.646969696969697,
+          "recall_sd": 0.22623500462713758,
+          "f1_mean": 0.4989971337797424,
+          "f1_sd": 0.08654228088658779,
+          "support_pos_total": 56
+        },
+        "portaria_acesso": {
+          "precision_mean": 0.6117366354208459,
+          "precision_sd": 0.02800483188640106,
+          "recall_mean": 0.9742753623188406,
+          "recall_sd": 0.03869354876767039,
+          "f1_mean": 0.7513726675228526,
+          "f1_sd": 0.029631927024616048,
+          "support_pos_total": 118
+        },
+        "lavanderia": {
+          "precision_mean": 0.2463135726293621,
+          "precision_sd": 0.15057884242881672,
+          "recall_mean": 0.55,
+          "recall_sd": 0.2091650066335189,
+          "f1_mean": 0.3176756066411238,
+          "f1_sd": 0.12468115590014392,
+          "support_pos_total": 40
+        }
+      },
+      "fold_macro_f1s": [
+        0.5184075421192157,
+        0.5818385815829572,
+        0.5779194873359251,
+        0.4779064218279905,
+        0.5722038812513949
+      ]
+    },
+    "E4_bertimbau_direct@1.00_s42": {
+      "arm_id": "E4_bertimbau_direct",
+      "fraction": 1.0,
+      "seed": 42,
+      "n_folds": 5,
+      "macro_f1_mean": 0.5986565583637206,
+      "macro_f1_sd": 0.0663461124573479,
+      "inner_val_macro_f1_mean": 0.6065910310934545,
+      "inner_val_macro_f1_sd": 0.02339411485413443,
+      "micro_f1_mean": 0.6803605456322754,
+      "micro_f1_sd": 0.042756934792857464,
+      "ece_raw_mean": 0.10649271155280311,
+      "ece_cal_mean": 0.11137474969303936,
+      "brier_raw_mean": 0.20228986593585593,
+      "brier_cal_mean": 0.20037707955505152,
+      "tau_mean": 0.8180849603460212,
+      "tau_sd": 0.14183351550523898,
+      "peak_vram_gb_max": 4.773,
+      "train_seconds_total": 57.400000000000006,
+      "per_attribute": {
+        "elevador": {
+          "precision_mean": 0.621323763955343,
+          "precision_sd": 0.17745989784614458,
+          "recall_mean": 0.5125,
+          "recall_sd": 0.2738612787525831,
+          "f1_mean": 0.5295601538106283,
+          "f1_sd": 0.2234937759100325,
+          "support_pos_total": 80
+        },
+        "aceita_animais": {
+          "precision_mean": 0.44424242424242416,
+          "precision_sd": 0.10457509461254694,
+          "recall_mean": 0.6678571428571429,
+          "recall_sd": 0.2571056520703709,
+          "f1_mean": 0.5193650793650793,
+          "f1_sd": 0.1501800380868181,
+          "support_pos_total": 39
+        },
+        "vaga_garagem": {
+          "precision_mean": 0.7437854251012146,
+          "precision_sd": 0.013493513717509335,
+          "recall_mean": 1.0,
+          "recall_sd": 0.0,
+          "f1_mean": 0.8530149762695475,
+          "f1_sd": 0.008871913053904447,
+          "support_pos_total": 145
+        },
+        "mobiliado": {
+          "precision_mean": 0.5727855477855478,
+          "precision_sd": 0.16431246633204086,
+          "recall_mean": 0.6075757575757577,
+          "recall_sd": 0.17509671995979686,
+          "f1_mean": 0.5807754017727979,
+          "f1_sd": 0.15724126989725234,
+          "support_pos_total": 56
+        },
+        "portaria_acesso": {
+          "precision_mean": 0.6416293347643461,
+          "precision_sd": 0.07947912327472062,
+          "recall_mean": 0.8474637681159422,
+          "recall_sd": 0.13067610526202728,
+          "f1_mean": 0.7231817108169797,
+          "f1_sd": 0.05272515843711992,
+          "support_pos_total": 118
+        },
+        "lavanderia": {
+          "precision_mean": 0.4048484848484849,
+          "precision_sd": 0.1461881751469685,
+          "recall_mean": 0.425,
+          "recall_sd": 0.14252192813739226,
+          "f1_mean": 0.38604202814729127,
+          "f1_sd": 0.07344737251693753,
+          "support_pos_total": 40
+        }
+      },
+      "fold_macro_f1s": [
+        0.6195167030502399,
+        0.527816073204732,
+        0.6525775222369649,
+        0.5287212851850254,
+        0.664651208141641
+      ]
+    },
+    "E5a_bertimbau_zap_silver@0.00_s42": {
+      "arm_id": "E5a_bertimbau_zap_silver",
+      "fraction": 0.0,
+      "seed": 42,
+      "n_folds": 5,
+      "macro_f1_mean": 0.8632396325002958,
+      "macro_f1_sd": 0.02093085468261938,
+      "inner_val_macro_f1_mean": null,
+      "inner_val_macro_f1_sd": 0.0,
+      "micro_f1_mean": 0.8658174380713856,
+      "micro_f1_sd": 0.013133854180936943,
+      "ece_raw_mean": 0.08148398628798206,
+      "ece_cal_mean": 0.08148398628798206,
+      "brier_raw_mean": 0.09962451893009831,
+      "brier_cal_mean": 0.09962451893009831,
+      "tau_mean": 1.0,
+      "tau_sd": 0.0,
+      "peak_vram_gb_max": 0.0,
+      "train_seconds_total": 0.0,
+      "per_attribute": {
+        "elevador": {
+          "precision_mean": 0.8154879953506956,
+          "precision_sd": 0.08472846082646726,
+          "recall_mean": 1.0,
+          "recall_sd": 0.0,
+          "f1_mean": 0.8964032681679741,
+          "f1_sd": 0.05263813284419963,
+          "support_pos_total": 80
+        },
+        "aceita_animais": {
+          "precision_mean": 0.8933333333333333,
+          "precision_sd": 0.09831920802501748,
+          "recall_mean": 0.6178571428571429,
+          "recall_sd": 0.11682448024140091,
+          "f1_mean": 0.7245421245421245,
+          "f1_sd": 0.09347480092446345,
+          "support_pos_total": 39
+        },
+        "vaga_garagem": {
+          "precision_mean": 0.7437854251012146,
+          "precision_sd": 0.013493513717509335,
+          "recall_mean": 1.0,
+          "recall_sd": 0.0,
+          "f1_mean": 0.8530149762695475,
+          "f1_sd": 0.008871913053904447,
+          "support_pos_total": 145
+        },
+        "mobiliado": {
+          "precision_mean": 0.9287878787878789,
+          "precision_sd": 0.07568178026510408,
+          "recall_mean": 0.8742424242424243,
+          "recall_sd": 0.05126946762329884,
+          "f1_mean": 0.8992640692640693,
+          "f1_sd": 0.04948659789277587,
+          "support_pos_total": 56
+        },
+        "portaria_acesso": {
+          "precision_mean": 0.86467325428195,
+          "precision_sd": 0.050683501362997256,
+          "recall_mean": 0.8565217391304347,
+          "recall_sd": 0.04596239776144751,
+          "f1_mean": 0.8598828245451742,
+          "f1_sd": 0.03939373897272664,
+          "support_pos_total": 118
+        },
+        "lavanderia": {
+          "precision_mean": 0.9777777777777779,
+          "precision_sd": 0.04969039949999535,
+          "recall_mean": 0.925,
+          "recall_sd": 0.11180339887498948,
+          "f1_mean": 0.9463305322128852,
+          "f1_sd": 0.058971934976407486,
+          "support_pos_total": 40
+        }
+      },
+      "fold_macro_f1s": [
+        0.8797839128721482,
+        0.8467042006951156,
+        0.8349323062558356,
+        0.8787234788513562,
+        0.8760542638270232
+      ]
+    },
+    "E5a_bertimbau_zap_silver@0.25_s42": {
+      "arm_id": "E5a_bertimbau_zap_silver",
+      "fraction": 0.25,
+      "seed": 42,
+      "n_folds": 5,
+      "macro_f1_mean": 0.8838859991065882,
+      "macro_f1_sd": 0.024524253972640145,
+      "inner_val_macro_f1_mean": 0.9080221729849894,
+      "inner_val_macro_f1_sd": 0.0426891483662001,
+      "micro_f1_mean": 0.8776006277759091,
+      "micro_f1_sd": 0.01933169204775482,
+      "ece_raw_mean": 0.07552627544184229,
+      "ece_cal_mean": 0.07707052648015027,
+      "brier_raw_mean": 0.09082550317209773,
+      "brier_cal_mean": 0.09051300177776526,
+      "tau_mean": 1.066668162677531,
+      "tau_sd": 0.31894112488733556,
+      "peak_vram_gb_max": 4.779,
+      "train_seconds_total": 16.46,
+      "per_attribute": {
+        "elevador": {
+          "precision_mean": 0.8412413269863801,
+          "precision_sd": 0.13169770193778974,
+          "recall_mean": 1.0,
+          "recall_sd": 0.0,
+          "f1_mean": 0.9093201535306799,
+          "f1_sd": 0.0779381728764215,
+          "support_pos_total": 80
+        },
+        "aceita_animais": {
+          "precision_mean": 0.8587301587301587,
+          "precision_sd": 0.10293011324999031,
+          "recall_mean": 0.7714285714285715,
+          "recall_sd": 0.16041639058196933,
+          "f1_mean": 0.8072829131652661,
+          "f1_sd": 0.11327060576896458,
+          "support_pos_total": 39
+        },
+        "vaga_garagem": {
+          "precision_mean": 0.7437854251012146,
+          "precision_sd": 0.013493513717509335,
+          "recall_mean": 1.0,
+          "recall_sd": 0.0,
+          "f1_mean": 0.8530149762695475,
+          "f1_sd": 0.008871913053904447,
+          "support_pos_total": 145
+        },
+        "mobiliado": {
+          "precision_mean": 0.9287878787878789,
+          "precision_sd": 0.07568178026510408,
+          "recall_mean": 0.8742424242424243,
+          "recall_sd": 0.05126946762329884,
+          "f1_mean": 0.8992640692640693,
+          "f1_sd": 0.04948659789277587,
+          "support_pos_total": 56
+        },
+        "portaria_acesso": {
+          "precision_mean": 0.8820945256116881,
+          "precision_sd": 0.04511239616221309,
+          "recall_mean": 0.8735507246376812,
+          "recall_sd": 0.09696176141037971,
+          "f1_mean": 0.874770016863747,
+          "f1_sd": 0.05519510361539,
+          "support_pos_total": 118
+        },
+        "lavanderia": {
+          "precision_mean": 0.9777777777777779,
+          "precision_sd": 0.04969039949999535,
+          "recall_mean": 0.95,
+          "recall_sd": 0.11180339887498948,
+          "f1_mean": 0.9596638655462184,
+          "f1_sd": 0.06271632993964806,
+          "support_pos_total": 40
+        }
+      },
+      "fold_macro_f1s": [
+        0.8876664700968107,
+        0.8671963511595141,
+        0.8712702558119795,
+        0.9251791625741205,
+        0.8681177558905153
+      ]
+    },
+    "E5a_bertimbau_zap_silver@0.50_s42": {
+      "arm_id": "E5a_bertimbau_zap_silver",
+      "fraction": 0.5,
+      "seed": 42,
+      "n_folds": 5,
+      "macro_f1_mean": 0.9096863373374047,
+      "macro_f1_sd": 0.0099722871689303,
+      "inner_val_macro_f1_mean": 0.917033975851508,
+      "inner_val_macro_f1_sd": 0.04418370992078598,
+      "micro_f1_mean": 0.9007107233661511,
+      "micro_f1_sd": 0.006624530554438044,
+      "ece_raw_mean": 0.04925037158829937,
+      "ece_cal_mean": 0.0510098299454033,
+      "brier_raw_mean": 0.06662153724904346,
+      "brier_cal_mean": 0.06615344665271973,
+      "tau_mean": 0.7864053754787756,
+      "tau_sd": 0.1600344727211114,
+      "peak_vram_gb_max": 4.783,
+      "train_seconds_total": 40.43,
+      "per_attribute": {
+        "elevador": {
+          "precision_mean": 0.9122119023047816,
+          "precision_sd": 0.06030871221237381,
+          "recall_mean": 1.0,
+          "recall_sd": 0.0,
+          "f1_mean": 0.9532671250318309,
+          "f1_sd": 0.032656621197000205,
+          "support_pos_total": 80
+        },
+        "aceita_animais": {
+          "precision_mean": 0.9428571428571428,
+          "precision_sd": 0.07824607964359519,
+          "recall_mean": 0.8464285714285715,
+          "recall_sd": 0.054456966721346096,
+          "f1_mean": 0.8914285714285715,
+          "f1_sd": 0.060833216848271705,
+          "support_pos_total": 39
+        },
+        "vaga_garagem": {
+          "precision_mean": 0.8013783420679973,
+          "precision_sd": 0.03895271039379254,
+          "recall_mean": 0.9310344827586207,
+          "recall_sd": 0.04876598490941709,
+          "f1_mean": 0.8598649172481208,
+          "f1_sd": 0.01585552060067445,
+          "support_pos_total": 145
+        },
+        "mobiliado": {
+          "precision_mean": 0.9469696969696969,
+          "precision_sd": 0.08053140767223219,
+          "recall_mean": 0.8924242424242423,
+          "recall_sd": 0.04163221716373962,
+          "f1_mean": 0.9183982683982684,
+          "f1_sd": 0.05811799155714178,
+          "support_pos_total": 56
+        },
+        "portaria_acesso": {
+          "precision_mean": 0.8813452473452473,
+          "precision_sd": 0.047896626921644786,
+          "recall_mean": 0.9242753623188407,
+          "recall_sd": 0.05377719756110139,
+          "f1_mean": 0.9005933155871044,
+          "f1_sd": 0.027883681500800367,
+          "support_pos_total": 118
+        },
+        "lavanderia": {
+          "precision_mean": 0.9555555555555555,
+          "precision_sd": 0.060858061945018485,
+          "recall_mean": 0.925,
+          "recall_sd": 0.11180339887498948,
+          "f1_mean": 0.9345658263305323,
+          "f1_sd": 0.05090399668894799,
+          "support_pos_total": 40
+        }
+      },
+      "fold_macro_f1s": [
+        0.9011883678202465,
+        0.9236181972789116,
+        0.9101512014555492,
+        0.914282160094968,
+        0.8991917600373484
+      ]
+    },
+    "E5a_bertimbau_zap_silver@1.00_s42": {
+      "arm_id": "E5a_bertimbau_zap_silver",
+      "fraction": 1.0,
+      "seed": 42,
+      "n_folds": 5,
+      "macro_f1_mean": 0.9235113332870512,
+      "macro_f1_sd": 0.016007827348956206,
+      "inner_val_macro_f1_mean": 0.9355277342387766,
+      "inner_val_macro_f1_sd": 0.028860221762258068,
+      "micro_f1_mean": 0.9144310040744245,
+      "micro_f1_sd": 0.01897840032353129,
+      "ece_raw_mean": 0.05434145891666231,
+      "ece_cal_mean": 0.04985250724738344,
+      "brier_raw_mean": 0.06052995181682756,
+      "brier_cal_mean": 0.0609169000163432,
+      "tau_mean": 0.7750745458736594,
+      "tau_sd": 0.1867661270135814,
+      "peak_vram_gb_max": 4.785,
+      "train_seconds_total": 55.629999999999995,
+      "per_attribute": {
+        "elevador": {
+          "precision_mean": 0.9424836601307188,
+          "precision_sd": 0.03932446786010805,
+          "recall_mean": 1.0,
+          "recall_sd": 0.0,
+          "f1_mean": 0.9700534759358289,
+          "f1_sd": 0.020802986753504688,
+          "support_pos_total": 80
+        },
+        "aceita_animais": {
+          "precision_mean": 0.9464285714285715,
+          "precision_sd": 0.07362688617174395,
+          "recall_mean": 0.8964285714285716,
+          "recall_sd": 0.058412240120700454,
+          "f1_mean": 0.9197619047619048,
+          "f1_sd": 0.05641651468543322,
+          "support_pos_total": 39
+        },
+        "vaga_garagem": {
+          "precision_mean": 0.7897255853138206,
+          "precision_sd": 0.056171589361372475,
+          "recall_mean": 0.9655172413793103,
+          "recall_sd": 0.024382992454708544,
+          "f1_mean": 0.8678062792238297,
+          "f1_sd": 0.03448453530879539,
+          "support_pos_total": 145
+        },
+        "mobiliado": {
+          "precision_mean": 0.9469696969696969,
+          "precision_sd": 0.08053140767223219,
+          "recall_mean": 0.8742424242424243,
+          "recall_sd": 0.05126946762329884,
+          "f1_mean": 0.907922077922078,
+          "f1_sd": 0.05510382111402222,
+          "support_pos_total": 56
+        },
+        "portaria_acesso": {
+          "precision_mean": 0.9126127946127947,
+          "precision_sd": 0.046839661665412737,
+          "recall_mean": 0.9496376811594203,
+          "recall_sd": 0.05426321916751107,
+          "f1_mean": 0.9291937296657794,
+          "f1_sd": 0.02828064309959407,
+          "support_pos_total": 118
+        },
+        "lavanderia": {
+          "precision_mean": 0.9777777777777779,
+          "precision_sd": 0.04969039949999535,
+          "recall_mean": 0.925,
+          "recall_sd": 0.11180339887498948,
+          "f1_mean": 0.9463305322128852,
+          "f1_sd": 0.058971934976407486,
+          "support_pos_total": 40
+        }
+      },
+      "fold_macro_f1s": [
+        0.9201082251082252,
+        0.938936063936064,
+        0.9086674195369846,
+        0.9415232958558487,
+        0.9083216619981327
+      ]
+    },
+    "E5b_xlmr_zap_silver@0.00_s42": {
+      "arm_id": "E5b_xlmr_zap_silver",
+      "fraction": 0.0,
+      "seed": 42,
+      "n_folds": 5,
+      "macro_f1_mean": 0.7987158737948385,
+      "macro_f1_sd": 0.030207183373771332,
+      "inner_val_macro_f1_mean": null,
+      "inner_val_macro_f1_sd": 0.0,
+      "micro_f1_mean": 0.8387528483680295,
+      "micro_f1_sd": 0.013700002071430926,
+      "ece_raw_mean": 0.09226803516236193,
+      "ece_cal_mean": 0.09226803516236193,
+      "brier_raw_mean": 0.12154910954580653,
+      "brier_cal_mean": 0.12154910954580653,
+      "tau_mean": 1.0,
+      "tau_sd": 0.0,
+      "peak_vram_gb_max": 0.0,
+      "train_seconds_total": 0.0,
+      "per_attribute": {
+        "elevador": {
+          "precision_mean": 0.7448447204968944,
+          "precision_sd": 0.06104705043459491,
+          "recall_mean": 1.0,
+          "recall_sd": 0.0,
+          "f1_mean": 0.8526310926310927,
+          "f1_sd": 0.04056025171709854,
+          "support_pos_total": 80
+        },
+        "aceita_animais": {
+          "precision_mean": 0.5166666666666667,
+          "precision_sd": 0.1649915822768611,
+          "recall_mean": 0.2857142857142857,
+          "recall_sd": 0.11912200057255655,
+          "f1_mean": 0.36596736596736595,
+          "f1_sd": 0.14117486181563374,
+          "support_pos_total": 39
+        },
+        "vaga_garagem": {
+          "precision_mean": 0.7437854251012146,
+          "precision_sd": 0.013493513717509335,
+          "recall_mean": 1.0,
+          "recall_sd": 0.0,
+          "f1_mean": 0.8530149762695475,
+          "f1_sd": 0.008871913053904447,
+          "support_pos_total": 145
+        },
+        "mobiliado": {
+          "precision_mean": 0.8854312354312356,
+          "precision_sd": 0.09157494777938031,
+          "recall_mean": 0.9272727272727274,
+          "recall_sd": 0.07606000241218867,
+          "f1_mean": 0.9040835686053079,
+          "f1_sd": 0.071752618113158,
+          "support_pos_total": 56
+        },
+        "portaria_acesso": {
+          "precision_mean": 0.8215641025641027,
+          "precision_sd": 0.06475833800033336,
+          "recall_mean": 0.8898550724637679,
+          "recall_sd": 0.06324254345507863,
+          "f1_mean": 0.8534609843937574,
+          "f1_sd": 0.05723295978761692,
+          "support_pos_total": 118
+        },
+        "lavanderia": {
+          "precision_mean": 0.9555555555555555,
+          "precision_sd": 0.060858061945018485,
+          "recall_mean": 0.975,
+          "recall_sd": 0.05590169943749474,
+          "f1_mean": 0.9631372549019609,
+          "f1_sd": 0.03380292068942737,
+          "support_pos_total": 40
+        }
+      },
+      "fold_macro_f1s": [
+        0.8303208556149732,
+        0.8245217558783997,
+        0.7581080411962763,
+        0.7804424210306563,
+        0.8001862952538875
+      ]
+    },
+    "E5b_xlmr_zap_silver@0.25_s42": {
+      "arm_id": "E5b_xlmr_zap_silver",
+      "fraction": 0.25,
+      "seed": 42,
+      "n_folds": 5,
+      "macro_f1_mean": 0.8194674149806327,
+      "macro_f1_sd": 0.010850970902858751,
+      "inner_val_macro_f1_mean": 0.8339850687559398,
+      "inner_val_macro_f1_sd": 0.03660375674064016,
+      "micro_f1_mean": 0.8334185892458006,
+      "micro_f1_sd": 0.017289030430743296,
+      "ece_raw_mean": 0.09985798566664592,
+      "ece_cal_mean": 0.10420518295207862,
+      "brier_raw_mean": 0.12396243661414978,
+      "brier_cal_mean": 0.12317388882312223,
+      "tau_mean": 1.238178414107593,
+      "tau_sd": 0.35042835006324735,
+      "peak_vram_gb_max": 6.666,
+      "train_seconds_total": 25.160000000000004,
+      "per_attribute": {
+        "elevador": {
+          "precision_mean": 0.7693058733790998,
+          "precision_sd": 0.08291758847335017,
+          "recall_mean": 1.0,
+          "recall_sd": 0.0,
+          "f1_mean": 0.8675946275946276,
+          "f1_sd": 0.053850002215882736,
+          "support_pos_total": 80
+        },
+        "aceita_animais": {
+          "precision_mean": 0.4279220779220779,
+          "precision_sd": 0.10828894221348632,
+          "recall_mean": 0.65,
+          "recall_sd": 0.24044230077089182,
+          "f1_mean": 0.4938066260987154,
+          "f1_sd": 0.09061302948263482,
+          "support_pos_total": 39
+        },
+        "vaga_garagem": {
+          "precision_mean": 0.7437854251012146,
+          "precision_sd": 0.013493513717509335,
+          "recall_mean": 1.0,
+          "recall_sd": 0.0,
+          "f1_mean": 0.8530149762695475,
+          "f1_sd": 0.008871913053904447,
+          "support_pos_total": 145
+        },
+        "mobiliado": {
+          "precision_mean": 0.8659673659673659,
+          "precision_sd": 0.06826768247067586,
+          "recall_mean": 0.9106060606060605,
+          "recall_sd": 0.0643716538977212,
+          "f1_mean": 0.8867588932806324,
+          "f1_sd": 0.0587731958143229,
+          "support_pos_total": 56
+        },
+        "portaria_acesso": {
+          "precision_mean": 0.8270873281308064,
+          "precision_sd": 0.06775655268143645,
+          "recall_mean": 0.8815217391304347,
+          "recall_sd": 0.061548896380541854,
+          "f1_mean": 0.8524921117383123,
+          "f1_sd": 0.05634247712472275,
+          "support_pos_total": 118
+        },
+        "lavanderia": {
+          "precision_mean": 0.9555555555555555,
+          "precision_sd": 0.060858061945018485,
+          "recall_mean": 0.975,
+          "recall_sd": 0.05590169943749474,
+          "f1_mean": 0.9631372549019609,
+          "f1_sd": 0.03380292068942737,
+          "support_pos_total": 40
+        }
+      },
+      "fold_macro_f1s": [
+        0.8153944106378184,
+        0.8250915564482003,
+        0.8126784046952112,
+        0.8355575361457716,
+        0.8086151669761618
+      ]
+    },
+    "E5b_xlmr_zap_silver@0.50_s42": {
+      "arm_id": "E5b_xlmr_zap_silver",
+      "fraction": 0.5,
+      "seed": 42,
+      "n_folds": 5,
+      "macro_f1_mean": 0.8362639797298158,
+      "macro_f1_sd": 0.011805555766008372,
+      "inner_val_macro_f1_mean": 0.8319151836355936,
+      "inner_val_macro_f1_sd": 0.022638176268589993,
+      "micro_f1_mean": 0.8423519721882222,
+      "micro_f1_sd": 0.010962586337571434,
+      "ece_raw_mean": 0.08306805980820911,
+      "ece_cal_mean": 0.0923034690210936,
+      "brier_raw_mean": 0.11569840816135343,
+      "brier_cal_mean": 0.11632646247566121,
+      "tau_mean": 1.1838779920610203,
+      "tau_sd": 0.3503339935368167,
+      "peak_vram_gb_max": 6.647,
+      "train_seconds_total": 32.650000000000006,
+      "per_attribute": {
+        "elevador": {
+          "precision_mean": 0.836188510491916,
+          "precision_sd": 0.10320788863563606,
+          "recall_mean": 1.0,
+          "recall_sd": 0.0,
+          "f1_mean": 0.9078889737713267,
+          "f1_sd": 0.06451773601988608,
+          "support_pos_total": 80
+        },
+        "aceita_animais": {
+          "precision_mean": 0.4530219780219781,
+          "precision_sd": 0.05284803215900606,
+          "recall_mean": 0.7214285714285714,
+          "recall_sd": 0.1321911108808696,
+          "f1_mean": 0.5477244494635799,
+          "f1_sd": 0.03953678960113417,
+          "support_pos_total": 39
+        },
+        "vaga_garagem": {
+          "precision_mean": 0.7424358974358974,
+          "precision_sd": 0.01385067619559411,
+          "recall_mean": 0.993103448275862,
+          "recall_sd": 0.015421158465515774,
+          "f1_mean": 0.8495909200799074,
+          "f1_sd": 0.011745781448296758,
+          "support_pos_total": 145
+        },
+        "mobiliado": {
+          "precision_mean": 0.8982517482517484,
+          "precision_sd": 0.07405015117485778,
+          "recall_mean": 0.9272727272727274,
+          "recall_sd": 0.07606000241218867,
+          "f1_mean": 0.911329945416902,
+          "f1_sd": 0.06425948124476702,
+          "support_pos_total": 56
+        },
+        "portaria_acesso": {
+          "precision_mean": 0.8089999999999999,
+          "precision_sd": 0.07933403361035474,
+          "recall_mean": 0.8731884057971013,
+          "recall_sd": 0.06535563046212843,
+          "f1_mean": 0.8379123347452188,
+          "f1_sd": 0.060042782751266434,
+          "support_pos_total": 118
+        },
+        "lavanderia": {
+          "precision_mean": 0.9555555555555555,
+          "precision_sd": 0.060858061945018485,
+          "recall_mean": 0.975,
+          "recall_sd": 0.05590169943749474,
+          "f1_mean": 0.9631372549019609,
+          "f1_sd": 0.03380292068942737,
+          "support_pos_total": 40
+        }
+      },
+      "fold_macro_f1s": [
+        0.8418648877890141,
+        0.8351648165214604,
+        0.8425497669423501,
+        0.8162549868432222,
+        0.8454854405530328
+      ]
+    },
+    "E5b_xlmr_zap_silver@1.00_s42": {
+      "arm_id": "E5b_xlmr_zap_silver",
+      "fraction": 1.0,
+      "seed": 42,
+      "n_folds": 5,
+      "macro_f1_mean": 0.8392287398461343,
+      "macro_f1_sd": 0.015000849790679628,
+      "inner_val_macro_f1_mean": 0.8551915154681275,
+      "inner_val_macro_f1_sd": 0.032968572661714886,
+      "micro_f1_mean": 0.844014953886202,
+      "micro_f1_sd": 0.01489373232983541,
+      "ece_raw_mean": 0.08076923887624013,
+      "ece_cal_mean": 0.08709080446745363,
+      "brier_raw_mean": 0.10839625840622273,
+      "brier_cal_mean": 0.10884287094567428,
+      "tau_mean": 1.0884850656929959,
+      "tau_sd": 0.24751401809816448,
+      "peak_vram_gb_max": 6.666,
+      "train_seconds_total": 71.16999999999999,
+      "per_attribute": {
+        "elevador": {
+          "precision_mean": 0.8872119023047815,
+          "precision_sd": 0.03571252809258639,
+          "recall_mean": 0.975,
+          "recall_sd": 0.055901699437494734,
+          "f1_mean": 0.9282671250318311,
+          "f1_sd": 0.03564618103659626,
+          "support_pos_total": 80
+        },
+        "aceita_animais": {
+          "precision_mean": 0.4049903038138333,
+          "precision_sd": 0.016331760199617677,
+          "recall_mean": 0.725,
+          "recall_sd": 0.18540496217739158,
+          "f1_mean": 0.5142323859715164,
+          "f1_sd": 0.05505374434108884,
+          "support_pos_total": 39
+        },
+        "vaga_garagem": {
+          "precision_mean": 0.7480729630729631,
+          "precision_sd": 0.017273193489038267,
+          "recall_mean": 0.9793103448275862,
+          "recall_sd": 0.030842316931031587,
+          "f1_mean": 0.8477393823141905,
+          "f1_sd": 0.005519264478233408,
+          "support_pos_total": 145
+        },
+        "mobiliado": {
+          "precision_mean": 0.8982517482517484,
+          "precision_sd": 0.07405015117485778,
+          "recall_mean": 0.9272727272727274,
+          "recall_sd": 0.07606000241218867,
+          "f1_mean": 0.911329945416902,
+          "f1_sd": 0.06425948124476702,
+          "support_pos_total": 56
+        },
+        "portaria_acesso": {
+          "precision_mean": 0.8169629629629629,
+          "precision_sd": 0.0944467683083744,
+          "recall_mean": 0.8902173913043478,
+          "recall_sd": 0.08068816989091068,
+          "f1_mean": 0.8471369336757002,
+          "f1_sd": 0.057068617648336026,
+          "support_pos_total": 118
+        },
+        "lavanderia": {
+          "precision_mean": 1.0,
+          "precision_sd": 0.0,
+          "recall_mean": 0.975,
+          "recall_sd": 0.05590169943749474,
+          "f1_mean": 0.9866666666666667,
+          "f1_sd": 0.029814239699997188,
+          "support_pos_total": 40
+        }
+      },
+      "fold_macro_f1s": [
+        0.8542412470991828,
+        0.8291652711809361,
+        0.8461145986721434,
+        0.8182115270350564,
+        0.8484110552433534
+      ]
+    },
+    "E5c_xlmr_kaggle_silver@0.00_s42": {
+      "arm_id": "E5c_xlmr_kaggle_silver",
+      "fraction": 0.0,
+      "seed": 42,
+      "n_folds": 5,
+      "macro_f1_mean": 0.9538345674490045,
+      "macro_f1_sd": 0.010787835976960446,
+      "inner_val_macro_f1_mean": null,
+      "inner_val_macro_f1_sd": 0.0,
+      "micro_f1_mean": 0.9360243407707912,
+      "micro_f1_sd": 0.017098444425824814,
+      "ece_raw_mean": 0.04426484861999163,
+      "ece_cal_mean": 0.04426484861999163,
+      "brier_raw_mean": 0.044793725910287636,
+      "brier_cal_mean": 0.044793725910287636,
+      "tau_mean": 1.0,
+      "tau_sd": 0.0,
+      "peak_vram_gb_max": 0.0,
+      "train_seconds_total": 0.0,
+      "per_attribute": {
+        "elevador": {
+          "precision_mean": 0.9424836601307188,
+          "precision_sd": 0.03932446786010805,
+          "recall_mean": 1.0,
+          "recall_sd": 0.0,
+          "f1_mean": 0.9700534759358289,
+          "f1_sd": 0.020802986753504688,
+          "support_pos_total": 80
+        },
+        "aceita_animais": {
+          "precision_mean": 1.0,
+          "precision_sd": 0.0,
+          "recall_mean": 1.0,
+          "recall_sd": 0.0,
+          "f1_mean": 1.0,
+          "f1_sd": 0.0,
+          "support_pos_total": 39
+        },
+        "vaga_garagem": {
+          "precision_mean": 0.8354182693811177,
+          "precision_sd": 0.07710046270313967,
+          "recall_mean": 0.9793103448275863,
+          "recall_sd": 0.03084231693103159,
+          "f1_mean": 0.9001773624761473,
+          "f1_sd": 0.04770016391374852,
+          "support_pos_total": 145
+        },
+        "mobiliado": {
+          "precision_mean": 0.9464335664335664,
+          "precision_sd": 0.04958530162279761,
+          "recall_mean": 0.9272727272727274,
+          "recall_sd": 0.07606000241218867,
+          "f1_mean": 0.9357229437229438,
+          "f1_sd": 0.05450344015094207,
+          "support_pos_total": 56
+        },
+        "portaria_acesso": {
+          "precision_mean": 0.9491225296442689,
+          "precision_sd": 0.043243512878260414,
+          "recall_mean": 0.8894927536231882,
+          "recall_sd": 0.03956581461565497,
+          "f1_mean": 0.9170536225591068,
+          "f1_sd": 0.017045807285702267,
+          "support_pos_total": 118
+        },
+        "lavanderia": {
+          "precision_mean": 1.0,
+          "precision_sd": 0.0,
+          "recall_mean": 1.0,
+          "recall_sd": 0.0,
+          "f1_mean": 1.0,
+          "f1_sd": 0.0,
+          "support_pos_total": 40
+        }
+      },
+      "fold_macro_f1s": [
+        0.9592229992229991,
+        0.9683151123829091,
+        0.940403117375399,
+        0.9470336597996173,
+        0.9541979484640981
+      ]
+    },
+    "E5c_xlmr_kaggle_silver@0.25_s42": {
+      "arm_id": "E5c_xlmr_kaggle_silver",
+      "fraction": 0.25,
+      "seed": 42,
+      "n_folds": 5,
+      "macro_f1_mean": 0.962373039913146,
+      "macro_f1_sd": 0.016333569710710608,
+      "inner_val_macro_f1_mean": 0.9685802522684088,
+      "inner_val_macro_f1_sd": 0.010584652686873142,
+      "micro_f1_mean": 0.9543021743005266,
+      "micro_f1_sd": 0.018193562331001712,
+      "ece_raw_mean": 0.03219227342802584,
+      "ece_cal_mean": 0.03260320718365326,
+      "brier_raw_mean": 0.03049278066420471,
+      "brier_cal_mean": 0.03063763763837979,
+      "tau_mean": 0.9669937742647571,
+      "tau_sd": 0.2763090687530244,
+      "peak_vram_gb_max": 6.666,
+      "train_seconds_total": 38.160000000000004,
+      "per_attribute": {
+        "elevador": {
+          "precision_mean": 0.9764705882352942,
+          "precision_sd": 0.03221897397089213,
+          "recall_mean": 1.0,
+          "recall_sd": 0.0,
+          "f1_mean": 0.9878787878787879,
+          "f1_sd": 0.01659765325773229,
+          "support_pos_total": 80
+        },
+        "aceita_animais": {
+          "precision_mean": 1.0,
+          "precision_sd": 0.0,
+          "recall_mean": 1.0,
+          "recall_sd": 0.0,
+          "f1_mean": 1.0,
+          "f1_sd": 0.0,
+          "support_pos_total": 39
+        },
+        "vaga_garagem": {
+          "precision_mean": 0.9414189708141322,
+          "precision_sd": 0.04097431141303425,
+          "recall_mean": 0.9724137931034484,
+          "recall_sd": 0.028850345742554333,
+          "f1_mean": 0.9561347937779988,
+          "f1_sd": 0.025484870800503812,
+          "support_pos_total": 145
+        },
+        "mobiliado": {
+          "precision_mean": 0.9451515151515151,
+          "precision_sd": 0.05041608325596467,
+          "recall_mean": 0.9106060606060605,
+          "recall_sd": 0.06437165389772119,
+          "f1_mean": 0.9270562770562771,
+          "f1_sd": 0.05310534490839875,
+          "support_pos_total": 56
+        },
+        "portaria_acesso": {
+          "precision_mean": 0.9265993265993266,
+          "precision_sd": 0.07027082031075517,
+          "recall_mean": 0.9072463768115941,
+          "recall_sd": 0.05379245220571114,
+          "f1_mean": 0.9149330866481653,
+          "f1_sd": 0.043846061459468,
+          "support_pos_total": 118
+        },
+        "lavanderia": {
+          "precision_mean": 0.9777777777777779,
+          "precision_sd": 0.04969039949999535,
+          "recall_mean": 1.0,
+          "recall_sd": 0.0,
+          "f1_mean": 0.9882352941176471,
+          "f1_sd": 0.02630668208823283,
+          "support_pos_total": 40
+        }
+      },
+      "fold_macro_f1s": [
+        0.9699494949494949,
+        0.9537849942236782,
+        0.9498621280517218,
+        0.9505866114561767,
+        0.9876819708846586
+      ]
+    },
+    "E5c_xlmr_kaggle_silver@0.50_s42": {
+      "arm_id": "E5c_xlmr_kaggle_silver",
+      "fraction": 0.5,
+      "seed": 42,
+      "n_folds": 5,
+      "macro_f1_mean": 0.962644577835342,
+      "macro_f1_sd": 0.016150293591332052,
+      "inner_val_macro_f1_mean": 0.9734388437684224,
+      "inner_val_macro_f1_sd": 0.01565392345578962,
+      "micro_f1_mean": 0.9588745055611941,
+      "micro_f1_sd": 0.012244072763916017,
+      "ece_raw_mean": 0.024719941575184156,
+      "ece_cal_mean": 0.027392640018905828,
+      "brier_raw_mean": 0.02802147623500968,
+      "brier_cal_mean": 0.028411485008367564,
+      "tau_mean": 0.9424048354285395,
+      "tau_sd": 0.2894883025615512,
+      "peak_vram_gb_max": 6.647,
+      "train_seconds_total": 38.92,
+      "per_attribute": {
+        "elevador": {
+          "precision_mean": 0.9882352941176471,
+          "precision_sd": 0.02630668208823283,
+          "recall_mean": 1.0,
+          "recall_sd": 0.0,
+          "f1_mean": 0.9939393939393939,
+          "f1_sd": 0.01355192713636235,
+          "support_pos_total": 80
+        },
+        "aceita_animais": {
+          "precision_mean": 1.0,
+          "precision_sd": 0.0,
+          "recall_mean": 1.0,
+          "recall_sd": 0.0,
+          "f1_mean": 1.0,
+          "f1_sd": 0.0,
+          "support_pos_total": 39
+        },
+        "vaga_garagem": {
+          "precision_mean": 0.9552813852813852,
+          "precision_sd": 0.04525300609707132,
+          "recall_mean": 0.9793103448275863,
+          "recall_sd": 0.03084231693103159,
+          "f1_mean": 0.966282025457301,
+          "f1_sd": 0.02307725897223779,
+          "support_pos_total": 145
+        },
+        "mobiliado": {
+          "precision_mean": 0.9618181818181817,
+          "precision_sd": 0.05238131014868339,
+          "recall_mean": 0.8772727272727273,
+          "recall_sd": 0.0958864686805863,
+          "f1_mean": 0.9159307359307359,
+          "f1_sd": 0.06754939292842241,
+          "support_pos_total": 56
+        },
+        "portaria_acesso": {
+          "precision_mean": 0.9643892339544513,
+          "precision_sd": 0.03666993402503254,
+          "recall_mean": 0.8905797101449275,
+          "recall_sd": 0.054972258188493245,
+          "f1_mean": 0.9248133509003074,
+          "f1_sd": 0.030360895151136925,
+          "support_pos_total": 118
+        },
+        "lavanderia": {
+          "precision_mean": 0.9777777777777779,
+          "precision_sd": 0.04969039949999535,
+          "recall_mean": 0.975,
+          "recall_sd": 0.05590169943749474,
+          "f1_mean": 0.9749019607843138,
+          "f1_sd": 0.03447859551424826,
+          "support_pos_total": 40
+        }
+      },
+      "fold_macro_f1s": [
+        0.9447713075091809,
+        0.9747458796832414,
+        0.9555772781579234,
+        0.95414673046252,
+        0.9839816933638444
+      ]
+    },
+    "E5c_xlmr_kaggle_silver@1.00_s42": {
+      "arm_id": "E5c_xlmr_kaggle_silver",
+      "fraction": 1.0,
+      "seed": 42,
+      "n_folds": 5,
+      "macro_f1_mean": 0.9756322102558318,
+      "macro_f1_sd": 0.011206003100161444,
+      "inner_val_macro_f1_mean": 0.9765125792181267,
+      "inner_val_macro_f1_sd": 0.007717379889186462,
+      "micro_f1_mean": 0.9729103137274707,
+      "micro_f1_sd": 0.011697405716387178,
+      "ece_raw_mean": 0.026353772437354712,
+      "ece_cal_mean": 0.025656827851910275,
+      "brier_raw_mean": 0.022453099002389575,
+      "brier_cal_mean": 0.02233592788716279,
+      "tau_mean": 0.9530726310642874,
+      "tau_sd": 0.17792741441464974,
+      "peak_vram_gb_max": 6.666,
+      "train_seconds_total": 54.75,
+      "per_attribute": {
+        "elevador": {
+          "precision_mean": 1.0,
+          "precision_sd": 0.0,
+          "recall_mean": 1.0,
+          "recall_sd": 0.0,
+          "f1_mean": 1.0,
+          "f1_sd": 0.0,
+          "support_pos_total": 80
+        },
+        "aceita_animais": {
+          "precision_mean": 1.0,
+          "precision_sd": 0.0,
+          "recall_mean": 1.0,
+          "recall_sd": 0.0,
+          "f1_mean": 1.0,
+          "f1_sd": 0.0,
+          "support_pos_total": 39
+        },
+        "vaga_garagem": {
+          "precision_mean": 0.9745833333333334,
+          "precision_sd": 0.04083545912833872,
+          "recall_mean": 0.9793103448275863,
+          "recall_sd": 0.03084231693103159,
+          "f1_mean": 0.9761224748450731,
+          "f1_sd": 0.018964404809019182,
+          "support_pos_total": 145
+        },
+        "mobiliado": {
+          "precision_mean": 0.9464335664335664,
+          "precision_sd": 0.04958530162279761,
+          "recall_mean": 0.9272727272727274,
+          "recall_sd": 0.07606000241218867,
+          "f1_mean": 0.9357229437229438,
+          "f1_sd": 0.05450344015094207,
+          "support_pos_total": 56
+        },
+        "portaria_acesso": {
+          "precision_mean": 0.9503043478260869,
+          "precision_sd": 0.033994946311344504,
+          "recall_mean": 0.9579710144927536,
+          "recall_sd": 0.029473919492777872,
+          "f1_mean": 0.953712548849327,
+          "f1_sd": 0.022856443349153363,
+          "support_pos_total": 118
+        },
+        "lavanderia": {
+          "precision_mean": 0.9777777777777779,
+          "precision_sd": 0.04969039949999535,
+          "recall_mean": 1.0,
+          "recall_sd": 0.0,
+          "f1_mean": 0.9882352941176471,
+          "f1_sd": 0.02630668208823283,
+          "support_pos_total": 40
+        }
+      },
+      "fold_macro_f1s": [
+        0.9799833124739258,
+        0.9786003354340895,
+        0.9664476819043563,
+        0.9626282017099487,
+        0.990501519756839
+      ]
+    },
+    "E6a_xlmr_lora@0.25_s42": {
+      "arm_id": "E6a_xlmr_lora",
+      "fraction": 0.25,
+      "seed": 42,
+      "n_folds": 5,
+      "macro_f1_mean": 0.49130637918891173,
+      "macro_f1_sd": 0.04653076635550185,
+      "inner_val_macro_f1_mean": 0.5342233100989053,
+      "inner_val_macro_f1_sd": 0.0763719109259353,
+      "micro_f1_mean": 0.6035175966555137,
+      "micro_f1_sd": 0.02905988099215709,
+      "ece_raw_mean": 0.12990814776838233,
+      "ece_cal_mean": 0.12921169382528558,
+      "brier_raw_mean": 0.23987610776076948,
+      "brier_cal_mean": 0.23944478884449588,
+      "tau_mean": 0.9243727455297212,
+      "tau_sd": 0.23405543168090984,
+      "peak_vram_gb_max": 5.529,
+      "train_seconds_total": 68.45,
+      "per_attribute": {
+        "elevador": {
+          "precision_mean": 0.2423529411764706,
+          "precision_sd": 0.2212890827209691,
+          "recall_mean": 0.525,
+          "recall_sd": 0.48733971724044817,
+          "f1_mean": 0.3306335403726709,
+          "f1_sd": 0.30238619444962617,
+          "support_pos_total": 80
+        },
+        "aceita_animais": {
+          "precision_mean": 0.24092051739110562,
+          "precision_sd": 0.053303514491898796,
+          "recall_mean": 0.7357142857142858,
+          "recall_sd": 0.26916348116309674,
+          "f1_mean": 0.35310822510822504,
+          "f1_sd": 0.06452469463284728,
+          "support_pos_total": 39
+        },
+        "vaga_garagem": {
+          "precision_mean": 0.7437854251012146,
+          "precision_sd": 0.013493513717509335,
+          "recall_mean": 1.0,
+          "recall_sd": 0.0,
+          "f1_mean": 0.8530149762695475,
+          "f1_sd": 0.008871913053904447,
+          "support_pos_total": 145
+        },
+        "mobiliado": {
+          "precision_mean": 0.3774551425585908,
+          "precision_sd": 0.06635603513443117,
+          "recall_mean": 0.8545454545454545,
+          "recall_sd": 0.3252462512726967,
+          "f1_mean": 0.5140847499384085,
+          "f1_sd": 0.1386047975944896,
+          "support_pos_total": 56
+        },
+        "portaria_acesso": {
+          "precision_mean": 0.6025591075591076,
+          "precision_sd": 0.03180172772193574,
+          "recall_mean": 0.8963768115942029,
+          "recall_sd": 0.1862923194669484,
+          "f1_mean": 0.7135512510088781,
+          "f1_sd": 0.0785574076971063,
+          "support_pos_total": 118
+        },
+        "lavanderia": {
+          "precision_mean": 0.14261904761904762,
+          "precision_sd": 0.1549915878047884,
+          "recall_mean": 0.35,
+          "recall_sd": 0.3468609231377902,
+          "f1_mean": 0.18344553243574052,
+          "f1_sd": 0.1728407473725592,
+          "support_pos_total": 40
+        }
+      },
+      "fold_macro_f1s": [
+        0.5092693299033318,
+        0.41824445593102305,
+        0.47570552768911184,
+        0.5153179157841998,
+        0.5379946666368921
+      ]
+    },
+    "E6a_xlmr_lora@0.25_s102": {
+      "arm_id": "E6a_xlmr_lora",
+      "fraction": 0.25,
+      "seed": 102,
+      "n_folds": 5,
+      "macro_f1_mean": 0.46530383690582705,
+      "macro_f1_sd": 0.05891075893636929,
+      "inner_val_macro_f1_mean": 0.4924001140225676,
+      "inner_val_macro_f1_sd": 0.04327810424446636,
+      "micro_f1_mean": 0.5776639292374158,
+      "micro_f1_sd": 0.048730201494659904,
+      "ece_raw_mean": 0.1526159453873865,
+      "ece_cal_mean": 0.13264607146670687,
+      "brier_raw_mean": 0.24570900222788356,
+      "brier_cal_mean": 0.23873305490582072,
+      "tau_mean": 3.4757928155519844,
+      "tau_sd": 4.872050001205348,
+      "peak_vram_gb_max": 5.53,
+      "train_seconds_total": 49.870000000000005,
+      "per_attribute": {
+        "elevador": {
+          "precision_mean": 0.36840455840455844,
+          "precision_sd": 0.06670868839022594,
+          "recall_mean": 0.6375,
+          "recall_sd": 0.378628280771524,
+          "f1_mean": 0.44271967006529955,
+          "f1_sd": 0.15783317136281494,
+          "support_pos_total": 80
+        },
+        "aceita_animais": {
+          "precision_mean": 0.12228228228228229,
+          "precision_sd": 0.11226139424867604,
+          "recall_mean": 0.575,
+          "recall_sd": 0.5273755777432246,
+          "f1_mean": 0.2014799154334038,
+          "f1_sd": 0.18473192588329404,
+          "support_pos_total": 39
+        },
+        "vaga_garagem": {
+          "precision_mean": 0.7437854251012146,
+          "precision_sd": 0.013493513717509335,
+          "recall_mean": 1.0,
+          "recall_sd": 0.0,
+          "f1_mean": 0.8530149762695475,
+          "f1_sd": 0.008871913053904447,
+          "support_pos_total": 145
+        },
+        "mobiliado": {
+          "precision_mean": 0.35427179058758,
+          "precision_sd": 0.10397902502336592,
+          "recall_mean": 0.6909090909090909,
+          "recall_sd": 0.3613564893518507,
+          "f1_mean": 0.4585851726089417,
+          "f1_sd": 0.18161646893851174,
+          "support_pos_total": 56
+        },
+        "portaria_acesso": {
+          "precision_mean": 0.48904411764705885,
+          "precision_sd": 0.27611400463461344,
+          "recall_mean": 0.75,
+          "recall_sd": 0.4279716371702945,
+          "f1_mean": 0.5903667214012042,
+          "f1_sd": 0.33258070670045886,
+          "support_pos_total": 118
+        },
+        "lavanderia": {
+          "precision_mean": 0.18324324324324323,
+          "precision_sd": 0.037395571465403926,
+          "recall_mean": 0.525,
+          "recall_sd": 0.44546324203013654,
+          "f1_mean": 0.24565656565656563,
+          "f1_sd": 0.10692385584079198,
+          "support_pos_total": 40
+        }
+      },
+      "fold_macro_f1s": [
+        0.4459808165690519,
+        0.41150513581960996,
+        0.518145445312628,
+        0.4137334662182532,
+        0.5371543206095922
+      ]
+    },
+    "E6a_xlmr_lora@0.25_s202": {
+      "arm_id": "E6a_xlmr_lora",
+      "fraction": 0.25,
+      "seed": 202,
+      "n_folds": 5,
+      "macro_f1_mean": 0.5155054166318968,
+      "macro_f1_sd": 0.06621028507008432,
+      "inner_val_macro_f1_mean": 0.5224132865917047,
+      "inner_val_macro_f1_sd": 0.06258885945048528,
+      "micro_f1_mean": 0.6333500542091205,
+      "micro_f1_sd": 0.031921796406368,
+      "ece_raw_mean": 0.14604847388766357,
+      "ece_cal_mean": 0.14113452004956772,
+      "brier_raw_mean": 0.241339686027916,
+      "brier_cal_mean": 0.2387683252415383,
+      "tau_mean": 1.3397088701783733,
+      "tau_sd": 0.3877906961310183,
+      "peak_vram_gb_max": 5.517,
+      "train_seconds_total": 50.89999999999999,
+      "per_attribute": {
+        "elevador": {
+          "precision_mean": 0.4316701316701317,
+          "precision_sd": 0.03961212814202012,
+          "recall_mean": 0.9625,
+          "recall_sd": 0.05590169943749474,
+          "f1_mean": 0.5939622641509434,
+          "f1_sd": 0.027243692539576602,
+          "support_pos_total": 80
+        },
+        "aceita_animais": {
+          "precision_mean": 0.24467391304347824,
+          "precision_sd": 0.14906589267558237,
+          "recall_mean": 0.5964285714285714,
+          "recall_sd": 0.3862265117354671,
+          "f1_mean": 0.33222222222222225,
+          "f1_sd": 0.18660382540109136,
+          "support_pos_total": 39
+        },
+        "vaga_garagem": {
+          "precision_mean": 0.7476990553306343,
+          "precision_sd": 0.01602319748399716,
+          "recall_mean": 1.0,
+          "recall_sd": 0.0,
+          "f1_mean": 0.8555610693336387,
+          "f1_sd": 0.010519222300172984,
+          "support_pos_total": 145
+        },
+        "mobiliado": {
+          "precision_mean": 0.2590476190476191,
+          "precision_sd": 0.2411377039997052,
+          "recall_mean": 0.4727272727272728,
+          "recall_sd": 0.5037052791707297,
+          "f1_mean": 0.3115275994865212,
+          "f1_sd": 0.291531279281782,
+          "support_pos_total": 56
+        },
+        "portaria_acesso": {
+          "precision_mean": 0.6085885167464115,
+          "precision_sd": 0.025375829380373624,
+          "recall_mean": 0.9826086956521738,
+          "recall_sd": 0.038888138739126804,
+          "f1_mean": 0.7508704557091654,
+          "f1_sd": 0.015614218734576388,
+          "support_pos_total": 118
+        },
+        "lavanderia": {
+          "precision_mean": 0.3232432432432432,
+          "precision_sd": 0.3886896193117346,
+          "recall_mean": 0.625,
+          "recall_sd": 0.5153882032022076,
+          "f1_mean": 0.24888888888888888,
+          "f1_sd": 0.1485734635595269,
+          "support_pos_total": 40
+        }
+      },
+      "fold_macro_f1s": [
+        0.5790429167294839,
+        0.4221562150314615,
+        0.5057459980571728,
+        0.579483379949664,
+        0.49109857339170104
+      ]
+    },
+    "E6a_xlmr_lora@1.00_s42": {
+      "arm_id": "E6a_xlmr_lora",
+      "fraction": 1.0,
+      "seed": 42,
+      "n_folds": 5,
+      "macro_f1_mean": 0.4852124828199488,
+      "macro_f1_sd": 0.10647054476636442,
+      "inner_val_macro_f1_mean": 0.468935858262975,
+      "inner_val_macro_f1_sd": 0.12493324340699001,
+      "micro_f1_mean": 0.6268016214897373,
+      "micro_f1_sd": 0.011289308385790146,
+      "ece_raw_mean": 0.1555634200412837,
+      "ece_cal_mean": 0.15587812456459355,
+      "brier_raw_mean": 0.2305935127355144,
+      "brier_cal_mean": 0.230693923267707,
+      "tau_mean": 1.0596355846270664,
+      "tau_sd": 0.39128942689968355,
+      "peak_vram_gb_max": 5.53,
+      "train_seconds_total": 81.25,
+      "per_attribute": {
+        "elevador": {
+          "precision_mean": 0.3458119658119658,
+          "precision_sd": 0.19845042188585166,
+          "recall_mean": 0.625,
+          "recall_sd": 0.3775951866748304,
+          "f1_mean": 0.43640509057745724,
+          "f1_sd": 0.24417858861542138,
+          "support_pos_total": 80
+        },
+        "aceita_animais": {
+          "precision_mean": 0.19873015873015873,
+          "precision_sd": 0.12218304876245263,
+          "recall_mean": 0.5285714285714286,
+          "recall_sd": 0.44150860347084464,
+          "f1_mean": 0.27157784743991636,
+          "f1_sd": 0.18920788613018744,
+          "support_pos_total": 39
+        },
+        "vaga_garagem": {
+          "precision_mean": 0.7476990553306343,
+          "precision_sd": 0.01602319748399716,
+          "recall_mean": 1.0,
+          "recall_sd": 0.0,
+          "f1_mean": 0.8555610693336387,
+          "f1_sd": 0.010519222300172984,
+          "support_pos_total": 145
+        },
+        "mobiliado": {
+          "precision_mean": 0.4401783082817565,
+          "precision_sd": 0.33038831183870937,
+          "recall_mean": 0.4257575757575758,
+          "recall_sd": 0.3816708469943214,
+          "f1_mean": 0.3243859649122807,
+          "f1_sd": 0.1898128867571179,
+          "support_pos_total": 56
+        },
+        "portaria_acesso": {
+          "precision_mean": 0.6244397283531409,
+          "precision_sd": 0.06673057920255542,
+          "recall_mean": 0.9916666666666666,
+          "recall_sd": 0.01863389981249823,
+          "f1_mean": 0.7641241454356209,
+          "f1_sd": 0.04144783713746764,
+          "support_pos_total": 118
+        },
+        "lavanderia": {
+          "precision_mean": 0.2523809523809524,
+          "precision_sd": 0.15914133252810492,
+          "recall_mean": 0.35,
+          "recall_sd": 0.28504385627478446,
+          "f1_mean": 0.25922077922077924,
+          "f1_sd": 0.16746852701094028,
+          "support_pos_total": 40
+        }
+      },
+      "fold_macro_f1s": [
+        0.526544300127685,
+        0.5370353056042257,
+        0.2949346405228758,
+        0.5375069149917019,
+        0.5300412528532557
+      ]
+    },
+    "E6c_xlmr_frozen6_f5@0.25_s42": {
+      "arm_id": "E6c_xlmr_frozen6_f5",
+      "fraction": 0.25,
+      "seed": 42,
+      "n_folds": 5,
+      "macro_f1_mean": 0.6646416916859051,
+      "macro_f1_sd": 0.028068114428896118,
+      "inner_val_macro_f1_mean": 0.6655484140523015,
+      "inner_val_macro_f1_sd": 0.053220433170005146,
+      "micro_f1_mean": 0.7491215850830532,
+      "micro_f1_sd": 0.02567569107010668,
+      "ece_raw_mean": 0.15739765403965153,
+      "ece_cal_mean": 0.11590003478173941,
+      "brier_raw_mean": 0.16795618380548172,
+      "brier_cal_mean": 0.15383114823916882,
+      "tau_mean": 2.938741410725439,
+      "tau_sd": 0.8053293449311313,
+      "peak_vram_gb_max": 3.248,
+      "train_seconds_total": 35.03,
+      "per_attribute": {
+        "elevador": {
+          "precision_mean": 0.8013750247573779,
+          "precision_sd": 0.1467672127945484,
+          "recall_mean": 0.9375,
+          "recall_sd": 0.08838834764831845,
+          "f1_mean": 0.8543428171636211,
+          "f1_sd": 0.08621371750644456,
+          "support_pos_total": 80
+        },
+        "aceita_animais": {
+          "precision_mean": 0.975,
+          "precision_sd": 0.05590169943749474,
+          "recall_mean": 0.6857142857142857,
+          "recall_sd": 0.1904947907584941,
+          "f1_mean": 0.7893589743589743,
+          "f1_sd": 0.12721056537152614,
+          "support_pos_total": 39
+        },
+        "vaga_garagem": {
+          "precision_mean": 0.9785714285714284,
+          "precision_sd": 0.04791574237499547,
+          "recall_mean": 0.8344827586206897,
+          "recall_sd": 0.015421158465515774,
+          "f1_mean": 0.8999668983780206,
+          "f1_sd": 0.012731006028797245,
+          "support_pos_total": 145
+        },
+        "mobiliado": {
+          "precision_mean": 0.0,
+          "precision_sd": 0.0,
+          "recall_mean": 0.0,
+          "recall_sd": 0.0,
+          "f1_mean": 0.0,
+          "f1_sd": 0.0,
+          "support_pos_total": 56
+        },
+        "portaria_acesso": {
+          "precision_mean": 0.7134602753568271,
+          "precision_sd": 0.1275671571776032,
+          "recall_mean": 0.5826086956521739,
+          "recall_sd": 0.1398604695962429,
+          "f1_mean": 0.6287578745125915,
+          "f1_sd": 0.09667827279110107,
+          "support_pos_total": 118
+        },
+        "lavanderia": {
+          "precision_mean": 0.7062049062049061,
+          "precision_sd": 0.0784520484349622,
+          "recall_mean": 0.975,
+          "recall_sd": 0.05590169943749474,
+          "f1_mean": 0.8154235857022236,
+          "f1_sd": 0.04992998596424231,
+          "support_pos_total": 40
+        }
+      },
+      "fold_macro_f1s": [
+        0.6193035326786568,
+        0.669136135132227,
+        0.6696215958574219,
+        0.668297365786267,
+        0.6968498289749531
+      ]
+    },
+    "E6b_E2_xlmr_kaggle_masked_asl_m10@0.25_s42": {
+      "arm_id": "E6b_E2_xlmr_kaggle_masked_asl_m10",
+      "fraction": 0.25,
+      "seed": 42,
+      "n_folds": 5,
+      "macro_f1_mean": 0.8101221216229717,
+      "macro_f1_sd": 0.052311023826750104,
+      "inner_val_macro_f1_mean": 0.8130468697810045,
+      "inner_val_macro_f1_sd": 0.04260681375905462,
+      "micro_f1_mean": 0.8262896691637991,
+      "micro_f1_sd": 0.02432938224359407,
+      "ece_raw_mean": 0.11453964513939704,
+      "ece_cal_mean": 0.13027819757827114,
+      "brier_raw_mean": 0.11980389346394874,
+      "brier_cal_mean": 0.1228921039458705,
+      "tau_mean": 1.4811632285544767,
+      "tau_sd": 0.8110641660462756,
+      "peak_vram_gb_max": 6.666,
+      "train_seconds_total": 57.510000000000005,
+      "per_attribute": {
+        "elevador": {
+          "precision_mean": 0.9344341245270037,
+          "precision_sd": 0.06935815455758947,
+          "recall_mean": 1.0,
+          "recall_sd": 0.0,
+          "f1_mean": 0.9650318309141838,
+          "f1_sd": 0.037455159148781454,
+          "support_pos_total": 80
+        },
+        "aceita_animais": {
+          "precision_mean": 0.9527777777777778,
+          "precision_sd": 0.06484787516627086,
+          "recall_mean": 0.95,
+          "recall_sd": 0.06846531968814577,
+          "f1_mean": 0.9499019607843138,
+          "f1_sd": 0.052394141825730364,
+          "support_pos_total": 39
+        },
+        "vaga_garagem": {
+          "precision_mean": 0.8604628874238381,
+          "precision_sd": 0.0657430085238584,
+          "recall_mean": 0.9724137931034484,
+          "recall_sd": 0.044960016587604464,
+          "f1_mean": 0.9106039095693014,
+          "f1_sd": 0.028179407517278453,
+          "support_pos_total": 145
+        },
+        "mobiliado": {
+          "precision_mean": 0.26856060606060606,
+          "precision_sd": 0.17821436326672388,
+          "recall_mean": 0.32121212121212117,
+          "recall_sd": 0.2448739860707506,
+          "f1_mean": 0.2894268372529242,
+          "f1_sd": 0.2034328728016361,
+          "support_pos_total": 56
+        },
+        "portaria_acesso": {
+          "precision_mean": 0.6591378066378066,
+          "precision_sd": 0.08174719549994444,
+          "recall_mean": 0.9329710144927535,
+          "recall_sd": 0.04727532011123149,
+          "f1_mean": 0.7692976029818135,
+          "f1_sd": 0.05178841252287211,
+          "support_pos_total": 118
+        },
+        "lavanderia": {
+          "precision_mean": 0.9555555555555555,
+          "precision_sd": 0.060858061945018485,
+          "recall_mean": 1.0,
+          "recall_sd": 0.0,
+          "f1_mean": 0.9764705882352942,
+          "f1_sd": 0.032218973970892135,
+          "support_pos_total": 40
+        }
+      },
+      "fold_macro_f1s": [
+        0.8370559818130151,
+        0.7320781712353267,
+        0.7807159945317842,
+        0.8469647577806971,
+        0.853795702754036
+      ]
+    },
+    "E6b_E2_xlmr_kaggle_masked_asl_m10@1.00_s42": {
+      "arm_id": "E6b_E2_xlmr_kaggle_masked_asl_m10",
+      "fraction": 1.0,
+      "seed": 42,
+      "n_folds": 5,
+      "macro_f1_mean": 0.8601283279713231,
+      "macro_f1_sd": 0.013912227900785492,
+      "inner_val_macro_f1_mean": 0.8531811187351513,
+      "inner_val_macro_f1_sd": 0.03781376749201447,
+      "micro_f1_mean": 0.852955833780236,
+      "micro_f1_sd": 0.01795290319453664,
+      "ece_raw_mean": 0.09379313319275959,
+      "ece_cal_mean": 0.10303234982689471,
+      "brier_raw_mean": 0.08614188228015521,
+      "brier_cal_mean": 0.08754787573780758,
+      "tau_mean": 1.1404927198489083,
+      "tau_sd": 0.2872452173634425,
+      "peak_vram_gb_max": 6.666,
+      "train_seconds_total": 90.74,
+      "per_attribute": {
+        "elevador": {
+          "precision_mean": 0.9566563467492261,
+          "precision_sd": 0.06891588015341199,
+          "recall_mean": 1.0,
+          "recall_sd": 0.0,
+          "f1_mean": 0.9767965367965369,
+          "f1_sd": 0.0373269637724669,
+          "support_pos_total": 80
+        },
+        "aceita_animais": {
+          "precision_mean": 0.9777777777777779,
+          "precision_sd": 0.04969039949999535,
+          "recall_mean": 1.0,
+          "recall_sd": 0.0,
+          "f1_mean": 0.9882352941176471,
+          "f1_sd": 0.02630668208823283,
+          "support_pos_total": 39
+        },
+        "vaga_garagem": {
+          "precision_mean": 0.9073155159525637,
+          "precision_sd": 0.06046805922609364,
+          "recall_mean": 0.9724137931034484,
+          "recall_sd": 0.015421158465515773,
+          "f1_mean": 0.937748115189717,
+          "f1_sd": 0.03144077700263963,
+          "support_pos_total": 145
+        },
+        "mobiliado": {
+          "precision_mean": 0.37105337939905175,
+          "precision_sd": 0.061000604067080175,
+          "recall_mean": 0.6606060606060608,
+          "recall_sd": 0.11814296175526019,
+          "f1_mean": 0.47299719887955183,
+          "f1_sd": 0.07196306856993441,
+          "support_pos_total": 56
+        },
+        "portaria_acesso": {
+          "precision_mean": 0.7981180773249739,
+          "precision_sd": 0.06598024397716264,
+          "recall_mean": 0.8731884057971013,
+          "recall_sd": 0.06652523198180632,
+          "f1_mean": 0.8307444568314134,
+          "f1_sd": 0.03161693323406189,
+          "support_pos_total": 118
+        },
+        "lavanderia": {
+          "precision_mean": 0.9155555555555555,
+          "precision_sd": 0.08520128672302583,
+          "recall_mean": 1.0,
+          "recall_sd": 0.0,
+          "f1_mean": 0.9542483660130718,
+          "f1_sd": 0.04690424867453372,
+          "support_pos_total": 40
+        }
+      },
+      "fold_macro_f1s": [
+        0.8759796435252825,
+        0.8389161220043574,
+        0.8612711213517666,
+        0.8566348633961888,
+        0.8678398895790199
+      ]
+    },
+    "E6b_E2_xlmr_kaggle_masked_asl_m20@0.25_s42": {
+      "arm_id": "E6b_E2_xlmr_kaggle_masked_asl_m20",
+      "fraction": 0.25,
+      "seed": 42,
+      "n_folds": 5,
+      "macro_f1_mean": 0.8256339594708229,
+      "macro_f1_sd": 0.03451368600207142,
+      "inner_val_macro_f1_mean": 0.8232285311859767,
+      "inner_val_macro_f1_sd": 0.04023817052403946,
+      "micro_f1_mean": 0.8169687572235041,
+      "micro_f1_sd": 0.02392307906446933,
+      "ece_raw_mean": 0.1549455257968002,
+      "ece_cal_mean": 0.16128355512348888,
+      "brier_raw_mean": 0.13374441334379236,
+      "brier_cal_mean": 0.1323802760679009,
+      "tau_mean": 1.5844255827167888,
+      "tau_sd": 0.35616144950971806,
+      "peak_vram_gb_max": 6.666,
+      "train_seconds_total": 71.97,
+      "per_attribute": {
+        "elevador": {
+          "precision_mean": 0.8923976608187134,
+          "precision_sd": 0.06453978788922292,
+          "recall_mean": 1.0,
+          "recall_sd": 0.0,
+          "f1_mean": 0.9421848739495798,
+          "f1_sd": 0.0350048167214315,
+          "support_pos_total": 80
+        },
+        "aceita_animais": {
+          "precision_mean": 0.9333333333333332,
+          "precision_sd": 0.09938079899999067,
+          "recall_mean": 0.975,
+          "recall_sd": 0.05590169943749474,
+          "f1_mean": 0.9529411764705882,
+          "f1_sd": 0.07669649888473701,
+          "support_pos_total": 39
+        },
+        "vaga_garagem": {
+          "precision_mean": 0.8424965072023894,
+          "precision_sd": 0.03516055716828949,
+          "recall_mean": 0.9862068965517242,
+          "recall_sd": 0.01888698474155743,
+          "f1_mean": 0.9082716566587534,
+          "f1_sd": 0.02129301100072267,
+          "support_pos_total": 145
+        },
+        "mobiliado": {
+          "precision_mean": 0.3544678147939017,
+          "precision_sd": 0.0607619763859808,
+          "recall_mean": 0.5893939393939395,
+          "recall_sd": 0.15079373709754015,
+          "f1_mean": 0.4364101371774005,
+          "f1_sd": 0.07483087559190939,
+          "support_pos_total": 56
+        },
+        "portaria_acesso": {
+          "precision_mean": 0.647016317016317,
+          "precision_sd": 0.049799373384960335,
+          "recall_mean": 0.9496376811594203,
+          "recall_sd": 0.05426321916751107,
+          "f1_mean": 0.7677970821592588,
+          "f1_sd": 0.030942946044609815,
+          "support_pos_total": 118
+        },
+        "lavanderia": {
+          "precision_mean": 0.9054545454545455,
+          "precision_sd": 0.1319904830027748,
+          "recall_mean": 1.0,
+          "recall_sd": 0.0,
+          "f1_mean": 0.9461988304093566,
+          "f1_sd": 0.07550430068575156,
+          "support_pos_total": 40
+        }
+      },
+      "fold_macro_f1s": [
+        0.8593868930841883,
+        0.7895138477144581,
+        0.7876181874536187,
+        0.8403361344537816,
+        0.851314734648068
+      ]
+    },
+    "E6b_E2_xlmr_kaggle_masked_asl_m20@1.00_s42": {
+      "arm_id": "E6b_E2_xlmr_kaggle_masked_asl_m20",
+      "fraction": 1.0,
+      "seed": 42,
+      "n_folds": 5,
+      "macro_f1_mean": 0.8540552514306281,
+      "macro_f1_sd": 0.026254010246294056,
+      "inner_val_macro_f1_mean": 0.8450776453975939,
+      "inner_val_macro_f1_sd": 0.026837014482336337,
+      "micro_f1_mean": 0.8341686883813489,
+      "micro_f1_sd": 0.021877196855633465,
+      "ece_raw_mean": 0.13342850964573177,
+      "ece_cal_mean": 0.14170105089391166,
+      "brier_raw_mean": 0.10696147288160825,
+      "brier_cal_mean": 0.10755764462467496,
+      "tau_mean": 1.290183083496323,
+      "tau_sd": 0.2040387317991597,
+      "peak_vram_gb_max": 6.666,
+      "train_seconds_total": 81.75999999999999,
+      "per_attribute": {
+        "elevador": {
+          "precision_mean": 0.9529411764705882,
+          "precision_sd": 0.026306682088232825,
+          "recall_mean": 1.0,
+          "recall_sd": 0.0,
+          "f1_mean": 0.9757575757575758,
+          "f1_sd": 0.01355192713636235,
+          "support_pos_total": 80
+        },
+        "aceita_animais": {
+          "precision_mean": 0.9777777777777779,
+          "precision_sd": 0.04969039949999535,
+          "recall_mean": 1.0,
+          "recall_sd": 0.0,
+          "f1_mean": 0.9882352941176471,
+          "f1_sd": 0.026306682088232825,
+          "support_pos_total": 39
+        },
+        "vaga_garagem": {
+          "precision_mean": 0.8472528261522569,
+          "precision_sd": 0.04402934494066899,
+          "recall_mean": 0.9724137931034482,
+          "recall_sd": 0.03777396948311492,
+          "f1_mean": 0.904185407342187,
+          "f1_sd": 0.016278207196047237,
+          "support_pos_total": 145
+        },
+        "mobiliado": {
+          "precision_mean": 0.3598944914734388,
+          "precision_sd": 0.051968745411994574,
+          "recall_mean": 0.75,
+          "recall_sd": 0.1745714942697411,
+          "f1_mean": 0.4843865988138433,
+          "f1_sd": 0.07909808595490571,
+          "support_pos_total": 56
+        },
+        "portaria_acesso": {
+          "precision_mean": 0.715513897866839,
+          "precision_sd": 0.09005949387339703,
+          "recall_mean": 0.9322463768115942,
+          "recall_sd": 0.04920738064151379,
+          "f1_mean": 0.8057535606570907,
+          "f1_sd": 0.049763545588931285,
+          "support_pos_total": 118
+        },
+        "lavanderia": {
+          "precision_mean": 0.9377777777777778,
+          "precision_sd": 0.09081251885201133,
+          "recall_mean": 1.0,
+          "recall_sd": 0.0,
+          "f1_mean": 0.966013071895425,
+          "f1_sd": 0.05007576812909267,
+          "support_pos_total": 40
+        }
+      },
+      "fold_macro_f1s": [
+        0.8702300859251061,
+        0.8419070658566458,
+        0.8327974095390597,
+        0.8331112836019169,
+        0.8922304122304122
+      ]
+    },
+    "E6b_E5a_bertimbau_zap_silver_asl_m10@0.25_s42": {
+      "arm_id": "E6b_E5a_bertimbau_zap_silver_asl_m10",
+      "fraction": 0.25,
+      "seed": 42,
+      "n_folds": 5,
+      "macro_f1_mean": 0.8684821846021349,
+      "macro_f1_sd": 0.02849931292953405,
+      "inner_val_macro_f1_mean": 0.8902485282864856,
+      "inner_val_macro_f1_sd": 0.0355491020819715,
+      "micro_f1_mean": 0.8689779707174259,
+      "micro_f1_sd": 0.018629739844112248,
+      "ece_raw_mean": 0.09029715103879664,
+      "ece_cal_mean": 0.0929261345448928,
+      "brier_raw_mean": 0.09951531977350905,
+      "brier_cal_mean": 0.09888173057536594,
+      "tau_mean": 1.1998320097061546,
+      "tau_sd": 0.1327181082066384,
+      "peak_vram_gb_max": 4.772,
+      "train_seconds_total": 13.61,
+      "per_attribute": {
+        "elevador": {
+          "precision_mean": 0.8029790045135314,
+          "precision_sd": 0.10655588938339777,
+          "recall_mean": 1.0,
+          "recall_sd": 0.0,
+          "f1_mean": 0.887671277764157,
+          "f1_sd": 0.06460973675269308,
+          "support_pos_total": 80
+        },
+        "aceita_animais": {
+          "precision_mean": 0.7992857142857144,
+          "precision_sd": 0.0684373689543056,
+          "recall_mean": 0.7214285714285714,
+          "recall_sd": 0.1590188347206656,
+          "f1_mean": 0.7528388278388278,
+          "f1_sd": 0.11416002292706774,
+          "support_pos_total": 39
+        },
+        "vaga_garagem": {
+          "precision_mean": 0.7437854251012146,
+          "precision_sd": 0.013493513717509335,
+          "recall_mean": 1.0,
+          "recall_sd": 0.0,
+          "f1_mean": 0.8530149762695475,
+          "f1_sd": 0.008871913053904447,
+          "support_pos_total": 145
+        },
+        "mobiliado": {
+          "precision_mean": 0.9087878787878788,
+          "precision_sd": 0.06455327879735806,
+          "recall_mean": 0.8742424242424243,
+          "recall_sd": 0.05126946762329884,
+          "f1_mean": 0.8906926406926408,
+          "f1_sd": 0.0529197540190374,
+          "support_pos_total": 56
+        },
+        "portaria_acesso": {
+          "precision_mean": 0.8469505759940542,
+          "precision_sd": 0.06941699518530912,
+          "recall_mean": 0.9155797101449276,
+          "recall_sd": 0.0412431214151181,
+          "f1_mean": 0.8787762253837705,
+          "f1_sd": 0.046754559565079526,
+          "support_pos_total": 118
+        },
+        "lavanderia": {
+          "precision_mean": 0.9555555555555555,
+          "precision_sd": 0.060858061945018485,
+          "recall_mean": 0.95,
+          "recall_sd": 0.11180339887498948,
+          "f1_mean": 0.9478991596638655,
+          "f1_sd": 0.05864318091552237,
+          "support_pos_total": 40
+        }
+      },
+      "fold_macro_f1s": [
+        0.8848093272396679,
+        0.8738724258447074,
+        0.8245528980823097,
+        0.8992953241902822,
+        0.859880947653707
+      ]
+    },
+    "E6b_E5a_bertimbau_zap_silver_asl_m10@1.00_s42": {
+      "arm_id": "E6b_E5a_bertimbau_zap_silver_asl_m10",
+      "fraction": 1.0,
+      "seed": 42,
+      "n_folds": 5,
+      "macro_f1_mean": 0.8965809030850076,
+      "macro_f1_sd": 0.022366521180191508,
+      "inner_val_macro_f1_mean": 0.9182123461111791,
+      "inner_val_macro_f1_sd": 0.030985948219867686,
+      "micro_f1_mean": 0.8877523240672762,
+      "micro_f1_sd": 0.017479738711811577,
+      "ece_raw_mean": 0.09953245676127835,
+      "ece_cal_mean": 0.09829636701101926,
+      "brier_raw_mean": 0.08061376650982569,
+      "brier_cal_mean": 0.08048406403289572,
+      "tau_mean": 0.8685704902071919,
+      "tau_sd": 0.16524805464672593,
+      "peak_vram_gb_max": 4.769,
+      "train_seconds_total": 50.19,
+      "per_attribute": {
+        "elevador": {
+          "precision_mean": 0.8681239640991961,
+          "precision_sd": 0.08891085876371162,
+          "recall_mean": 1.0,
+          "recall_sd": 0.0,
+          "f1_mean": 0.9273922774851566,
+          "f1_sd": 0.05295053058642326,
+          "support_pos_total": 80
+        },
+        "aceita_animais": {
+          "precision_mean": 0.8095054945054946,
+          "precision_sd": 0.15208663175158216,
+          "recall_mean": 0.9214285714285715,
+          "recall_sd": 0.07209510442209412,
+          "f1_mean": 0.8543650793650794,
+          "f1_sd": 0.09494415618749108,
+          "support_pos_total": 39
+        },
+        "vaga_garagem": {
+          "precision_mean": 0.7477282950967161,
+          "precision_sd": 0.017133628371828375,
+          "recall_mean": 0.9793103448275863,
+          "recall_sd": 0.01888698474155743,
+          "f1_mean": 0.8478125211048827,
+          "f1_sd": 0.011495714644248891,
+          "support_pos_total": 145
+        },
+        "mobiliado": {
+          "precision_mean": 0.8859307359307358,
+          "precision_sd": 0.08533191198850008,
+          "recall_mean": 0.9106060606060605,
+          "recall_sd": 0.0643716538977212,
+          "f1_mean": 0.8964658529875921,
+          "f1_sd": 0.062354406378566894,
+          "support_pos_total": 56
+        },
+        "portaria_acesso": {
+          "precision_mean": 0.8468380278725107,
+          "precision_sd": 0.05622738875281311,
+          "recall_mean": 0.975,
+          "recall_sd": 0.05590169943749474,
+          "f1_mean": 0.905550527903469,
+          "f1_sd": 0.04738668324467686,
+          "support_pos_total": 118
+        },
+        "lavanderia": {
+          "precision_mean": 0.9555555555555555,
+          "precision_sd": 0.060858061945018485,
+          "recall_mean": 0.95,
+          "recall_sd": 0.11180339887498948,
+          "f1_mean": 0.9478991596638655,
+          "f1_sd": 0.058643180915522376,
+          "support_pos_total": 40
+        }
+      },
+      "fold_macro_f1s": [
+        0.9046492722963312,
+        0.8746436801558621,
+        0.874743442831678,
+        0.9274793589982352,
+        0.9013887611429315
+      ]
+    },
+    "E6b_E5a_bertimbau_zap_silver_asl_m20@0.25_s42": {
+      "arm_id": "E6b_E5a_bertimbau_zap_silver_asl_m20",
+      "fraction": 0.25,
+      "seed": 42,
+      "n_folds": 5,
+      "macro_f1_mean": 0.8691194664734321,
+      "macro_f1_sd": 0.017024807881325103,
+      "inner_val_macro_f1_mean": 0.8867788790273625,
+      "inner_val_macro_f1_sd": 0.03704460838876797,
+      "micro_f1_mean": 0.8679169626647723,
+      "micro_f1_sd": 0.012216228563266028,
+      "ece_raw_mean": 0.09479992497237062,
+      "ece_cal_mean": 0.10073147069598698,
+      "brier_raw_mean": 0.10323171951679413,
+      "brier_cal_mean": 0.10258393130787,
+      "tau_mean": 1.262804983497632,
+      "tau_sd": 0.1554950705247918,
+      "peak_vram_gb_max": 4.773,
+      "train_seconds_total": 12.42,
+      "per_attribute": {
+        "elevador": {
+          "precision_mean": 0.7831647630274633,
+          "precision_sd": 0.08044553111709059,
+          "recall_mean": 1.0,
+          "recall_sd": 0.0,
+          "f1_mean": 0.8765890266819059,
+          "f1_sd": 0.050159009614580266,
+          "support_pos_total": 80
+        },
+        "aceita_animais": {
+          "precision_mean": 0.761904761904762,
+          "precision_sd": 0.08908708063747477,
+          "recall_mean": 0.7214285714285714,
+          "recall_sd": 0.0982954210323063,
+          "f1_mean": 0.7392717086834734,
+          "f1_sd": 0.08549761156717946,
+          "support_pos_total": 39
+        },
+        "vaga_garagem": {
+          "precision_mean": 0.7437854251012146,
+          "precision_sd": 0.013493513717509335,
+          "recall_mean": 1.0,
+          "recall_sd": 0.0,
+          "f1_mean": 0.8530149762695475,
+          "f1_sd": 0.008871913053904447,
+          "support_pos_total": 145
+        },
+        "mobiliado": {
+          "precision_mean": 0.9121212121212121,
+          "precision_sd": 0.06441621718024639,
+          "recall_mean": 0.9106060606060605,
+          "recall_sd": 0.0643716538977212,
+          "f1_mean": 0.9105684170901563,
+          "f1_sd": 0.055755383707802135,
+          "support_pos_total": 56
+        },
+        "portaria_acesso": {
+          "precision_mean": 0.8413950204384987,
+          "precision_sd": 0.07703099062566278,
+          "recall_mean": 0.9155797101449276,
+          "recall_sd": 0.0412431214151181,
+          "f1_mean": 0.8756088045692909,
+          "f1_sd": 0.05170712118926485,
+          "support_pos_total": 118
+        },
+        "lavanderia": {
+          "precision_mean": 0.9777777777777779,
+          "precision_sd": 0.04969039949999535,
+          "recall_mean": 0.95,
+          "recall_sd": 0.11180339887498948,
+          "f1_mean": 0.9596638655462184,
+          "f1_sd": 0.06271632993964806,
+          "support_pos_total": 40
+        }
+      },
+      "fold_macro_f1s": [
+        0.8848093272396679,
+        0.8665194846682368,
+        0.8470235362818482,
+        0.8873640365237003,
+        0.859880947653707
+      ]
+    },
+    "E6b_E5a_bertimbau_zap_silver_asl_m20@1.00_s42": {
+      "arm_id": "E6b_E5a_bertimbau_zap_silver_asl_m20",
+      "fraction": 1.0,
+      "seed": 42,
+      "n_folds": 5,
+      "macro_f1_mean": 0.8948096187393133,
+      "macro_f1_sd": 0.022438963509020467,
+      "inner_val_macro_f1_mean": 0.9034569639868792,
+      "inner_val_macro_f1_sd": 0.029046791684526937,
+      "micro_f1_mean": 0.8869732204996332,
+      "micro_f1_sd": 0.015146189237049778,
+      "ece_raw_mean": 0.11448098032041716,
+      "ece_cal_mean": 0.1163585164383953,
+      "brier_raw_mean": 0.0913786126318055,
+      "brier_cal_mean": 0.0921086160642621,
+      "tau_mean": 1.0313697319416213,
+      "tau_sd": 0.13800162641242072,
+      "peak_vram_gb_max": 4.776,
+      "train_seconds_total": 44.00999999999999,
+      "per_attribute": {
+        "elevador": {
+          "precision_mean": 0.882669418644651,
+          "precision_sd": 0.06197684154943644,
+          "recall_mean": 1.0,
+          "recall_sd": 0.0,
+          "f1_mean": 0.9367490026313556,
+          "f1_sd": 0.035305556753732315,
+          "support_pos_total": 80
+        },
+        "aceita_animais": {
+          "precision_mean": 0.7939393939393938,
+          "precision_sd": 0.1885131032120702,
+          "recall_mean": 0.9214285714285715,
+          "recall_sd": 0.07209510442209412,
+          "f1_mean": 0.8440350877192981,
+          "f1_sd": 0.11680245362698546,
+          "support_pos_total": 39
+        },
+        "vaga_garagem": {
+          "precision_mean": 0.7437854251012146,
+          "precision_sd": 0.013493513717509335,
+          "recall_mean": 1.0,
+          "recall_sd": 0.0,
+          "f1_mean": 0.8530149762695475,
+          "f1_sd": 0.008871913053904447,
+          "support_pos_total": 145
+        },
+        "mobiliado": {
+          "precision_mean": 0.8762004662004662,
+          "precision_sd": 0.08221817301007535,
+          "recall_mean": 0.9454545454545455,
+          "recall_sd": 0.08131156281817416,
+          "f1_mean": 0.9065280130497522,
+          "f1_sd": 0.05661458698672571,
+          "support_pos_total": 56
+        },
+        "portaria_acesso": {
+          "precision_mean": 0.8278535640604605,
+          "precision_sd": 0.05821813582960165,
+          "recall_mean": 0.9663043478260869,
+          "recall_sd": 0.03497831416274543,
+          "f1_mean": 0.8910889894419306,
+          "f1_sd": 0.043304539102286876,
+          "support_pos_total": 118
+        },
+        "lavanderia": {
+          "precision_mean": 0.9377777777777778,
+          "precision_sd": 0.09081251885201133,
+          "recall_mean": 0.95,
+          "recall_sd": 0.11180339887498948,
+          "f1_mean": 0.9374416433239963,
+          "f1_sd": 0.06451028976081655,
+          "support_pos_total": 40
+        }
+      },
+      "fold_macro_f1s": [
+        0.8748755057578587,
+        0.8862301739167412,
+        0.9026316536546714,
+        0.9303327391562686,
+        0.8799780212110271
+      ]
+    },
+    "E6b_E5c_xlmr_kaggle_silver_asl_m10@0.25_s42": {
+      "arm_id": "E6b_E5c_xlmr_kaggle_silver_asl_m10",
+      "fraction": 0.25,
+      "seed": 42,
+      "n_folds": 5,
+      "macro_f1_mean": 0.95264011873286,
+      "macro_f1_sd": 0.014387939289293107,
+      "inner_val_macro_f1_mean": 0.9623487718870705,
+      "inner_val_macro_f1_sd": 0.011921695211063867,
+      "micro_f1_mean": 0.9378513306064822,
+      "micro_f1_sd": 0.017123340980171677,
+      "ece_raw_mean": 0.052056693935602485,
+      "ece_cal_mean": 0.055582899351712386,
+      "brier_raw_mean": 0.042944259356083106,
+      "brier_cal_mean": 0.04424389717871412,
+      "tau_mean": 1.0638204189857552,
+      "tau_sd": 0.30300806775041234,
+      "peak_vram_gb_max": 6.666,
+      "train_seconds_total": 22.529999999999998,
+      "per_attribute": {
+        "elevador": {
+          "precision_mean": 0.9542483660130718,
+          "precision_sd": 0.04690424867453376,
+          "recall_mean": 1.0,
+          "recall_sd": 0.0,
+          "f1_mean": 0.976114081996435,
+          "f1_sd": 0.02471876569119262,
+          "support_pos_total": 80
+        },
+        "aceita_animais": {
+          "precision_mean": 1.0,
+          "precision_sd": 0.0,
+          "recall_mean": 1.0,
+          "recall_sd": 0.0,
+          "f1_mean": 1.0,
+          "f1_sd": 0.0,
+          "support_pos_total": 39
+        },
+        "vaga_garagem": {
+          "precision_mean": 0.8398321535821536,
+          "precision_sd": 0.050227523832936535,
+          "recall_mean": 0.993103448275862,
+          "recall_sd": 0.015421158465515773,
+          "f1_mean": 0.909239606022393,
+          "f1_sd": 0.027518889262975736,
+          "support_pos_total": 145
+        },
+        "mobiliado": {
+          "precision_mean": 0.9464335664335664,
+          "precision_sd": 0.04958530162279761,
+          "recall_mean": 0.9272727272727274,
+          "recall_sd": 0.07606000241218867,
+          "f1_mean": 0.9357229437229438,
+          "f1_sd": 0.05450344015094207,
+          "support_pos_total": 56
+        },
+        "portaria_acesso": {
+          "precision_mean": 0.8988024278459061,
+          "precision_sd": 0.06507335697579025,
+          "recall_mean": 0.9409420289855073,
+          "recall_sd": 0.02217261055187575,
+          "f1_mean": 0.9182934924200948,
+          "f1_sd": 0.03582342862160903,
+          "support_pos_total": 118
+        },
+        "lavanderia": {
+          "precision_mean": 0.9555555555555555,
+          "precision_sd": 0.060858061945018485,
+          "recall_mean": 1.0,
+          "recall_sd": 0.0,
+          "f1_mean": 0.9764705882352942,
+          "f1_sd": 0.032218973970892135,
+          "support_pos_total": 40
+        }
+      },
+      "fold_macro_f1s": [
+        0.9630877335225162,
+        0.9466345704948647,
+        0.9348425430778372,
+        0.9475515354380328,
+        0.9710842111310495
+      ]
+    },
+    "E6b_E5c_xlmr_kaggle_silver_asl_m10@1.00_s42": {
+      "arm_id": "E6b_E5c_xlmr_kaggle_silver_asl_m10",
+      "fraction": 1.0,
+      "seed": 42,
+      "n_folds": 5,
+      "macro_f1_mean": 0.9683508003146324,
+      "macro_f1_sd": 0.013564027663196424,
+      "inner_val_macro_f1_mean": 0.9641605464627382,
+      "inner_val_macro_f1_sd": 0.011921376811417174,
+      "micro_f1_mean": 0.9623481506852369,
+      "micro_f1_sd": 0.011857543927193424,
+      "ece_raw_mean": 0.05277481403679607,
+      "ece_cal_mean": 0.05276286774661694,
+      "brier_raw_mean": 0.031131818258108727,
+      "brier_cal_mean": 0.031159750678575498,
+      "tau_mean": 0.9091783554787559,
+      "tau_sd": 0.18562942491216972,
+      "peak_vram_gb_max": 6.666,
+      "train_seconds_total": 65.53999999999999,
+      "per_attribute": {
+        "elevador": {
+          "precision_mean": 0.9764705882352942,
+          "precision_sd": 0.03221897397089213,
+          "recall_mean": 1.0,
+          "recall_sd": 0.0,
+          "f1_mean": 0.9878787878787879,
+          "f1_sd": 0.01659765325773229,
+          "support_pos_total": 80
+        },
+        "aceita_animais": {
+          "precision_mean": 1.0,
+          "precision_sd": 0.0,
+          "recall_mean": 1.0,
+          "recall_sd": 0.0,
+          "f1_mean": 1.0,
+          "f1_sd": 0.0,
+          "support_pos_total": 39
+        },
+        "vaga_garagem": {
+          "precision_mean": 0.9361416003351486,
+          "precision_sd": 0.03540545655604961,
+          "recall_mean": 0.9862068965517242,
+          "recall_sd": 0.030842316931031594,
+          "f1_mean": 0.9598472945622667,
+          "f1_sd": 0.01857896143545193,
+          "support_pos_total": 145
+        },
+        "mobiliado": {
+          "precision_mean": 0.9164335664335663,
+          "precision_sd": 0.10218228623172071,
+          "recall_mean": 0.9454545454545455,
+          "recall_sd": 0.08131156281817416,
+          "f1_mean": 0.9303399209486166,
+          "f1_sd": 0.09063775282510816,
+          "support_pos_total": 56
+        },
+        "portaria_acesso": {
+          "precision_mean": 0.9098241758241759,
+          "precision_sd": 0.06492327780516068,
+          "recall_mean": 0.9833333333333334,
+          "recall_sd": 0.022821773229381902,
+          "f1_mean": 0.9438035043804757,
+          "f1_sd": 0.03166331414427986,
+          "support_pos_total": 118
+        },
+        "lavanderia": {
+          "precision_mean": 0.9777777777777779,
+          "precision_sd": 0.04969039949999535,
+          "recall_mean": 1.0,
+          "recall_sd": 0.0,
+          "f1_mean": 0.9882352941176471,
+          "f1_sd": 0.02630668208823283,
+          "support_pos_total": 40
+        }
+      },
+      "fold_macro_f1s": [
+        0.9687096035126942,
+        0.9730540701128937,
+        0.9607624633431086,
+        0.9515458937198068,
+        0.9876819708846586
+      ]
+    },
+    "E6b_E5c_xlmr_kaggle_silver_asl_m20@0.25_s42": {
+      "arm_id": "E6b_E5c_xlmr_kaggle_silver_asl_m20",
+      "fraction": 0.25,
+      "seed": 42,
+      "n_folds": 5,
+      "macro_f1_mean": 0.9567591673456247,
+      "macro_f1_sd": 0.011588138895689937,
+      "inner_val_macro_f1_mean": 0.9557738784718943,
+      "inner_val_macro_f1_sd": 0.010896951179257775,
+      "micro_f1_mean": 0.9405436497785932,
+      "micro_f1_sd": 0.016683838631937294,
+      "ece_raw_mean": 0.04551241743881822,
+      "ece_cal_mean": 0.045087519290170026,
+      "brier_raw_mean": 0.04534113786641771,
+      "brier_cal_mean": 0.04472666621015153,
+      "tau_mean": 1.31905511246335,
+      "tau_sd": 0.12271960046416994,
+      "peak_vram_gb_max": 6.666,
+      "train_seconds_total": 14.760000000000002,
+      "per_attribute": {
+        "elevador": {
+          "precision_mean": 0.9424836601307188,
+          "precision_sd": 0.03932446786010805,
+          "recall_mean": 1.0,
+          "recall_sd": 0.0,
+          "f1_mean": 0.9700534759358289,
+          "f1_sd": 0.020802986753504688,
+          "support_pos_total": 80
+        },
+        "aceita_animais": {
+          "precision_mean": 1.0,
+          "precision_sd": 0.0,
+          "recall_mean": 1.0,
+          "recall_sd": 0.0,
+          "f1_mean": 1.0,
+          "f1_sd": 0.0,
+          "support_pos_total": 39
+        },
+        "vaga_garagem": {
+          "precision_mean": 0.8374961914590398,
+          "precision_sd": 0.07665852949031625,
+          "recall_mean": 0.993103448275862,
+          "recall_sd": 0.015421158465515773,
+          "f1_mean": 0.9072338140890507,
+          "f1_sd": 0.04482167443641031,
+          "support_pos_total": 145
+        },
+        "mobiliado": {
+          "precision_mean": 0.9464335664335664,
+          "precision_sd": 0.04958530162279761,
+          "recall_mean": 0.9272727272727274,
+          "recall_sd": 0.07606000241218867,
+          "f1_mean": 0.9357229437229438,
+          "f1_sd": 0.05450344015094207,
+          "support_pos_total": 56
+        },
+        "portaria_acesso": {
+          "precision_mean": 0.9327805383022774,
+          "precision_sd": 0.03408155023353798,
+          "recall_mean": 0.9235507246376811,
+          "recall_sd": 0.03642160473297894,
+          "f1_mean": 0.9275447703259253,
+          "f1_sd": 0.02404466707341238,
+          "support_pos_total": 118
+        },
+        "lavanderia": {
+          "precision_mean": 1.0,
+          "precision_sd": 0.0,
+          "recall_mean": 1.0,
+          "recall_sd": 0.0,
+          "f1_mean": 1.0,
+          "f1_sd": 0.0,
+          "support_pos_total": 40
+        }
+      },
+      "fold_macro_f1s": [
+        0.9596958124617698,
+        0.9690366131044098,
+        0.940403117375399,
+        0.9499271783181357,
+        0.9647331154684097
+      ]
+    },
+    "E6b_E5c_xlmr_kaggle_silver_asl_m20@1.00_s42": {
+      "arm_id": "E6b_E5c_xlmr_kaggle_silver_asl_m20",
+      "fraction": 1.0,
+      "seed": 42,
+      "n_folds": 5,
+      "macro_f1_mean": 0.9591835249545687,
+      "macro_f1_sd": 0.018855177149335593,
+      "inner_val_macro_f1_mean": 0.9582080210899067,
+      "inner_val_macro_f1_sd": 0.019199905679449007,
+      "micro_f1_mean": 0.9526289000920183,
+      "micro_f1_sd": 0.01694889791663905,
+      "ece_raw_mean": 0.07292736232710646,
+      "ece_cal_mean": 0.07143000129946438,
+      "brier_raw_mean": 0.03897337889720811,
+      "brier_cal_mean": 0.03940741716475437,
+      "tau_mean": 0.9478098940474435,
+      "tau_sd": 0.20695088607545373,
+      "peak_vram_gb_max": 6.666,
+      "train_seconds_total": 78.97,
+      "per_attribute": {
+        "elevador": {
+          "precision_mean": 0.9764705882352942,
+          "precision_sd": 0.03221897397089213,
+          "recall_mean": 1.0,
+          "recall_sd": 0.0,
+          "f1_mean": 0.9878787878787879,
+          "f1_sd": 0.01659765325773229,
+          "support_pos_total": 80
+        },
+        "aceita_animais": {
+          "precision_mean": 0.9777777777777779,
+          "precision_sd": 0.04969039949999535,
+          "recall_mean": 1.0,
+          "recall_sd": 0.0,
+          "f1_mean": 0.9882352941176471,
+          "f1_sd": 0.026306682088232825,
+          "support_pos_total": 39
+        },
+        "vaga_garagem": {
+          "precision_mean": 0.9112940071407813,
+          "precision_sd": 0.07540507448053234,
+          "recall_mean": 0.9862068965517242,
+          "recall_sd": 0.030842316931031594,
+          "f1_mean": 0.9453386972191904,
+          "f1_sd": 0.039812877486630635,
+          "support_pos_total": 145
+        },
+        "mobiliado": {
+          "precision_mean": 0.9002164502164502,
+          "precision_sd": 0.0687225176385196,
+          "recall_mean": 0.9454545454545455,
+          "recall_sd": 0.08131156281817416,
+          "f1_mean": 0.9213742778960171,
+          "f1_sd": 0.06749039209265005,
+          "support_pos_total": 56
+        },
+        "portaria_acesso": {
+          "precision_mean": 0.9032458282458282,
+          "precision_sd": 0.07429417998934097,
+          "recall_mean": 0.975,
+          "recall_sd": 0.022821773229381902,
+          "f1_mean": 0.9358035043804757,
+          "f1_sd": 0.03160119539208705,
+          "support_pos_total": 118
+        },
+        "lavanderia": {
+          "precision_mean": 0.9555555555555555,
+          "precision_sd": 0.060858061945018485,
+          "recall_mean": 1.0,
+          "recall_sd": 0.0,
+          "f1_mean": 0.9764705882352942,
+          "f1_sd": 0.032218973970892135,
+          "support_pos_total": 40
+        }
+      },
+      "fold_macro_f1s": [
+        0.9531603325222467,
+        0.9760606060606061,
+        0.9513131313131313,
+        0.9349479608037949,
+        0.9804355940730644
+      ]
+    }
+  }
+}

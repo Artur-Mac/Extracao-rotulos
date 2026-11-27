@@ -1,0 +1,71 @@
+seed: 42
+lora_seeds: [42, 102, 202]
+
+data:
+  kaggle_dataset_urls:
+    - "https://www.kaggle.com/api/v1/datasets/download/sidhanta/two-sigma"
+    - "https://www.kaggle.com/api/v1/datasets/download/logan1997/two-sigma-challenge"
+  kaggle_minhash_threshold: 0.85
+  kaggle_shingle_size: 5
+  kaggle_splits: [0.70, 0.15, 0.15]
+  recife_neighborhoods:
+    - "Boa Viagem"
+    - "Pina"
+    - "Imbiribeira"
+    - "Graças"
+    - "Espinheiro"
+    - "Casa Forte"
+    - "Aflitos"
+    - "Madalena"
+    - "Boa Vista"
+    - "Várzea"
+  recife_minhash_threshold: 0.80
+  recife_shingle_size: 5
+  gold_target_size: 200
+  gold_candidates_size: 260
+  gold_blind_recheck_fraction: 0.20
+  silver_target_min: 1500
+  silver_target_max: 2500
+
+models:
+  xlmr_base: "FacebookAI/xlm-roberta-base"
+  bertimbau_base: "neuralmind/bert-base-portuguese-cased"
+  albertina_base: "PORTULAN/albertina-100m-portuguese-ptbr-encoder"
+  local_llm_gemma4: "/home/v/Documents/IA_con/models/gemma-4-12b-it-Q4_K_M.gguf"
+  local_llm_hermes4: "/home/v/Documents/IA_con/models/NousResearch_Hermes-4-14B-Q4_K_M.gguf"
+  llama_server_bin: "/home/v/Applications/llamacpp-rocm/llama-server"
+
+training:
+  max_length: 512
+  batch_size: 16
+  gradient_accumulation_steps: 1
+  lr_full: 2.0e-5
+  lr_lora: 2.0e-4
+  lr_fallback: 1.0e-5
+  weight_decay: 0.01
+  warmup_ratio: 0.10
+  auxiliary_epochs_kaggle: 3
+  auxiliary_epochs_silver: 5
+  mosbach_epochs:
+    "0.25": 15
+    "0.50": 12
+    "1.00": 10
+  n_folds: 5
+  inner_val_ratio: 0.20
+  fractions: [0.25, 0.50, 1.00]
+  decision_threshold: 0.50
+  lora:
+    r: 16
+    alpha: 32
+    dropout: 0.10
+  asl:
+    gamma_pos: 0.0
+    gamma_neg: 2.0
+    margins: [0.10, 0.20]
+    clip: 0.05
+
+audit:
+  text_only_recovery_threshold: 0.80
+  unanchored_metadata_threshold: 0.20
+  ece_bins: 10
+  onnx_max_prob_diff_tolerance: 0.01

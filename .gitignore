@@ -1,0 +1,36 @@
+# Python / Environments
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Raw scraped / downloaded datasets & large checkpoints
+data/raw/
+data/processed/kaggle_clean.parquet
+data/processed/*.duckdb
+data/processed/*.duckdb.wal
+artifacts/checkpoints/
+*.gguf
+*.bin
+*.safetensors
+*.onnx
+*.onnx.data
+
+# LaTeX build artifacts
+paper_ieee/*.aux
+paper_ieee/*.bbl
+paper_ieee/*.blg
+paper_ieee/*.log
+paper_ieee/*.out
+paper_ieee/*.toc
+paper_ieee/*.fls
+paper_ieee/*.fdb_latexmk
+paper_ieee/*.synctex.gz
+
+# OS / IDE
+.DS_Store
+*.swp
+*.log

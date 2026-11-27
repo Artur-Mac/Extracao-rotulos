@@ -1,0 +1,104 @@
+{
+  "raw_hydrated_count": 4171,
+  "non_recife_discarded": 0,
+  "short_discarded": 18,
+  "dedup_stats": {
+    "total_input": 4153,
+    "exact_duplicates_removed": 69,
+    "near_duplicates_removed": 81,
+    "kept_unique": 4003
+  },
+  "partition_counts": {
+    "total_unique_recife": 4003,
+    "gold_candidates": 260,
+    "zap_silver": 2000,
+    "unlabeled_pool": 1743
+  },
+  "gold_sampling_provenance": {
+    "enrichment_note": "Disjoint controlled enrichment strata + uniform Recife neighborhood sample prior to LLM/adjudicator labeling.",
+    "gold_sampling_strata_counts": {
+      "negation_stress": 35,
+      "rare_pets": 38,
+      "rare_lavanderia": 38,
+      "ambig_trap": 25,
+      "uniform_recife": 124
+    }
+  },
+  "silver_area_de_servico_pos": 683,
+  "target_neighborhoods_covered": 10,
+  "distinct_neighborhoods_total": 45,
+  "neighborhood_top15": {
+    "Boa Viagem": 946,
+    "Pina": 354,
+    "Madalena": 337,
+    "Graças": 331,
+    "Espinheiro": 309,
+    "Imbiribeira": 279,
+    "Boa Vista": 267,
+    "Casa Forte": 259,
+    "Aflitos": 234,
+    "Várzea": 234,
+    "Parnamirim": 51,
+    "Casa Amarela": 50,
+    "Torre": 41,
+    "Tamarineira": 37,
+    "Rosarinho": 31
+  },
+  "business_type_counts": {
+    "sale": 2238,
+    "rental": 1765
+  },
+  "silver_attributes": {
+    "elevador": {
+      "struct_pos": 1323,
+      "anchored_pos": 647,
+      "reliable_neg": 466,
+      "masked_total": 887,
+      "cleanlab_extra_masked": 25
+    },
+    "aceita_animais": {
+      "struct_pos": 881,
+      "anchored_pos": 45,
+      "reliable_neg": 1024,
+      "masked_total": 931,
+      "cleanlab_extra_masked": 6
+    },
+    "vaga_garagem": {
+      "struct_pos": 1930,
+      "anchored_pos": 1261,
+      "reliable_neg": 43,
+      "masked_total": 696,
+      "cleanlab_extra_masked": 11
+    },
+    "mobiliado": {
+      "struct_pos": 462,
+      "anchored_pos": 322,
+      "reliable_neg": 1109,
+      "masked_total": 569,
+      "cleanlab_extra_masked": 4
+    },
+    "portaria_acesso": {
+      "struct_pos": 1309,
+      "anchored_pos": 579,
+      "reliable_neg": 412,
+      "masked_total": 1009,
+      "cleanlab_extra_masked": 19
+    },
+    "lavanderia": {
+      "struct_pos": 270,
+      "anchored_pos": 88,
+      "reliable_neg": 1019,
+      "masked_total": 893,
+      "cleanlab_extra_masked": 5
+    }
+  },
+  "pii_audit_hits": {
+    "email": 0,
+    "url": 0,
+    "phone": 0,
+    "creci": 0,
+    "cpf": 0,
+    "cnpj": 0
+  },
+  "cross_split_minhash_collisions": 0
+}

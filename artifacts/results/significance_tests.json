@@ -1,0 +1,138 @@
+{
+  "n_boot": 10000,
+  "n_listings": 200,
+  "comparisons": [
+    {
+      "comparison": "Vencedor vs. Lexical+NegEx",
+      "arm_a": "E5c_xlmr_kaggle_silver@1.00",
+      "arm_b": "E0a_lexical_negex_aware@1.00",
+      "macro_f1_a_oof": 0.9757,
+      "macro_f1_b_oof": 0.965,
+      "delta_macro_f1": 0.0107,
+      "ci95_low": -0.0031,
+      "ci95_high": 0.0254,
+      "p_value_two_sided": 0.1332,
+      "significant_p005": false
+    },
+    {
+      "comparison": "Vencedor vs. TF-IDF LogReg",
+      "arm_a": "E5c_xlmr_kaggle_silver@1.00",
+      "arm_b": "E0b_tfidf_logreg@1.00",
+      "macro_f1_a_oof": 0.9757,
+      "macro_f1_b_oof": 0.7215,
+      "delta_macro_f1": 0.2541,
+      "ci95_low": 0.2135,
+      "ci95_high": 0.3019,
+      "p_value_two_sided": 0.0,
+      "significant_p005": true
+    },
+    {
+      "comparison": "Vencedor vs. XLM-R Direto (E1)",
+      "arm_a": "E5c_xlmr_kaggle_silver@1.00",
+      "arm_b": "E1_xlmr_direct@1.00",
+      "macro_f1_a_oof": 0.9757,
+      "macro_f1_b_oof": 0.5765,
+      "delta_macro_f1": 0.3992,
+      "ci95_low": 0.3623,
+      "ci95_high": 0.4402,
+      "p_value_two_sided": 0.0,
+      "significant_p005": true
+    },
+    {
+      "comparison": "Vencedor vs. XLM-R+Kaggle (E2)",
+      "arm_a": "E5c_xlmr_kaggle_silver@1.00",
+      "arm_b": "E2_xlmr_kaggle_masked@1.00",
+      "macro_f1_a_oof": 0.9757,
+      "macro_f1_b_oof": 0.8576,
+      "delta_macro_f1": 0.1181,
+      "ci95_low": 0.0975,
+      "ci95_high": 0.1401,
+      "p_value_two_sided": 0.0,
+      "significant_p005": true
+    },
+    {
+      "comparison": "Vencedor vs. BERTimbau Direto (E4)",
+      "arm_a": "E5c_xlmr_kaggle_silver@1.00",
+      "arm_b": "E4_bertimbau_direct@1.00",
+      "macro_f1_a_oof": 0.9757,
+      "macro_f1_b_oof": 0.6033,
+      "delta_macro_f1": 0.3723,
+      "ci95_low": 0.3317,
+      "ci95_high": 0.4175,
+      "p_value_two_sided": 0.0,
+      "significant_p005": true
+    },
+    {
+      "comparison": "Vencedor vs. BERT+Silver (E5a)",
+      "arm_a": "E5c_xlmr_kaggle_silver@1.00",
+      "arm_b": "E5a_bertimbau_zap_silver@1.00",
+      "macro_f1_a_oof": 0.9757,
+      "macro_f1_b_oof": 0.9239,
+      "delta_macro_f1": 0.0518,
+      "ci95_low": 0.0345,
+      "ci95_high": 0.0719,
+      "p_value_two_sided": 0.0,
+      "significant_p005": true
+    },
+    {
+      "comparison": "Vencedor vs. XLM-R+Silver (E5b)",
+      "arm_a": "E5c_xlmr_kaggle_silver@1.00",
+      "arm_b": "E5b_xlmr_zap_silver@1.00",
+      "macro_f1_a_oof": 0.9757,
+      "macro_f1_b_oof": 0.8402,
+      "delta_macro_f1": 0.1355,
+      "ci95_low": 0.1126,
+      "ci95_high": 0.1611,
+      "p_value_two_sided": 0.0,
+      "significant_p005": true
+    },
+    {
+      "comparison": "E2 Masc. vs. E3 Naive (Zero-Shot)",
+      "arm_a": "E2_xlmr_kaggle_masked@0.00",
+      "arm_b": "E3_xlmr_kaggle_unmasked_an@0.00",
+      "macro_f1_a_oof": 0.5307,
+      "macro_f1_b_oof": 0.3374,
+      "delta_macro_f1": 0.1933,
+      "ci95_low": 0.1631,
+      "ci95_high": 0.2264,
+      "p_value_two_sided": 0.0,
+      "significant_p005": true
+    },
+    {
+      "comparison": "E5c Cascata vs. E5b Silver (100%)",
+      "arm_a": "E5c_xlmr_kaggle_silver@1.00",
+      "arm_b": "E5b_xlmr_zap_silver@1.00",
+      "macro_f1_a_oof": 0.9757,
+      "macro_f1_b_oof": 0.8402,
+      "delta_macro_f1": 0.1355,
+      "ci95_low": 0.1129,
+      "ci95_high": 0.1608,
+      "p_value_two_sided": 0.0,
+      "significant_p005": true
+    },
+    {
+      "comparison": "E5c Cascata vs. E1 Direto (25%)",
+      "arm_a": "E5c_xlmr_kaggle_silver@0.25",
+      "arm_b": "E1_xlmr_direct@0.25",
+      "macro_f1_a_oof": 0.9622,
+      "macro_f1_b_oof": 0.5074,
+      "delta_macro_f1": 0.4548,
+      "ci95_low": 0.4172,
+      "ci95_high": 0.4959,
+      "p_value_two_sided": 0.0,
+      "significant_p005": true
+    },
+    {
+      "comparison": "E5a Silver vs. E4 Direto (100%)",
+      "arm_a": "E5a_bertimbau_zap_silver@1.00",
+      "arm_b": "E4_bertimbau_direct@1.00",
+      "macro_f1_a_oof": 0.9239,
+      "macro_f1_b_oof": 0.6033,
+      "delta_macro_f1": 0.3205,
+      "ci95_low": 0.2806,
+      "ci95_high": 0.3648,
+      "p_value_two_sided": 0.0,
+      "significant_p005": true
+    }
+  ]
+}
